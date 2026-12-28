@@ -1,0 +1,144 @@
+{
+  "geometry": "Rigid GLB sections. Tessellated surfaces, unloaded imposed poses.",
+  "heights_mm": {
+    "pin_and_lock": 30,
+    "disc": 16,
+    "arm": 42.4
+  },
+  "input_range_deg": [
+    -180,
+    180
+  ],
+  "increment_deg": 0.25,
+  "samples": 1441,
+  "minimum_section_gap_mm": {
+    "pin_wheel": 0.11999981879436304,
+    "lock_wheel": 0.3483020852202549,
+    "disc_mount01": 6.910092894395509,
+    "disc_mount03": 6.910092894395509,
+    "disc_spacer": 1.5685418887980023,
+    "arm_output_cap_washer": 4.565516593111523
+  },
+  "free_play_method": "Hold input, perturb output to first detected section overlap above 1e-9 mm\u00b2, 0.025 degree scan then 16 bisections. Interference with pin or lock only. Mesh approximation limits accuracy.",
+  "angular_limits": [
+    {
+      "driver_deg": -50,
+      "cw_offset_deg": -2.3388,
+      "cw_limit": "sector",
+      "ccw_offset_deg": 0.581859,
+      "ccw_limit": "sector"
+    },
+    {
+      "driver_deg": -46,
+      "cw_offset_deg": -0.264208,
+      "cw_limit": "pin",
+      "ccw_offset_deg": 0.246902,
+      "ccw_limit": "pin"
+    },
+    {
+      "driver_deg": -45,
+      "cw_offset_deg": -0.171918,
+      "cw_limit": "pin",
+      "ccw_offset_deg": 0.171918,
+      "ccw_limit": "pin"
+    },
+    {
+      "driver_deg": -40,
+      "cw_offset_deg": -0.188379,
+      "cw_limit": "pin",
+      "ccw_offset_deg": 0.188311,
+      "ccw_limit": "pin"
+    },
+    {
+      "driver_deg": -20,
+      "cw_offset_deg": -0.293929,
+      "cw_limit": "pin",
+      "ccw_offset_deg": 0.294228,
+      "ccw_limit": "pin"
+    },
+    {
+      "driver_deg": 0,
+      "cw_offset_deg": -0.415348,
+      "cw_limit": "pin",
+      "ccw_offset_deg": 0.415348,
+      "ccw_limit": "pin"
+    },
+    {
+      "driver_deg": 20,
+      "cw_offset_deg": -0.294228,
+      "cw_limit": "pin",
+      "ccw_offset_deg": 0.293929,
+      "ccw_limit": "pin"
+    },
+    {
+      "driver_deg": 40,
+      "cw_offset_deg": -0.188311,
+      "cw_limit": "pin",
+      "ccw_offset_deg": 0.188379,
+      "ccw_limit": "pin"
+    },
+    {
+      "driver_deg": 45,
+      "cw_offset_deg": -0.171918,
+      "cw_limit": "pin",
+      "ccw_offset_deg": 0.171918,
+      "ccw_limit": "pin"
+    },
+    {
+      "driver_deg": 46,
+      "cw_offset_deg": -0.246902,
+      "cw_limit": "pin",
+      "ccw_offset_deg": 0.264208,
+      "ccw_limit": "pin"
+    },
+    {
+      "driver_deg": 50,
+      "cw_offset_deg": -0.581859,
+      "cw_limit": "sector",
+      "ccw_offset_deg": 2.3388,
+      "ccw_limit": "sector"
+    },
+    {
+      "driver_deg": 60,
+      "cw_offset_deg": -0.582011,
+      "cw_limit": "sector",
+      "ccw_offset_deg": 1.151493,
+      "ccw_limit": "sector"
+    },
+    {
+      "driver_deg": 90,
+      "cw_offset_deg": -0.582349,
+      "cw_limit": "sector",
+      "ccw_offset_deg": 0.581873,
+      "ccw_limit": "sector"
+    },
+    {
+      "driver_deg": 135,
+      "cw_offset_deg": -0.581393,
+      "cw_limit": "sector",
+      "ccw_offset_deg": 0.582486,
+      "ccw_limit": "sector"
+    },
+    {
+      "driver_deg": 180,
+      "cw_offset_deg": -0.58223,
+      "cw_limit": "sector",
+      "ccw_offset_deg": 0.58223,
+      "ccw_limit": "sector"
+    }
+  ],
+  "negative_controls": [
+    {
+      "input_deg": 0,
+      "extra_output_deg": 2,
+      "pin_overlap_mm2": 1.1574467146763636,
+      "sector_overlap_mm2": 0.0
+    },
+    {
+      "input_deg": 180,
+      "extra_output_deg": 2,
+      "pin_overlap_mm2": 0.0,
+      "sector_overlap_mm2": 5.108662123423555
+    }
+  ]
+}

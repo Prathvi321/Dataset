@@ -1,0 +1,66 @@
+{
+  "machine_id": "machine_003_geneva_drive",
+  "family_id": "GD04",
+  "design_id": "GD04-R3",
+  "version": "3.0",
+  "machine_name": "Four-slot external Geneva drive",
+  "unique_part_count": 14,
+  "total_parts": 21,
+  "frame": {
+    "origin": "base underside at input axis, excluding feet",
+    "CAD": "right handed Z-up millimetres",
+    "glTF": "root maps (x,y,z) to (x,z,-y)/1000 metres",
+    "local": "CAD bounding box centre at origin. Identity local rotation at mid-index. The input and output pivot nodes in GLB store child translations relative to their axes."
+  },
+  "assets": {
+    "assembly": "GD04-Motion.glb",
+    "instances": "instances.jsonl",
+    "calibration": "cameras.json",
+    "physics": "physics.json",
+    "scenarios": "scenarios.csv"
+  },
+  "kinematics": {
+    "independent_dof": 1,
+    "input_axis_mm": [
+      0,
+      0,
+      0
+    ],
+    "output_axis_mm": [
+      56.568542494923804,
+      0,
+      0
+    ],
+    "axes": "+Z",
+    "positive": "CCW viewed from +Z",
+    "slot_count": 4,
+    "engagement_deg": [
+      -45,
+      45
+    ],
+    "dwell_deg": [
+      45,
+      315
+    ],
+    "input_period_deg": 360,
+    "signed_output_step_deg": -90,
+    "station_interval_turns": 0.25,
+    "animation_input_deg": [
+      -90,
+      1350
+    ],
+    "animation_duration_s": 12,
+    "driver_throw_mm": 40,
+    "pin_diameter_mm": 8,
+    "reference_input_deg": 0,
+    "clip_input_rpm": 20,
+    "clip_sample_interval_deg": 0.5,
+    "phase_boundary": "Entry and exit are distinct point events. Evaluate the open intervals on either side.",
+    "motion_groups": {
+      "fixed": "Ground",
+      "input": "Rotation about input axis",
+      "output": "Rotation about output axis"
+    }
+  },
+  "scope": "Educational nominal CAD and prescribed motion. No manufacturing tolerances, strength or service ratings. Thread forms, lubricant and external bed omitted. Figures show ideal unloaded motion."
+}

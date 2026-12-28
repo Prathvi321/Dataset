@@ -1,0 +1,47 @@
+{
+  "role": "The upper D profile couples the handle and driver. The lower shoulder limits lift.",
+  "dimensions_mm_unless_labelled": {
+    "length": 49.55,
+    "shaft_d": 10,
+    "shoulder_d": 14,
+    "shoulder_height": 2,
+    "D_flat_y": -4,
+    "flat_from_z": 14.25,
+    "top_z": 47.45,
+    "top_tap": "M5 nominal",
+    "tap_depth": 13
+  },
+  "inspection": "Check journal runout and D-flat orientation.",
+  "camera": {
+    "image": "iso.png",
+    "width_px": 1024,
+    "height_px": 1024,
+    "projection": "orthographic",
+    "frame_width_mm": 54.98499795794487,
+    "camera_position_mm": [
+      90.95079803466797,
+      -170.53273010253906,
+      135.72027587890625
+    ],
+    "target_mm": [
+      -0.166812002658844,
+      0.3127693235874176,
+      -0.956129789352417
+    ],
+    "camera_right": [
+      0.8823529481887817,
+      0.47058823704719543,
+      -0.0
+    ],
+    "camera_up": [
+      -0.27138033509254456,
+      0.5088381171226501,
+      0.8169679045677185
+    ],
+    "towards_camera": [
+      0.38445547223091125,
+      -0.7208539843559265,
+      0.5766832232475281
+    ]
+  }
+}

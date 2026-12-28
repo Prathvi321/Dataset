@@ -1,0 +1,41 @@
+{
+  "role": "Raises the wheel above the moving disc and transfers axial load to the flange.",
+  "dimensions_mm_unless_labelled": {
+    "OD": 14,
+    "ID": 10.2,
+    "height": 11.6
+  },
+  "inspection": "Check stack height and clearance to the disc perimeter.",
+  "camera": {
+    "image": "iso.png",
+    "width_px": 1024,
+    "height_px": 1024,
+    "projection": "orthographic",
+    "frame_width_mm": 20.358392968773842,
+    "camera_position_mm": [
+      34.84511947631836,
+      -65.33460235595703,
+      52.26768493652344
+    ],
+    "target_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "camera_right": [
+      0.8823529481887817,
+      0.47058823704719543,
+      -0.0
+    ],
+    "camera_up": [
+      -0.27138033509254456,
+      0.5088381171226501,
+      0.8169679045677185
+    ],
+    "towards_camera": [
+      0.38445547223091125,
+      -0.7208539843559265,
+      0.5766832232475281
+    ]
+  }
+}

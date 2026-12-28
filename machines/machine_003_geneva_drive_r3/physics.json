@@ -1,0 +1,24 @@
+{
+  "assumption": "Rigid bodies, positive constant input speed, positive load opposing clockwise motion. Ideal centreline constraint. Co-rotating stack hardware. No friction, play, impact or elasticity. All loads are synthetic.",
+  "sources": [
+    "S01",
+    "S02",
+    "S03",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S11"
+  ],
+  "masses": {
+    "mass_kg": 1.6987088782583122,
+    "J_input_kg_m2": 0.0007032054011746638,
+    "J_output_kg_m2": 0.0001987768569490382
+  },
+  "reference_case": "C23",
+  "driver_arc_index_rad": 1.5707963267948966,
+  "driver_arc_dwell_rad": 4.71238898038469,
+  "peak_speed_ratio_magnitude": 2.414213562373095,
+  "inertia_grid_midpoints": 1800,
+  "switching": "At entry and exit no unique acceleration exists. Pin reaction undefined. During dwell the ideal sector supports the external load and input torque is zero."
+}

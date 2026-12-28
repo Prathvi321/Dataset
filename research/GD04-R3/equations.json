@@ -1,0 +1,220 @@
+{
+  "basis": "SI except explicitly labelled CAD dimensions. The sign convention and the continuous extension are specific to GD04-R3.",
+  "equations": [
+    {
+      "name": "Shaft spacing",
+      "latex": "C=R/\\sin(\\pi/N)",
+      "definition": "R is the crank throw and N is the number of slots.",
+      "units": "m",
+      "sources": [
+        "S01",
+        "S02"
+      ]
+    },
+    {
+      "name": "Wheel envelope",
+      "latex": "r_{out}=\\sqrt{(C\\cos(\\pi/N))^2+(w/2)^2}",
+      "definition": "The radius to each slot lip uses the half slot width w/2 for this design.",
+      "units": "m",
+      "sources": [
+        "S02"
+      ]
+    },
+    {
+      "name": "Active fraction",
+      "latex": "f_i=1/2-1/N",
+      "definition": "Single-pin external drive at constant speed.",
+      "units": "1",
+      "sources": [
+        "S02"
+      ]
+    },
+    {
+      "name": "Signed index",
+      "latex": "\\Delta\\theta=-2\\pi/N",
+      "definition": "Positive input and negative output measured from +Z.",
+      "units": "rad",
+      "sources": [
+        "S01",
+        "S02"
+      ]
+    },
+    {
+      "name": "Index and dwell times",
+      "latex": "t_i=f_i/n,\\quad t_d=(1-f_i)/n",
+      "definition": "n is input revolutions per second.",
+      "units": "s",
+      "sources": [
+        "S02"
+      ]
+    },
+    {
+      "name": "Wrapped phase",
+      "latex": "k=\\lfloor(a+\\pi)/(2\\pi)\\rfloor,\\quad x=a-2\\pi k",
+      "definition": "a is unwrapped input angle, origin at mid-index.",
+      "units": "rad for x",
+      "sources": [
+        "S01"
+      ]
+    },
+    {
+      "name": "Continuous angle",
+      "latex": "u=\\min(\\pi/4,\\max(-\\pi/4,x)),\\quad\\theta=-\\operatorname{atan2}(\\sin u,m-\\cos u)-k\\pi/2",
+      "definition": "m = C/R. Clamp x to the active interval and subtract accumulated motion.",
+      "units": "rad",
+      "sources": [
+        "S01",
+        "S02"
+      ]
+    },
+    {
+      "name": "Pin lever",
+      "latex": "H=m^2+1-2m\\cos x,\\quad r_p=R\\sqrt H",
+      "definition": "Distance from output axis to pin centre.",
+      "units": "m",
+      "sources": [
+        "S01"
+      ]
+    },
+    {
+      "name": "Velocity ratio",
+      "latex": "h=d\\theta/da=(1-m\\cos x)/H",
+      "definition": "Index interior. Zero during dwell and at transitions.",
+      "units": "1",
+      "sources": [
+        "S01",
+        "S02"
+      ]
+    },
+    {
+      "name": "Second derivative",
+      "latex": "q=d^2\\theta/da^2=m(m^2-1)\\sin x/H^2",
+      "definition": "Index interior. Zero on open dwell intervals and undefined at the two transitions.",
+      "units": "rad^-1",
+      "sources": [
+        "S01",
+        "S03"
+      ]
+    },
+    {
+      "name": "Angular rate",
+      "latex": "\\omega_o=h\\omega,\\quad\\omega=2\\pi n",
+      "definition": "Input angular rate omega is constant.",
+      "units": "rad/s",
+      "sources": [
+        "S06"
+      ]
+    },
+    {
+      "name": "Angular acceleration",
+      "latex": "\\alpha_o=q\\omega^2",
+      "definition": "Constant input rate.",
+      "units": "rad/s^2",
+      "sources": [
+        "S06"
+      ]
+    },
+    {
+      "name": "Mass",
+      "latex": "M=\\rho V",
+      "definition": "CAD volume converted to cubic metres. Density is a material hypothesis.",
+      "units": "kg",
+      "sources": [
+        "S07",
+        "S08",
+        "S09",
+        "S11"
+      ]
+    },
+    {
+      "name": "Axial inertia",
+      "latex": "J=\\sum_j (\\rho_j I_{zz,j}+M_j d_j^2)",
+      "definition": "I is geometric axial moment at the component centroid in m^5. d is the perpendicular offset to the shaft.",
+      "units": "kg m^2",
+      "sources": [
+        "S07"
+      ]
+    },
+    {
+      "name": "Output contact torque",
+      "latex": "T_c=J\\alpha_o-L",
+      "definition": "L is a positive resisting torque on clockwise output. J includes added inertia.",
+      "units": "N m",
+      "sources": [
+        "S07"
+      ]
+    },
+    {
+      "name": "Ideal driving torque",
+      "latex": "T_{in}=hT_c",
+      "definition": "Virtual work at the active pin, ignoring friction and impacts. Zero in ideal dwell.",
+      "units": "N m",
+      "sources": [
+        "S07"
+      ]
+    },
+    {
+      "name": "Slot reaction magnitude",
+      "latex": "F=|T_c|/r_p",
+      "definition": "Normal to a straight radial slot. Applies only during engagement.",
+      "units": "N",
+      "sources": [
+        "S01",
+        "S07"
+      ]
+    },
+    {
+      "name": "Net work per index",
+      "latex": "W=L\\,2\\pi/N",
+      "definition": "Assumes full return to rest and constant opposing torque.",
+      "units": "J",
+      "sources": [
+        "S07"
+      ]
+    },
+    {
+      "name": "Mean input power",
+      "latex": "\\bar P=nW",
+      "definition": "Ideal drive, one index for each input revolution.",
+      "units": "W",
+      "sources": [
+        "S07"
+      ]
+    },
+    {
+      "name": "Peak acceleration phase",
+      "latex": "2m u^2+(m^2+1)u-4m=0,\\quad u=\\cos x_{peak}",
+      "definition": "Derived by differentiating q during engagement. Use the positive root. Both signs of x give equal acceleration magnitude.",
+      "units": "u dimensionless",
+      "sources": [
+        "S01",
+        "S02"
+      ]
+    },
+    {
+      "name": "Centred pin angular clearance",
+      "latex": "\\delta=\\arcsin((w-d)/(2r_p))",
+      "definition": "Angular displacement to first contact with a straight slot flank while the driver is fixed. The perpendicular projection must lie on the flank. w is slot width, d pin diameter. This local calculation excludes the sector.",
+      "units": "rad",
+      "sources": []
+    },
+    {
+      "name": "Output kinetic energy",
+      "latex": "E_k=J(h\\omega)^2/2",
+      "definition": "Output plus any co-rotating payload under the rigid model.",
+      "units": "J",
+      "sources": [
+        "S07"
+      ]
+    },
+    {
+      "name": "Tangential hand effort",
+      "latex": "F_h=|T_{in}|/r_h",
+      "definition": "The effective handle radius is 0.034 m. Assumes a force normal to the arm.",
+      "units": "N",
+      "sources": [
+        "S07"
+      ]
+    }
+  ]
+}

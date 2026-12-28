@@ -1,0 +1,36 @@
+{
+  "dataset_id": "GD04-R3",
+  "version": "3.0",
+  "release_date": "2026-12-28",
+  "title": "Simple Geneva drive",
+  "origin": "Revised GD04-R2 single-pin four-slot project. Synthetic geometry, derived labels and ideal operating examples.",
+  "split_group": "GD04",
+  "entrypoints": {
+    "machine": "machines/machine_003_geneva_drive/machine_metadata.json",
+    "parts": "bom.csv",
+    "guide": "research/GD04-Research.pdf",
+    "sources": "research/sources.json",
+    "training": {
+      "assembly_sequence": "training/assembly_sequence.jsonl",
+      "failure_hypotheses": "training/failure_hypotheses.jsonl",
+      "questions": "training/questions.jsonl",
+      "relationships": "training/relationships.jsonl"
+    },
+    "integrity": "SHA256SUMS"
+  },
+  "counts": {
+    "designs": 14,
+    "instances": 21,
+    "animated_assemblies": 1,
+    "calibrated_views": 12,
+    "visible_instance_observations": 180,
+    "drive_cases": 45,
+    "assembly_steps": 8,
+    "relationships": 36,
+    "questions": 83,
+    "hypotheses": 8,
+    "references": 14,
+    "equations": 23,
+    "compared_slot_counts": 7
+  }
+}

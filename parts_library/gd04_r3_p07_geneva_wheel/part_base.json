@@ -1,0 +1,58 @@
+{
+  "role": "Four straight slots receive the pin. Four concave seats face the sector during dwell.",
+  "dimensions_mm_unless_labelled": {
+    "outside_radius": 40.21162021107829,
+    "thickness": 10,
+    "slots": 4,
+    "slot_pitch_deg": 90,
+    "slot_width": 8.24,
+    "slot_end_centre_radius": 15.25,
+    "slot_end_radius": 4.12,
+    "dwell_radius": 24.35,
+    "arc_centres_abs_xy": [
+      40,
+      40
+    ],
+    "D_bore_d": 10.1,
+    "flat_y": -4.06,
+    "marker_xy": [
+      17,
+      17
+    ],
+    "marker_d": 4,
+    "marker_depth": 1.8
+  },
+  "inspection": "Inspect slot spacing, width and entry burrs. The blind top mark identifies one quadrant.",
+  "camera": {
+    "image": "iso.png",
+    "width_px": 1024,
+    "height_px": 1024,
+    "projection": "orthographic",
+    "frame_width_mm": 93.29093247652054,
+    "camera_position_mm": [
+      61.051048278808594,
+      -183.15316772460938,
+      352.7393493652344
+    ],
+    "target_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "camera_right": [
+      0.9486833214759827,
+      0.3162277638912201,
+      -0.0
+    ],
+    "camera_up": [
+      -0.2773974537849426,
+      0.8321923613548279,
+      0.4801110327243805
+    ],
+    "towards_camera": [
+      0.15182442963123322,
+      -0.45547330379486084,
+      0.8772077560424805
+    ]
+  }
+}

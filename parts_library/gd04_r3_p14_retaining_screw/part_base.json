@@ -1,0 +1,44 @@
+{
+  "role": "Seats the cap washer over the stack in each shaft end.",
+  "dimensions_mm_unless_labelled": {
+    "thread": "M5 nominal",
+    "length_under_head": 12,
+    "head_d": 8.5,
+    "head_height": 5,
+    "hex_AF": 4,
+    "nominal_overlap": 9.85
+  },
+  "inspection": "Check thread depth, preload and retention separately.",
+  "camera": {
+    "image": "iso.png",
+    "width_px": 1024,
+    "height_px": 1024,
+    "projection": "orthographic",
+    "frame_width_mm": 20.6260085105896,
+    "camera_position_mm": [
+      34.3179817199707,
+      -64.3462142944336,
+      52.0946159362793
+    ],
+    "target_mm": [
+      0.1378883272409439,
+      -0.2585397958755493,
+      0.8244748711585999
+    ],
+    "camera_right": [
+      0.8823529481887817,
+      0.47058823704719543,
+      -0.0
+    ],
+    "camera_up": [
+      -0.27138033509254456,
+      0.5088381171226501,
+      0.8169679045677185
+    ],
+    "towards_camera": [
+      0.38445547223091125,
+      -0.7208539843559265,
+      0.5766832232475281
+    ]
+  }
+}

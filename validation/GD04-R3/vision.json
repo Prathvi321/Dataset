@@ -1,0 +1,50 @@
+{
+  "assembled_iso.png": {
+    "silhouette_iou": 0.9998180005595804,
+    "visible_instances": 17
+  },
+  "top.png": {
+    "silhouette_iou": 0.9996639014003438,
+    "visible_instances": 14
+  },
+  "front.png": {
+    "silhouette_iou": 0.9993054635103252,
+    "visible_instances": 19
+  },
+  "end.png": {
+    "silhouette_iou": 0.9993307442256084,
+    "visible_instances": 15
+  },
+  "underside.png": {
+    "silhouette_iou": 0.9997724152791666,
+    "visible_instances": 10
+  },
+  "exploded_view.png": {
+    "silhouette_iou": 0.9992984117055358,
+    "visible_instances": 21
+  },
+  "phase_-045.png": {
+    "silhouette_iou": 0.9999657871963614,
+    "visible_instances": 14
+  },
+  "phase_-020.png": {
+    "silhouette_iou": 0.9999657871963614,
+    "visible_instances": 14
+  },
+  "phase_+020.png": {
+    "silhouette_iou": 0.9999657871963614,
+    "visible_instances": 14
+  },
+  "phase_+045.png": {
+    "silhouette_iou": 0.9999657871963614,
+    "visible_instances": 14
+  },
+  "phase_+090.png": {
+    "silhouette_iou": 0.9999657871963614,
+    "visible_instances": 14
+  },
+  "phase_+180.png": {
+    "silhouette_iou": 0.9999657871963614,
+    "visible_instances": 14
+  }
+}

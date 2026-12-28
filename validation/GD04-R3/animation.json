@@ -1,0 +1,25 @@
+{
+  "nonadjacent_self_intersections": {
+    "p01_base_plate": 0,
+    "p02_flanged_bushing": 0,
+    "p03_input_shaft": 0,
+    "p04_output_shaft": 0,
+    "p05_drive_crank": 0,
+    "p06_index_pin": 0,
+    "p07_geneva_wheel": 0,
+    "p08_upper_collar": 0,
+    "p09_hand_crank": 0,
+    "p10_mount_screw": 0,
+    "p11_input_thrust_washer": 0,
+    "p12_output_spacer": 0,
+    "p13_cap_washer": 0,
+    "p14_retaining_screw": 0
+  },
+  "blender": "4.3.2",
+  "frames_checked": 289,
+  "instances_per_frame": 21,
+  "max_position_error_mm": 1.8749764578274153e-05,
+  "max_orientation_error_rad": 2.882695655515022e-07,
+  "output_total_deg": -360.0,
+  "duration_s": 12
+}

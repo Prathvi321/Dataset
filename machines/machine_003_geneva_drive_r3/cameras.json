@@ -1,0 +1,416 @@
+{
+  "views": [
+    {
+      "image": "assembled_iso.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 204.29255068302155,
+      "camera_position_mm": [
+        237.87014770507812,
+        -604.57470703125,
+        670.8192749023438
+      ],
+      "target_mm": [
+        27.276758193969727,
+        2.9062838554382324,
+        6.640141010284424
+      ],
+      "camera_right": [
+        0.9448361396789551,
+        0.3275431990623474,
+        -0.0
+      ],
+      "camera_up": [
+        -0.23533882200717926,
+        0.6788619756698608,
+        0.6955299377441406
+      ],
+      "towards_camera": [
+        0.2278161197900772,
+        -0.6571618914604187,
+        0.7184970378875732
+      ],
+      "driver_deg": 0,
+      "layout": "assembled"
+    },
+    {
+      "image": "top.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 193.00000369548798,
+      "camera_position_mm": [
+        28.284271240234375,
+        0.0,
+        1030.0
+      ],
+      "target_mm": [
+        28.284271240234375,
+        0.0,
+        30.0
+      ],
+      "camera_right": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "camera_up": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "towards_camera": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "driver_deg": 0,
+      "layout": "assembled"
+    },
+    {
+      "image": "front.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 181.22000992298126,
+      "camera_position_mm": [
+        28.284271240234375,
+        -820.0000610351562,
+        31.050003051757812
+      ],
+      "target_mm": [
+        28.284271240234375,
+        8.061531389103038e-07,
+        31.050003051757812
+      ],
+      "camera_right": [
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "camera_up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "towards_camera": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "driver_deg": 0,
+      "layout": "assembled"
+    },
+    {
+      "image": "end.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 119.34002488851547,
+      "camera_position_mm": [
+        848.2843017578125,
+        8.061531389103038e-07,
+        31.050003051757812
+      ],
+      "target_mm": [
+        28.284271240234375,
+        8.061531389103038e-07,
+        31.050003051757812
+      ],
+      "camera_right": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "camera_up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "towards_camera": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "driver_deg": 0,
+      "layout": "assembled"
+    },
+    {
+      "image": "underside.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 202.77996361255646,
+      "camera_position_mm": [
+        168.44642639160156,
+        -455.5269470214844,
+        -765.83447265625
+      ],
+      "target_mm": [
+        26.54730224609375,
+        5.645145416259766,
+        14.610688209533691
+      ],
+      "camera_right": [
+        0.955778956413269,
+        0.29408586025238037,
+        -0.0
+      ],
+      "camera_up": [
+        0.25014036893844604,
+        -0.8129561543464661,
+        0.5258631706237793
+      ],
+      "towards_camera": [
+        0.15464894473552704,
+        -0.5026090145111084,
+        -0.8505691885948181
+      ],
+      "driver_deg": 0,
+      "layout": "assembled"
+    },
+    {
+      "image": "exploded_view.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 324.0729570388794,
+      "camera_position_mm": [
+        249.62240600585938,
+        -1214.303955078125,
+        827.484130859375
+      ],
+      "target_mm": [
+        25.729185104370117,
+        6.931727886199951,
+        47.25019073486328
+      ],
+      "camera_right": [
+        0.9836066365242004,
+        0.1803278923034668,
+        -0.0
+      ],
+      "camera_up": [
+        -0.09594828635454178,
+        0.5233542323112488,
+        0.846696138381958
+      ],
+      "towards_camera": [
+        0.15268291532993317,
+        -0.8328158259391785,
+        0.5320767760276794
+      ],
+      "driver_deg": null,
+      "layout": "exploded"
+    },
+    {
+      "image": "phase_-045.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 193.00000369548798,
+      "camera_position_mm": [
+        28.284271240234375,
+        0.0,
+        1030.0
+      ],
+      "target_mm": [
+        28.284271240234375,
+        0.0,
+        30.0
+      ],
+      "camera_right": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "camera_up": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "towards_camera": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "driver_deg": -45,
+      "layout": "assembled"
+    },
+    {
+      "image": "phase_-020.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 193.00000369548798,
+      "camera_position_mm": [
+        28.284271240234375,
+        0.0,
+        1030.0
+      ],
+      "target_mm": [
+        28.284271240234375,
+        0.0,
+        30.0
+      ],
+      "camera_right": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "camera_up": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "towards_camera": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "driver_deg": -20,
+      "layout": "assembled"
+    },
+    {
+      "image": "phase_+020.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 193.00000369548798,
+      "camera_position_mm": [
+        28.284271240234375,
+        0.0,
+        1030.0
+      ],
+      "target_mm": [
+        28.284271240234375,
+        0.0,
+        30.0
+      ],
+      "camera_right": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "camera_up": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "towards_camera": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "driver_deg": 20,
+      "layout": "assembled"
+    },
+    {
+      "image": "phase_+045.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 193.00000369548798,
+      "camera_position_mm": [
+        28.284271240234375,
+        0.0,
+        1030.0
+      ],
+      "target_mm": [
+        28.284271240234375,
+        0.0,
+        30.0
+      ],
+      "camera_right": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "camera_up": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "towards_camera": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "driver_deg": 45,
+      "layout": "assembled"
+    },
+    {
+      "image": "phase_+090.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 193.00000369548798,
+      "camera_position_mm": [
+        28.284271240234375,
+        0.0,
+        1030.0
+      ],
+      "target_mm": [
+        28.284271240234375,
+        0.0,
+        30.0
+      ],
+      "camera_right": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "camera_up": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "towards_camera": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "driver_deg": 90,
+      "layout": "assembled"
+    },
+    {
+      "image": "phase_+180.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 193.00000369548798,
+      "camera_position_mm": [
+        28.284271240234375,
+        0.0,
+        1030.0
+      ],
+      "target_mm": [
+        28.284271240234375,
+        0.0,
+        30.0
+      ],
+      "camera_right": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "camera_up": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "towards_camera": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "driver_deg": 180,
+      "layout": "assembled"
+    }
+  ],
+  "depth_mm_per_unit": 0.1,
+  "mask_background": 0,
+  "depth_background": 0,
+  "pixel_origin": "upper left, pixel centres at half-integers"
+}

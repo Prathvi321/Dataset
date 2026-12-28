@@ -1,0 +1,65 @@
+{
+  "test": "For each listed direction, compare the limiting solid in sweep.json to the STEP wheel at the mesh threshold magnitude minus and plus 0.015 degrees. Volume threshold 1e-7 mm³. Other interfaces excluded.",
+  "results": [
+    {
+      "driver_deg": 0,
+      "direction": "cw",
+      "below_mm3": 0.0,
+      "above_mm3": 0.011174186357465647
+    },
+    {
+      "driver_deg": 0,
+      "direction": "ccw",
+      "below_mm3": 0.0,
+      "above_mm3": 0.011174186357458342
+    },
+    {
+      "driver_deg": 45,
+      "direction": "cw",
+      "below_mm3": 0.0,
+      "above_mm3": 0.020225681898071897
+    },
+    {
+      "driver_deg": 45,
+      "direction": "ccw",
+      "below_mm3": 0.0,
+      "above_mm3": 0.02022568190324637
+    },
+    {
+      "driver_deg": 50,
+      "direction": "cw",
+      "below_mm3": 0.0,
+      "above_mm3": 0.02275822238982623
+    },
+    {
+      "driver_deg": 50,
+      "direction": "ccw",
+      "below_mm3": 0.0,
+      "above_mm3": 0.00023316092919789826
+    },
+    {
+      "driver_deg": 90,
+      "direction": "cw",
+      "below_mm3": 0.0,
+      "above_mm3": 0.024185601207265955
+    },
+    {
+      "driver_deg": 90,
+      "direction": "ccw",
+      "below_mm3": 0.0,
+      "above_mm3": 0.02279842134484121
+    },
+    {
+      "driver_deg": 180,
+      "direction": "cw",
+      "below_mm3": 0.0,
+      "above_mm3": 0.02383508835562418
+    },
+    {
+      "driver_deg": 180,
+      "direction": "ccw",
+      "below_mm3": 0.0,
+      "above_mm3": 0.023835088681048895
+    }
+  ]
+}

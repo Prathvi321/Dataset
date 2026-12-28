@@ -1,0 +1,41 @@
+{
+  "role": "Bridges the upper bore under each top screw head.",
+  "dimensions_mm_unless_labelled": {
+    "OD": 16,
+    "ID": 5.4,
+    "thickness": 2
+  },
+  "inspection": "Verify overlap and bearing contact on the stack.",
+  "camera": {
+    "image": "iso.png",
+    "width_px": 1024,
+    "height_px": 1024,
+    "projection": "orthographic",
+    "frame_width_mm": 18.55987310409546,
+    "camera_position_mm": [
+      30.756227493286133,
+      -57.66792678833008,
+      46.13434600830078
+    ],
+    "target_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "camera_right": [
+      0.8823529481887817,
+      0.47058823704719543,
+      -0.0
+    ],
+    "camera_up": [
+      -0.27138033509254456,
+      0.5088381171226501,
+      0.8169679045677185
+    ],
+    "towards_camera": [
+      0.38445547223091125,
+      -0.7208539843559265,
+      0.5766832232475281
+    ]
+  }
+}

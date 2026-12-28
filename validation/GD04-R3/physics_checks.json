@@ -1,0 +1,16 @@
+{
+  "cases": 45,
+  "max_absolute_work_error_J": 3.1730974292543124e-08,
+  "derivative_errors_excluding_switches": {
+    "max_first_error": 2.687571054593718e-09,
+    "max_second_error": 7.76053088458184e-09
+  },
+  "sampled_clip_angles": 2881,
+  "checks": [
+    "Midpoint torque and pin force",
+    "Inter-cycle angle continuity",
+    "Active slot collinearity",
+    "Numerical work per index",
+    "Instantaneous power balance"
+  ]
+}

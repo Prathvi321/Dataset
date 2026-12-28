@@ -1,0 +1,53 @@
+{
+  "role": "Supports the journals and places the four mounting feet outside the disc sweep.",
+  "dimensions_mm_unless_labelled": {
+    "body": [
+      164,
+      108,
+      12
+    ],
+    "corner_radius": 10,
+    "shaft_spacing": 56.568542494923804,
+    "bushing_bore_d": 16,
+    "foot_d": 18,
+    "foot_height": 6,
+    "mount_bore_d": 6.6,
+    "mount_pattern": [
+      140,
+      86
+    ]
+  },
+  "inspection": "Measure bore axes from a shared datum and check the support plane.",
+  "camera": {
+    "image": "iso.png",
+    "width_px": 1024,
+    "height_px": 1024,
+    "projection": "orthographic",
+    "frame_width_mm": 215.82524478435516,
+    "camera_position_mm": [
+      208.3055419921875,
+      -538.1226196289062,
+      730.746337890625
+    ],
+    "target_mm": [
+      -0.11005450785160065,
+      0.2843078076839447,
+      1.291764497756958
+    ],
+    "camera_right": [
+      0.9325680732727051,
+      0.3609941303730011,
+      -0.0
+    ],
+    "camera_up": [
+      -0.283063679933548,
+      0.7312477231025696,
+      0.6206057667732239
+    ],
+    "towards_camera": [
+      0.22403505444526672,
+      -0.5787571668624878,
+      0.78412264585495
+    ]
+  }
+}

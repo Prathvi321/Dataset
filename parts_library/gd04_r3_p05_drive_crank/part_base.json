@@ -1,0 +1,52 @@
+{
+  "role": "Carries the pin on a 40 mm orbit and presents the relieved sector during dwell.",
+  "dimensions_mm_unless_labelled": {
+    "disc_d": 96,
+    "disc_thickness": 10,
+    "pin_orbit_radius": 40,
+    "pin_tap": "M6 nominal",
+    "lock_radius": 24,
+    "sector_height": 10.6,
+    "relief_radius": 42.25,
+    "relief_centre_x": 56.568542494923804,
+    "D_bore_d": 10.1,
+    "flat_y": -4.06,
+    "pocket_count": 3,
+    "pocket_d": 12,
+    "pocket_depth": 4,
+    "pocket_radius": 36
+  },
+  "inspection": "Check the pin orbit radius, sector runout and relief clearance through the cycle. Pockets serve as phase cues.",
+  "camera": {
+    "image": "iso.png",
+    "width_px": 1024,
+    "height_px": 1024,
+    "projection": "orthographic",
+    "frame_width_mm": 111.35929822921753,
+    "camera_position_mm": [
+      87.63506317138672,
+      -245.37818908691406,
+      397.8212890625
+    ],
+    "target_mm": [
+      -1.3338792292927337e-08,
+      -7.85408929004916e-07,
+      -5.300001621246338
+    ],
+    "camera_right": [
+      0.9417418837547302,
+      0.3363363742828369,
+      -0.0
+    ],
+    "camera_up": [
+      -0.2824691832065582,
+      0.7909137606620789,
+      0.5428321361541748
+    ],
+    "towards_camera": [
+      0.18257419764995575,
+      -0.5112077593803406,
+      0.8398413062095642
+    ]
+  }
+}

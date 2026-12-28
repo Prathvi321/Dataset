@@ -1,0 +1,47 @@
+{
+  "role": "The D profile receives intermittent torque from the wheel.",
+  "dimensions_mm_unless_labelled": {
+    "length": 43.55,
+    "shaft_d": 10,
+    "shoulder_d": 14,
+    "shoulder_height": 2,
+    "D_flat_y": -4,
+    "flat_from_z": 14.25,
+    "top_z": 41.45,
+    "top_tap": "M5 nominal",
+    "tap_depth": 13
+  },
+  "inspection": "Check the shoulder face and verify the flat against the wheel bore.",
+  "camera": {
+    "image": "iso.png",
+    "width_px": 1024,
+    "height_px": 1024,
+    "projection": "orthographic",
+    "frame_width_mm": 49.29902032017708,
+    "camera_position_mm": [
+      81.52833557128906,
+      -152.86563110351562,
+      121.58663940429688
+    ],
+    "target_mm": [
+      -0.16682593524456024,
+      0.31279584765434265,
+      -0.956117570400238
+    ],
+    "camera_right": [
+      0.8823529481887817,
+      0.47058823704719543,
+      -0.0
+    ],
+    "camera_up": [
+      -0.27138033509254456,
+      0.5088381171226501,
+      0.8169679045677185
+    ],
+    "towards_camera": [
+      0.38445547223091125,
+      -0.7208539843559265,
+      0.5766832232475281
+    ]
+  }
+}

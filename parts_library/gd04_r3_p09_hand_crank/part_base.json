@@ -1,0 +1,49 @@
+{
+  "role": "The grip and arm form one solid. The D-shaped bore transmits input torque.",
+  "dimensions_mm_unless_labelled": {
+    "throw": 34,
+    "arm": [
+      54,
+      20,
+      6
+    ],
+    "corner_radius": 9.5,
+    "D_bore_d": 10.1,
+    "flat_y": -4.06,
+    "grip_max_d": 13,
+    "grip_height": 27.5
+  },
+  "inspection": "Check grip runout and clearance over the output retainer.",
+  "camera": {
+    "image": "iso.png",
+    "width_px": 1024,
+    "height_px": 1024,
+    "projection": "orthographic",
+    "frame_width_mm": 58.464039117097855,
+    "camera_position_mm": [
+      91.50194549560547,
+      -172.8370361328125,
+      145.46902465820312
+    ],
+    "target_mm": [
+      -2.6513912677764893,
+      5.008182048797607,
+      -6.222468852996826
+    ],
+    "camera_right": [
+      0.8837879300117493,
+      0.4678876996040344,
+      -0.0
+    ],
+    "camera_up": [
+      -0.2816449999809265,
+      0.5319961309432983,
+      0.7985337972640991
+    ],
+    "towards_camera": [
+      0.37362411618232727,
+      -0.7057344913482666,
+      0.6019499897956848
+    ]
+  }
+}
