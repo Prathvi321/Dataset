@@ -1,0 +1,44 @@
+{"edge_id": "E01", "part_a": "p01_bearing_frame_01", "part_b": "p02_support_column_01", "relation": "face seat", "description": "Column end meets mounting face.", "evidence": "design_intent"}
+{"edge_id": "E02", "part_a": "p16_column_screw_05", "part_b": "p01_bearing_frame_01", "relation": "head seat", "description": "Shoulder bears on the mounting plate.", "evidence": "design_intent"}
+{"edge_id": "E03", "part_a": "p16_column_screw_05", "part_b": "p02_support_column_01", "relation": "nominal thread", "description": "10 mm nominal overlap. No thread form or clamp load.", "evidence": "design_intent"}
+{"edge_id": "E04", "part_a": "p03_finned_cylinder_01", "part_b": "p02_support_column_01", "relation": "face seat", "description": "Column end meets mounting face.", "evidence": "design_intent"}
+{"edge_id": "E05", "part_a": "p16_column_screw_01", "part_b": "p03_finned_cylinder_01", "relation": "head seat", "description": "Shoulder bears on the mounting plate.", "evidence": "design_intent"}
+{"edge_id": "E06", "part_a": "p16_column_screw_01", "part_b": "p02_support_column_01", "relation": "nominal thread", "description": "10 mm nominal overlap. No thread form or clamp load.", "evidence": "design_intent"}
+{"edge_id": "E07", "part_a": "p01_bearing_frame_01", "part_b": "p02_support_column_02", "relation": "face seat", "description": "Column end meets mounting face.", "evidence": "design_intent"}
+{"edge_id": "E08", "part_a": "p16_column_screw_06", "part_b": "p01_bearing_frame_01", "relation": "head seat", "description": "Shoulder bears on the mounting plate.", "evidence": "design_intent"}
+{"edge_id": "E09", "part_a": "p16_column_screw_06", "part_b": "p02_support_column_02", "relation": "nominal thread", "description": "10 mm nominal overlap. No thread form or clamp load.", "evidence": "design_intent"}
+{"edge_id": "E10", "part_a": "p03_finned_cylinder_01", "part_b": "p02_support_column_02", "relation": "face seat", "description": "Column end meets mounting face.", "evidence": "design_intent"}
+{"edge_id": "E11", "part_a": "p16_column_screw_02", "part_b": "p03_finned_cylinder_01", "relation": "head seat", "description": "Shoulder bears on the mounting plate.", "evidence": "design_intent"}
+{"edge_id": "E12", "part_a": "p16_column_screw_02", "part_b": "p02_support_column_02", "relation": "nominal thread", "description": "10 mm nominal overlap. No thread form or clamp load.", "evidence": "design_intent"}
+{"edge_id": "E13", "part_a": "p01_bearing_frame_01", "part_b": "p02_support_column_03", "relation": "face seat", "description": "Column end meets mounting face.", "evidence": "design_intent"}
+{"edge_id": "E14", "part_a": "p16_column_screw_07", "part_b": "p01_bearing_frame_01", "relation": "head seat", "description": "Shoulder bears on the mounting plate.", "evidence": "design_intent"}
+{"edge_id": "E15", "part_a": "p16_column_screw_07", "part_b": "p02_support_column_03", "relation": "nominal thread", "description": "10 mm nominal overlap. No thread form or clamp load.", "evidence": "design_intent"}
+{"edge_id": "E16", "part_a": "p03_finned_cylinder_01", "part_b": "p02_support_column_03", "relation": "face seat", "description": "Column end meets mounting face.", "evidence": "design_intent"}
+{"edge_id": "E17", "part_a": "p16_column_screw_03", "part_b": "p03_finned_cylinder_01", "relation": "head seat", "description": "Shoulder bears on the mounting plate.", "evidence": "design_intent"}
+{"edge_id": "E18", "part_a": "p16_column_screw_03", "part_b": "p02_support_column_03", "relation": "nominal thread", "description": "10 mm nominal overlap. No thread form or clamp load.", "evidence": "design_intent"}
+{"edge_id": "E19", "part_a": "p01_bearing_frame_01", "part_b": "p02_support_column_04", "relation": "face seat", "description": "Column end meets mounting face.", "evidence": "design_intent"}
+{"edge_id": "E20", "part_a": "p16_column_screw_08", "part_b": "p01_bearing_frame_01", "relation": "head seat", "description": "Shoulder bears on the mounting plate.", "evidence": "design_intent"}
+{"edge_id": "E21", "part_a": "p16_column_screw_08", "part_b": "p02_support_column_04", "relation": "nominal thread", "description": "10 mm nominal overlap. No thread form or clamp load.", "evidence": "design_intent"}
+{"edge_id": "E22", "part_a": "p03_finned_cylinder_01", "part_b": "p02_support_column_04", "relation": "face seat", "description": "Column end meets mounting face.", "evidence": "design_intent"}
+{"edge_id": "E23", "part_a": "p16_column_screw_04", "part_b": "p03_finned_cylinder_01", "relation": "head seat", "description": "Shoulder bears on the mounting plate.", "evidence": "design_intent"}
+{"edge_id": "E24", "part_a": "p16_column_screw_04", "part_b": "p02_support_column_04", "relation": "nominal thread", "description": "10 mm nominal overlap. No thread form or clamp load.", "evidence": "design_intent"}
+{"edge_id": "E25", "part_a": "p01_bearing_frame_01", "part_b": "p04_main_bushing_01", "relation": "housing", "description": "Nominal line-to-line seat. Retention method open.", "evidence": "design_intent"}
+{"edge_id": "E26", "part_a": "p04_main_bushing_01", "part_b": "p05_crankshaft_01", "relation": "revolute", "description": "Main axis Y. Radial gap 0.04 mm.", "evidence": "ideal constraint"}
+{"edge_id": "E27", "part_a": "p05_crankshaft_01", "part_b": "p06_flywheel_01", "relation": "D coupling", "description": "Flat transmits torque. Centred nominal clearance.", "evidence": "design_intent"}
+{"edge_id": "E28", "part_a": "p06_flywheel_01", "part_b": "p17_flywheel_retainer_01", "relation": "face seat", "description": "Retainer flange touches the rear hub face.", "evidence": "design_intent"}
+{"edge_id": "E29", "part_a": "p17_flywheel_retainer_01", "part_b": "p05_crankshaft_01", "relation": "nominal thread", "description": "Screw enters axial hole at rear.", "evidence": "design_intent"}
+{"edge_id": "E30", "part_a": "p05_crankshaft_01", "part_b": "p08_crankpin_01", "relation": "nominal thread", "description": "Shoulder seats on crank web at 20 mm throw.", "evidence": "design_intent"}
+{"edge_id": "E31", "part_a": "p08_crankpin_01", "part_b": "p09_big_end_bush_01", "relation": "revolute", "description": "Rotates freely at the big end.", "evidence": "ideal constraint"}
+{"edge_id": "E32", "part_a": "p09_big_end_bush_01", "part_b": "p07_connecting_rod_01", "relation": "housing", "description": "Bush seated in large eye.", "evidence": "design_intent"}
+{"edge_id": "E33", "part_a": "p07_connecting_rod_01", "part_b": "p10_small_end_bush_01", "relation": "housing", "description": "Bush seated in small eye.", "evidence": "design_intent"}
+{"edge_id": "E34", "part_a": "p10_small_end_bush_01", "part_b": "p12_wrist_pin_01", "relation": "revolute", "description": "Rod pivots about the wrist axis.", "evidence": "ideal constraint"}
+{"edge_id": "E35", "part_a": "p12_wrist_pin_01", "part_b": "p11_piston_01", "relation": "located pin", "description": "Wrist pin held fixed in the piston reference frame.", "evidence": "ideal constraint"}
+{"edge_id": "E36", "part_a": "p11_piston_01", "part_b": "p03_finned_cylinder_01", "relation": "prismatic", "description": "Axial translation along Z with centred clearance.", "evidence": "ideal constraint"}
+{"edge_id": "E37", "part_a": "p13_pin_clip_01", "part_b": "p11_piston_01", "relation": "groove", "description": "Simplified split clip in the boss recess.", "evidence": "design_intent"}
+{"edge_id": "E38", "part_a": "p13_pin_clip_01", "part_b": "p12_wrist_pin_01", "relation": "axial stop", "description": "Nominal gap 0.2 mm at centred pin.", "evidence": "geometry"}
+{"edge_id": "E39", "part_a": "p14_upper_ring_01", "part_b": "p11_piston_01", "relation": "groove", "description": "Rigid split ring moves with piston.", "evidence": "design_intent"}
+{"edge_id": "E40", "part_a": "p14_upper_ring_01", "part_b": "p03_finned_cylinder_01", "relation": "radial clearance", "description": "0.03 mm radial gap. No contact law.", "evidence": "geometry"}
+{"edge_id": "E41", "part_a": "p13_pin_clip_02", "part_b": "p11_piston_01", "relation": "groove", "description": "Simplified split clip in the boss recess.", "evidence": "design_intent"}
+{"edge_id": "E42", "part_a": "p13_pin_clip_02", "part_b": "p12_wrist_pin_01", "relation": "axial stop", "description": "Nominal gap 0.2 mm at centred pin.", "evidence": "geometry"}
+{"edge_id": "E43", "part_a": "p15_lower_ring_01", "part_b": "p11_piston_01", "relation": "groove", "description": "Rigid split ring moves with piston.", "evidence": "design_intent"}
+{"edge_id": "E44", "part_a": "p15_lower_ring_01", "part_b": "p03_finned_cylinder_01", "relation": "radial clearance", "description": "0.03 mm radial gap. No contact law.", "evidence": "geometry"}

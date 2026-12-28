@@ -1,0 +1,91 @@
+{
+  "part_ref": "p08_crankpin",
+  "part_number": 8,
+  "name": "Crankpin",
+  "category": "joint",
+  "role": "Couples the rotating web to the rod at the large eye.",
+  "material_ref": "steel4140",
+  "dimensions_mm_unless_labelled": {
+    "shoulder_d": 12,
+    "shoulder_length": 13.5,
+    "head_d": 19,
+    "head_t": 5,
+    "stem": "M8 nominal",
+    "stem_length": 10,
+    "socket_AF": 6,
+    "socket_depth": 4
+  },
+  "inspection": "Check head retention, seating and axial float.",
+  "appearance_srgb": "#A5B4BD",
+  "cad_size_xyz_mm": [
+    19.0,
+    28.5,
+    19.0
+  ],
+  "geometry_frame": "CAD bounding box midpoint, +Z up, mm. Coordinate dimensions refer to the functional axes in the assembled reference pose.",
+  "assets": {
+    "glb": "model.glb",
+    "step": "model.step",
+    "image": "iso.png",
+    "front": "front.svg",
+    "top": "top.svg",
+    "right": "right.svg"
+  },
+  "mesh_statistics": {
+    "vertices": 1692,
+    "triangles": 3380,
+    "volume_mm3": 3322.1155709,
+    "surface_area_mm2": 1708.842826,
+    "bounds_size_mm": [
+      19.0,
+      28.5,
+      19.0
+    ],
+    "min_triangle_area_mm2": 9.037034595849036e-05,
+    "connected_shells": 1,
+    "watertight": true,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "winding_consistent": true,
+    "outward": true,
+    "unused_vertices": 0,
+    "duplicate_faces": 0,
+    "degenerate_faces": 0,
+    "cad_volume_mm3": 3322.404881006526,
+    "volume_error_percent": 0.0087079,
+    "max_size_error_mm": 0.0
+  },
+  "camera": {
+    "image": "iso.png",
+    "width_px": 1024,
+    "height_px": 1024,
+    "projection": "orthographic",
+    "frame_width_mm": 30.152568593621254,
+    "camera_position_mm": [
+      67.20989990234375,
+      -120.36114501953125,
+      69.40097045898438
+    ],
+    "target_mm": [
+      -0.6807565093040466,
+      -3.5599892139434814,
+      -1.4097224473953247
+    ],
+    "camera_right": [
+      0.8645617961883545,
+      0.5025265216827393,
+      -0.0
+    ],
+    "camera_up": [
+      -0.23329144716262817,
+      0.4013616442680359,
+      0.8857109546661377
+    ],
+    "towards_camera": [
+      0.4450932741165161,
+      -0.7657518982887268,
+      0.4642370939254761
+    ],
+    "part_ref": "p08_crankpin"
+  }
+}

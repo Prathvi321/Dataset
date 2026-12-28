@@ -1,0 +1,338 @@
+[
+  {
+    "instance_id": "p01_bearing_frame_01",
+    "motion_group": "fixed",
+    "material_ref": "al6061",
+    "mass_kg": 0.8323014903344947,
+    "centroid_m": [
+      -2.7652037041549835e-16,
+      0.014502622360338465,
+      -0.04572579997007138
+    ],
+    "Iyy_centroid_kg_m2": 0.0011120932203868453
+  },
+  {
+    "instance_id": "p02_support_column_01",
+    "motion_group": "fixed",
+    "material_ref": "steel4140",
+    "mass_kg": 0.0969443656619043,
+    "centroid_m": [
+      -0.045999999999999895,
+      -0.019000000000000003,
+      -0.0024999999999999684
+    ],
+    "Iyy_centroid_kg_m2": 5.5528142806288246e-05
+  },
+  {
+    "instance_id": "p02_support_column_02",
+    "motion_group": "fixed",
+    "material_ref": "steel4140",
+    "mass_kg": 0.0969443656619043,
+    "centroid_m": [
+      0.04600000000000011,
+      -0.019000000000000003,
+      -0.0024999999999999684
+    ],
+    "Iyy_centroid_kg_m2": 5.552814280628833e-05
+  },
+  {
+    "instance_id": "p02_support_column_03",
+    "motion_group": "fixed",
+    "material_ref": "steel4140",
+    "mass_kg": 0.0969443656619043,
+    "centroid_m": [
+      -0.045999999999999895,
+      0.019000000000000003,
+      -0.0024999999999999684
+    ],
+    "Iyy_centroid_kg_m2": 5.5528142806288246e-05
+  },
+  {
+    "instance_id": "p02_support_column_04",
+    "motion_group": "fixed",
+    "material_ref": "steel4140",
+    "mass_kg": 0.0969443656619043,
+    "centroid_m": [
+      0.04600000000000011,
+      0.019000000000000003,
+      -0.0024999999999999684
+    ],
+    "Iyy_centroid_kg_m2": 5.552814280628833e-05
+  },
+  {
+    "instance_id": "p03_finned_cylinder_01",
+    "motion_group": "fixed",
+    "material_ref": "al6061",
+    "mass_kg": 0.38807843863224084,
+    "centroid_m": [
+      1.7120167663093368e-16,
+      4.935990799596113e-18,
+      0.07270876197189133
+    ],
+    "Iyy_centroid_kg_m2": 0.0006001966216287184
+  },
+  {
+    "instance_id": "p04_main_bushing_01",
+    "motion_group": "fixed",
+    "material_ref": "bronze954",
+    "mass_kg": 0.04836853201320493,
+    "centroid_m": [
+      -1.0246432359288666e-19,
+      0.030137714787407482,
+      1.8393241180254766e-16
+    ],
+    "Iyy_centroid_kg_m2": 5.3498504609332834e-06
+  },
+  {
+    "instance_id": "p05_crankshaft_01",
+    "motion_group": "crank",
+    "material_ref": "steel4140",
+    "mass_kg": 0.36813084274798674,
+    "centroid_m": [
+      -3.058650763132842e-16,
+      0.017142312217360674,
+      -0.0009221534926156111
+    ],
+    "Iyy_centroid_kg_m2": 0.0001820222986052861
+  },
+  {
+    "instance_id": "p06_flywheel_01",
+    "motion_group": "crank",
+    "material_ref": "steel4140",
+    "mass_kg": 0.2802345303878112,
+    "centroid_m": [
+      -2.9059106800410476e-16,
+      0.05204337813952338,
+      -4.987596804228393e-05
+    ],
+    "Iyy_centroid_kg_m2": 0.0002282371634988933
+  },
+  {
+    "instance_id": "p07_connecting_rod_01",
+    "motion_group": "rod",
+    "material_ref": "steel4140",
+    "mass_kg": 0.07378603693388626,
+    "centroid_m": [
+      5.57276612133994e-17,
+      7.709594873441393e-17,
+      0.0537418677705328
+    ],
+    "Iyy_centroid_kg_m2": 7.179980215153138e-05
+  },
+  {
+    "instance_id": "p08_crankpin_01",
+    "motion_group": "crank",
+    "material_ref": "steel4140",
+    "mass_kg": 0.026080878315901234,
+    "centroid_m": [
+      2.2982259749750374e-18,
+      -0.0015532450723307722,
+      0.02000000000000018
+    ],
+    "Iyy_centroid_kg_m2": 7.445844643581183e-07
+  },
+  {
+    "instance_id": "p09_big_end_bush_01",
+    "motion_group": "rod",
+    "material_ref": "bronze954",
+    "mass_kg": 0.007762672939958095,
+    "centroid_m": [
+      -7.506191151385358e-19,
+      8.353553849797542e-20,
+      0.020000000000000157
+    ],
+    "Iyy_centroid_kg_m2": 3.8953442132992343e-07
+  },
+  {
+    "instance_id": "p10_small_end_bush_01",
+    "motion_group": "rod",
+    "material_ref": "bronze954",
+    "mass_kg": 0.006656090910028218,
+    "centroid_m": [
+      -2.3151633971558653e-20,
+      1.1332927119652552e-19,
+      0.10000000000000014
+    ],
+    "Iyy_centroid_kg_m2": 2.4727677254841663e-07
+  },
+  {
+    "instance_id": "p11_piston_01",
+    "motion_group": "slider",
+    "material_ref": "al6061",
+    "mass_kg": 0.10934975894979088,
+    "centroid_m": [
+      8.141838031620236e-08,
+      -1.996504098040714e-13,
+      0.10743769465417496
+    ],
+    "Iyy_centroid_kg_m2": 3.245253551014198e-05
+  },
+  {
+    "instance_id": "p12_wrist_pin_01",
+    "motion_group": "slider",
+    "material_ref": "steel4140",
+    "mass_kg": 0.017519531255715363,
+    "centroid_m": [
+      -6.529839676725153e-20,
+      -4.0251470466467054e-19,
+      0.1000000000000001
+    ],
+    "Iyy_centroid_kg_m2": 2.9783203134720677e-07
+  },
+  {
+    "instance_id": "p13_pin_clip_01",
+    "motion_group": "slider",
+    "material_ref": "steel4140",
+    "mass_kg": 0.00034342869047327074,
+    "centroid_m": [
+      -0.0002863087155432184,
+      -0.022899999999999997,
+      0.10000000000000024
+    ],
+    "Iyy_centroid_kg_m2": 8.56780137736176e-09
+  },
+  {
+    "instance_id": "p13_pin_clip_02",
+    "motion_group": "slider",
+    "material_ref": "steel4140",
+    "mass_kg": 0.00034342869047327074,
+    "centroid_m": [
+      -0.0002863087155432184,
+      0.022899999999999997,
+      0.10000000000000021
+    ],
+    "Iyy_centroid_kg_m2": 8.567801377364046e-09
+  },
+  {
+    "instance_id": "p14_upper_ring_01",
+    "motion_group": "slider",
+    "material_ref": "steel4140",
+    "mass_kg": 0.0030559262033607397,
+    "centroid_m": [
+      -9.587270061621556e-05,
+      1.6510221930794063e-17,
+      0.11781000000000005
+    ],
+    "Iyy_centroid_kg_m2": 8.863377578971659e-07
+  },
+  {
+    "instance_id": "p15_lower_ring_01",
+    "motion_group": "slider",
+    "material_ref": "steel4140",
+    "mass_kg": 0.004074568271146206,
+    "centroid_m": [
+      9.587270062573262e-05,
+      3.504436756883244e-18,
+      0.11306000000000016
+    ],
+    "Iyy_centroid_kg_m2": 1.1823778850685045e-06
+  },
+  {
+    "instance_id": "p16_column_screw_01",
+    "motion_group": "fixed",
+    "material_ref": "steel4140",
+    "mass_kg": 0.00754344456990065,
+    "centroid_m": [
+      -0.0460000000000003,
+      -0.019000000000000045,
+      0.04525135428368477
+    ],
+    "Iyy_centroid_kg_m2": 4.868884252289736e-07
+  },
+  {
+    "instance_id": "p16_column_screw_02",
+    "motion_group": "fixed",
+    "material_ref": "steel4140",
+    "mass_kg": 0.007543444569900202,
+    "centroid_m": [
+      0.0460000000000001,
+      -0.018999999999999996,
+      0.04525135428368422
+    ],
+    "Iyy_centroid_kg_m2": 4.868884252289297e-07
+  },
+  {
+    "instance_id": "p16_column_screw_03",
+    "motion_group": "fixed",
+    "material_ref": "steel4140",
+    "mass_kg": 0.00754344456990065,
+    "centroid_m": [
+      -0.0460000000000003,
+      0.01899999999999996,
+      0.04525135428368477
+    ],
+    "Iyy_centroid_kg_m2": 4.868884252289736e-07
+  },
+  {
+    "instance_id": "p16_column_screw_04",
+    "motion_group": "fixed",
+    "material_ref": "steel4140",
+    "mass_kg": 0.007543444569900202,
+    "centroid_m": [
+      0.0460000000000001,
+      0.019,
+      0.04525135428368422
+    ],
+    "Iyy_centroid_kg_m2": 4.868884252289297e-07
+  },
+  {
+    "instance_id": "p16_column_screw_05",
+    "motion_group": "fixed",
+    "material_ref": "steel4140",
+    "mass_kg": 0.00754344456990065,
+    "centroid_m": [
+      -0.0460000000000003,
+      -0.018999999999999965,
+      -0.05025135428368476
+    ],
+    "Iyy_centroid_kg_m2": 4.868884252289845e-07
+  },
+  {
+    "instance_id": "p16_column_screw_06",
+    "motion_group": "fixed",
+    "material_ref": "steel4140",
+    "mass_kg": 0.007543444569900202,
+    "centroid_m": [
+      0.0460000000000001,
+      -0.019000000000000003,
+      -0.05025135428368421
+    ],
+    "Iyy_centroid_kg_m2": 4.868884252289334e-07
+  },
+  {
+    "instance_id": "p16_column_screw_07",
+    "motion_group": "fixed",
+    "material_ref": "steel4140",
+    "mass_kg": 0.00754344456990065,
+    "centroid_m": [
+      -0.0460000000000003,
+      0.019000000000000034,
+      -0.05025135428368476
+    ],
+    "Iyy_centroid_kg_m2": 4.868884252289845e-07
+  },
+  {
+    "instance_id": "p16_column_screw_08",
+    "motion_group": "fixed",
+    "material_ref": "steel4140",
+    "mass_kg": 0.007543444569900202,
+    "centroid_m": [
+      0.0460000000000001,
+      0.018999999999999993,
+      -0.05025135428368421
+    ],
+    "Iyy_centroid_kg_m2": 4.868884252289334e-07
+  },
+  {
+    "instance_id": "p17_flywheel_retainer_01",
+    "motion_group": "crank",
+    "material_ref": "steel4140",
+    "mass_kg": 0.015323820829654453,
+    "centroid_m": [
+      -6.04608025912415e-19,
+      0.06114974854141743,
+      2.2174885092539216e-16
+    ],
+    "Iyy_centroid_kg_m2": 6.189692913074291e-07
+  }
+]

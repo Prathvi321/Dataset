@@ -1,0 +1,16 @@
+{
+  "full": {
+    "pairs_screened": 378,
+    "solid_booleans": 53,
+    "threshold_mm3": 1e-05,
+    "peak_common_mm3": 0.0,
+    "interferences": []
+  },
+  "exploded": {
+    "pairs_screened": 378,
+    "solid_booleans": 0,
+    "threshold_mm3": 1e-05,
+    "peak_common_mm3": 0,
+    "interferences": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "method": "New CadQuery build in an empty directory, STEP reimport and fresh GLB export in the same environment. Compared SHA-256 per file.",
+  "matches": 23,
+  "glbs": {
+    "machines/machine_003_geneva_drive/GD04-Motion.glb": "ba0b5a4eb9e2a652f8a021b46ded18cd3cdca7bf42bde4c981236c6d578fdcf2",
+    "machines/machine_003_geneva_drive/assembly_exploded.glb": "50fff364f8b7b524cdeb8a769eed22545c0e69b0091db476aacb3ebb0270b991",
+    "machines/machine_003_geneva_drive/assembly_full.glb": "339c4b329528fc485e232484e74577fdb81d54e6183e91dad44d2fa3f0b6205e",
+    "machines/machine_003_geneva_drive/phase_+020.glb": "a9c2492b34da8f03910e728d98b053db71e0d262a24f8219bbaabba6cbb02c6b",
+    "machines/machine_003_geneva_drive/phase_+045.glb": "c210f6796e9fedee9cf27b61107ed74300d5793b068c3cca8bd428118934ac5a",
+    "machines/machine_003_geneva_drive/phase_+090.glb": "cc0a73e528826af222bf369d641adf438faa21c89298035ebd69dc9a8391952c",
+    "machines/machine_003_geneva_drive/phase_+180.glb": "78b7b55096554ebfb3e40118d991646044481859d6ae7a24f768915604b679f7",
+    "machines/machine_003_geneva_drive/phase_-020.glb": "d30d9f47aff7cc7691e4b9c7937537a47ff723a1c08d3a14acd92bdebcf3878b",
+    "machines/machine_003_geneva_drive/phase_-045.glb": "44319fcf14647698acb7bdd6dd4eeccda7912474ec7b08604f380289d7280441",
+    "parts_library/p01_base_plate/model.glb": "90752b1132f79b41d5a9862663643b220511e3bee76cd67477ffd08a313c02a7",
+    "parts_library/p02_flanged_bushing/model.glb": "7ad5eb3d45834df344294e4efbfaec59167a0e22e45a2b55df183ae1e560f9a1",
+    "parts_library/p03_input_shaft/model.glb": "dc8436b56adb6fe6472d981de22b0c01d70409280dc258d891d0a5358f8abb27",
+    "parts_library/p04_output_shaft/model.glb": "7864db995db454848668185c8e33f54c04120910fa58d20c0d28979a45674c7e",
+    "parts_library/p05_drive_crank/model.glb": "b51925f12a693d2059a9c7bf02f8d8b01e7b093182ce2c9d162312765edb76f7",
+    "parts_library/p06_index_pin/model.glb": "c0e3685816ebbfd8cab4ec12c9d297ad2803e2ccaabf9d77ae8721d4a790864a",
+    "parts_library/p07_geneva_wheel/model.glb": "51ab0ecf2e099bc754f3f3cfbed2e466e7cf04a5e9e21534dbf16f899685c694",
+    "parts_library/p08_upper_collar/model.glb": "4d22d68ee4ca415563ee934ffd821c2b35f81aea5b02cae2069a26f02abb5a17",
+    "parts_library/p09_hand_crank/model.glb": "b2e655ce3f305b9627b81ac1d0ac4a0828888349e7f4f7f98e4fbfbe238118f2",
+    "parts_library/p10_mount_screw/model.glb": "f0aee55be0fe15a307bac918051fd09d320a2e3d499f3f12ddb887f284dfccad",
+    "parts_library/p11_input_thrust_washer/model.glb": "855ccee4e4ac19b36ca73a74fbec19794d185083a6f641ca6db1abea3fc523a6",
+    "parts_library/p12_output_spacer/model.glb": "daf7d5c567d52be4e7bb96881f5e1f2659d3d7d4fe7eb1efd3989f108350fda4",
+    "parts_library/p13_cap_washer/model.glb": "736270c3e6704eb3927012cf496ffd5119407ebb6ac92595d5dc9ff6d9521d42",
+    "parts_library/p14_retaining_screw/model.glb": "4cc802e268c2fce8a13af12ff697b2a69506f2008b4da9a9d0f0c79a0896f817"
+  }
+}

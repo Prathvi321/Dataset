@@ -1,0 +1,103 @@
+{
+  "part_ref": "p07_connecting_rod",
+  "part_number": 7,
+  "name": "Connecting rod",
+  "category": "link",
+  "role": "Keeps a constant distance between the two pin axes.",
+  "material_ref": "steel4140",
+  "dimensions_mm_unless_labelled": {
+    "centre_distance": 80,
+    "big_end_OD_ID": [
+      24,
+      16
+    ],
+    "small_end_OD_ID": [
+      19,
+      14
+    ],
+    "boss_width": 12,
+    "web_t": 8,
+    "web_end_widths": [
+      16,
+      12
+    ],
+    "window_width": 5,
+    "window_end_centres_from_big_end": [
+      19,
+      62
+    ]
+  },
+  "inspection": "Check parallelism of both eyes and the centre distance after bushing.",
+  "appearance_srgb": "#DC812C",
+  "cad_size_xyz_mm": [
+    24.0,
+    12.0,
+    101.5
+  ],
+  "geometry_frame": "CAD bounding box midpoint, +Z up, mm. Coordinate dimensions refer to the functional axes in the assembled reference pose.",
+  "assets": {
+    "glb": "model.glb",
+    "step": "model.step",
+    "image": "iso.png",
+    "front": "front.svg",
+    "top": "top.svg",
+    "right": "right.svg"
+  },
+  "mesh_statistics": {
+    "vertices": 3062,
+    "triangles": 6132,
+    "volume_mm3": 9399.2493596,
+    "surface_area_mm2": 6310.229187,
+    "bounds_size_mm": [
+      24.0,
+      12.0,
+      101.5
+    ],
+    "min_triangle_area_mm2": 0.10661963114216633,
+    "connected_shells": 1,
+    "watertight": true,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "winding_consistent": true,
+    "outward": true,
+    "unused_vertices": 0,
+    "duplicate_faces": 0,
+    "degenerate_faces": 0,
+    "cad_volume_mm3": 9399.495150813536,
+    "volume_error_percent": 0.0026149,
+    "max_size_error_mm": 0.0
+  },
+  "camera": {
+    "image": "iso.png",
+    "width_px": 1024,
+    "height_px": 1024,
+    "projection": "orthographic",
+    "frame_width_mm": 114.09236490726471,
+    "camera_position_mm": [
+      154.9552001953125,
+      -427.4626159667969,
+      187.00267028808594
+    ],
+    "target_mm": [
+      -0.04329623281955719,
+      0.11943267285823822,
+      -0.06445768475532532
+    ],
+    "camera_right": [
+      0.9401361346244812,
+      0.34079933166503906,
+      -0.0
+    ],
+    "camera_up": [
+      -0.12963660061359406,
+      0.3576182425022125,
+      0.9248262643814087
+    ],
+    "towards_camera": [
+      0.3151801526546478,
+      -0.8694624900817871,
+      0.38038983941078186
+    ],
+    "part_ref": "p07_connecting_rod"
+  }
+}

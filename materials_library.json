@@ -1,0 +1,142 @@
+{
+  "aluminium_alloy": {
+    "candidate": "Aluminium alloy",
+    "reason": "Keeps a bulky port block light.",
+    "tradeoff": "Bore wear or differential thermal expansion can alter tip clearance.",
+    "alternative": "Cast iron adds mass and changes the expansion pairing.",
+    "sources": [
+      "S02",
+      "S12"
+    ],
+    "status": "engineering hypothesis, grade and properties unverified"
+  },
+  "cast_iron": {
+    "candidate": "Grey cast iron",
+    "reason": "Supports journal seats and cover loads in a compact section.",
+    "tradeoff": "Higher mass than aluminium and sensitivity to tensile stress at lugs.",
+    "alternative": "An aluminium cover would need its seats and stiffness rechecked.",
+    "sources": [
+      "S02"
+    ],
+    "status": "engineering hypothesis, grade and properties unverified"
+  },
+  "case_steel": {
+    "candidate": "Case-hardened steel",
+    "reason": "Hard working surfaces and a tougher core suit repeated rolling and sliding contact.",
+    "tradeoff": "Heat treatment and finishing can change the profile or journal size.",
+    "alternative": "A different steel route would require a fresh wear and fatigue review.",
+    "sources": [
+      "S02",
+      "S03"
+    ],
+    "status": "engineering hypothesis, grade and properties unverified"
+  },
+  "bronze": {
+    "candidate": "Bearing bronze",
+    "reason": "Provides a replaceable sliding surface against a steel rotor.",
+    "tradeoff": "Film loss, particles and heat can accelerate scoring.",
+    "alternative": "A lined steel bearing changes the fit and lubrication requirements.",
+    "sources": [
+      "S02",
+      "S10",
+      "S12"
+    ],
+    "status": "engineering hypothesis, grade and properties unverified"
+  },
+  "nbr": {
+    "candidate": "Nitrile rubber, NBR",
+    "reason": "Candidate for service with compatible mineral oil.",
+    "tradeoff": "Swelling and loss of elasticity depend on fluid formulation and temperature.",
+    "alternative": "Screen FKM against the specific fluid before any substitution.",
+    "sources": [
+      "S11"
+    ],
+    "status": "engineering hypothesis, grade and properties unverified"
+  },
+  "steel": {
+    "candidate": "Engineering steel",
+    "reason": "Transfers clamp, shear or torque loads in compact hardware.",
+    "tradeoff": "Fatigue, corrosion and local bearing stress depend on grade and fit.",
+    "alternative": "A corrosion-resistant grade would need a separate strength and galling review.",
+    "sources": [],
+    "status": "engineering hypothesis, grade and properties unverified"
+  },
+  "al6061": {
+    "candidate": "6061-T6 aluminium",
+    "density_kg_m3": 2700,
+    "yield_reference_Pa": 276000000.0,
+    "yield_basis": "typical tensile yield",
+    "role": "Lower inertia of the hand crank and lower base mass.",
+    "risk": "Bushing seats and mounting lands need checks for local deformation.",
+    "alternative": "A steel plate increases mass but can stiffen the frame.",
+    "sources": [
+      "S08"
+    ],
+    "status": "Candidate for conditional calculations. No material certification or allowable stress.",
+    "friction_coefficient": null,
+    "friction_note": "Specify both surfaces, lubrication and speed before assigning friction. S13 concerns a different bronze."
+  },
+  "steel4140": {
+    "candidate": "AISI 4140 steel, quenched and tempered",
+    "density_kg_m3": 7850,
+    "yield_reference_Pa": 860000000.0,
+    "yield_basis": "typical for the cited Q&T condition, approximately 28\u201332 HRC",
+    "role": "Tough core for the wheel, pin, and drive members. Common density proxy for nominal hardware.",
+    "risk": "Steel-on-steel sliding needs suitable finish and lubrication. Hardening may distort the slots.",
+    "alternative": "Use a replaceable rolling follower after revisiting clearance and inertia.",
+    "sources": [
+      "S09",
+      "S04"
+    ],
+    "status": "Candidate for conditional calculations. No material certification or allowable stress.",
+    "friction_coefficient": null,
+    "friction_note": "Specify both surfaces, lubrication and speed before assigning friction. S13 concerns a different bronze."
+  },
+  "bronze954": {
+    "candidate": "C95400 aluminium bronze, M02 centrifugal cast stock",
+    "density_kg_m3": 7450,
+    "yield_reference_Pa": 206842719.0,
+    "yield_basis": "cited 30000 psi minimum at 0.5% extension, converted to Pa",
+    "role": "Replaceable journal and thrust surfaces against the shafts.",
+    "risk": "Sliding wear and temperature depend on load, lubricant, alignment and surface condition.",
+    "alternative": "A lined bushing would require a new fit and wear assessment.",
+    "sources": [
+      "S10",
+      "S11",
+      "S12"
+    ],
+    "status": "Candidate for conditional calculations. No material certification or allowable stress.",
+    "friction_coefficient": null,
+    "friction_note": "Specify both surfaces, lubrication and speed before assigning friction. S13 concerns a different bronze."
+  },
+  "sc50_al6061": {
+    "candidate": "6061-T6 aluminium",
+    "density_kg_m3": 2700,
+    "yield_reference_Pa": 276000000.0,
+    "yield_basis": "typical tensile yield",
+    "role": "Lightweight density proxy for the frame, piston and finned cylinder. Sliding surfaces would require tribological review.",
+    "risk": "Bushing seats and mounting lands need checks for local deformation.",
+    "alternative": "A steel plate increases mass but can stiffen the frame.",
+    "sources": [
+      "S08"
+    ],
+    "status": "Candidate for conditional calculations. No material certification or allowable stress.",
+    "friction_coefficient": null,
+    "friction_note": "Specify both surfaces, lubrication and speed before assigning friction. S13 concerns a different bronze."
+  },
+  "sc50_steel4140": {
+    "candidate": "AISI 4140 steel, quenched and tempered",
+    "density_kg_m3": 7850,
+    "yield_reference_Pa": 860000000.0,
+    "yield_basis": "typical for the cited Q&T condition, approximately 28\u201332 HRC",
+    "role": "Density proxy for steel parts including pins, rod, screws, clips and rigid rings. No spring or surface treatment specification.",
+    "risk": "Steel-on-steel sliding needs suitable finish and lubrication. Finishing and hardening may change dimensions.",
+    "alternative": "Consider dedicated ring and spring stock, with material-specific fits.",
+    "sources": [
+      "S09"
+    ],
+    "status": "Candidate for conditional calculations. No material certification or allowable stress.",
+    "friction_coefficient": null,
+    "friction_note": "Specify both surfaces, lubrication and speed before assigning friction. S13 concerns a different bronze."
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "part_ref": "p03_finned_cylinder",
+  "part_number": 3,
+  "name": "Finned cylinder",
+  "category": "guide",
+  "role": "Constrains the piston to the Z direction. Eight fins identify the barrel.",
+  "material_ref": "al6061",
+  "dimensions_mm_unless_labelled": {
+    "bore_d": 50,
+    "barrel_OD": 60,
+    "z_extent": [
+      40,
+      128
+    ],
+    "flange_xyz": [
+      112,
+      68,
+      10
+    ],
+    "corner_R": 9,
+    "post_pitch": [
+      92,
+      38
+    ],
+    "clearance_d": 6.6,
+    "fin_count": 8,
+    "fin_OD": 69,
+    "fin_thickness": 3,
+    "fin_pitch": 10,
+    "first_fin_z": 55
+  },
+  "inspection": "Measure the bore at several heights and verify its axis crosses the crank axis.",
+  "appearance_srgb": "#107C83",
+  "cad_size_xyz_mm": [
+    112.0,
+    69.0,
+    88.0
+  ],
+  "geometry_frame": "CAD bounding box midpoint, +Z up, mm. Coordinate dimensions refer to the functional axes in the assembled reference pose.",
+  "assets": {
+    "glb": "model.glb",
+    "step": "model.step",
+    "image": "iso.png",
+    "front": "front.svg",
+    "top": "top.svg",
+    "right": "right.svg"
+  },
+  "mesh_statistics": {
+    "vertices": 13814,
+    "triangles": 27644,
+    "volume_mm3": 143731.1338301,
+    "surface_area_mm2": 58960.198362,
+    "bounds_size_mm": [
+      112.0,
+      68.999252,
+      88.0
+    ],
+    "min_triangle_area_mm2": 0.06880758510669693,
+    "connected_shells": 1,
+    "watertight": true,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "winding_consistent": true,
+    "outward": true,
+    "unused_vertices": 0,
+    "duplicate_faces": 0,
+    "degenerate_faces": 0,
+    "cad_volume_mm3": 143732.75504897808,
+    "volume_error_percent": 0.0011279,
+    "max_size_error_mm": 0.000748
+  },
+  "camera": {
+    "image": "iso.png",
+    "width_px": 1024,
+    "height_px": 1024,
+    "projection": "orthographic",
+    "frame_width_mm": 144.29724216461182,
+    "camera_position_mm": [
+      274.01416015625,
+      -471.4222412109375,
+      280.62811279296875
+    ],
+    "target_mm": [
+      -2.8208696842193604,
+      4.8531036376953125,
+      -8.113823890686035
+    ],
+    "camera_right": [
+      0.8645617961883545,
+      0.5025265216827393,
+      -0.0
+    ],
+    "camera_up": [
+      -0.23329144716262817,
+      0.4013616442680359,
+      0.8857109546661377
+    ],
+    "towards_camera": [
+      0.4450932741165161,
+      -0.7657518982887268,
+      0.4642370939254761
+    ],
+    "part_ref": "p03_finned_cylinder"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "part_ref": "p10_cover_screw",
+  "part_number": 10,
+  "name": "Cover screw",
+  "category": "fastener",
+  "material_ref": "steel",
+  "role": "Holds the cover stack together through a nominal rear thread.",
+  "dimensions_mm_unless_labelled": {
+    "shank_d": 6,
+    "under_head_length": 50,
+    "head_d": 10,
+    "head_height": 6,
+    "hex_across_flats": 5,
+    "thread": "M6 nominal"
+  },
+  "geometry_frame": "millimetres, Z up, CAD bounding box midpoint",
+  "cad_size_xyz_mm": [
+    10.0,
+    10.0,
+    56.0
+  ],
+  "render_finish": "Steel 91A1B1",
+  "srgb_hex": "#91A1B1",
+  "assets": {
+    "glb": "model.glb",
+    "step": "model.step",
+    "image": "iso.png"
+  },
+  "mesh_statistics": {
+    "vertices": 1132,
+    "triangles": 2260,
+    "volume_mm3": 1809.0201665,
+    "surface_area_mm2": 1348.637851,
+    "bounds_size_mm": [
+      10.0,
+      10.0,
+      56.0
+    ],
+    "min_triangle_area_mm2": 5.083380498760448e-05,
+    "connected_shells": 1,
+    "watertight": true,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "winding_consistent": true,
+    "outward": true,
+    "unused_vertices": 0,
+    "duplicate_faces": 0,
+    "degenerate_faces": 0,
+    "cad_volume_mm3": 1809.1783693,
+    "volume_error_percent": 0.0087445,
+    "max_size_error_mm": 0.0
+  },
+  "camera": {
+    "image": "iso.png",
+    "width_px": 1024,
+    "height_px": 1024,
+    "projection": "orthographic",
+    "frame_width_mm": 61.752837151288986,
+    "camera_position_mm": [
+      110.96720123291016,
+      -208.0634765625,
+      125.36749267578125
+    ],
+    "target_mm": [
+      0.2645465135574341,
+      -0.4960213005542755,
+      0.8270211219787598
+    ],
+    "camera_right": [
+      0.882352888584137,
+      0.4705882668495178,
+      -0.0
+    ],
+    "camera_up": [
+      -0.22018246352672577,
+      0.4128420650959015,
+      0.8837878108024597
+    ],
+    "towards_camera": [
+      0.41590020060539246,
+      -0.7798128128051758,
+      0.4678876996040344
+    ],
+    "part_ref": "p10_cover_screw"
+  }
+}

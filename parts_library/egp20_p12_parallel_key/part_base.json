@@ -1,0 +1,83 @@
+{
+  "part_ref": "p12_parallel_key",
+  "part_number": 12,
+  "name": "Parallel key",
+  "category": "torque transfer",
+  "material_ref": "steel",
+  "role": "Couples a mating hub to the protruding drive shaft. The external hub is outside the model.",
+  "dimensions_mm_unless_labelled": {
+    "width": 6,
+    "height": 6,
+    "length": 18
+  },
+  "geometry_frame": "millimetres, Z up, CAD bounding box midpoint",
+  "cad_size_xyz_mm": [
+    6.0,
+    6.0,
+    18.0
+  ],
+  "render_finish": "Steel BCC8D4",
+  "srgb_hex": "#BCC8D4",
+  "assets": {
+    "glb": "model.glb",
+    "step": "model.step",
+    "image": "iso.png"
+  },
+  "mesh_statistics": {
+    "vertices": 8,
+    "triangles": 12,
+    "volume_mm3": 648.0,
+    "surface_area_mm2": 504.0,
+    "bounds_size_mm": [
+      6.0,
+      6.0,
+      18.0
+    ],
+    "min_triangle_area_mm2": 18.0,
+    "connected_shells": 1,
+    "watertight": true,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "winding_consistent": true,
+    "outward": true,
+    "unused_vertices": 0,
+    "duplicate_faces": 0,
+    "degenerate_faces": 0,
+    "cad_volume_mm3": 648.0,
+    "volume_error_percent": 0.0,
+    "max_size_error_mm": 0.0
+  },
+  "camera": {
+    "image": "iso.png",
+    "width_px": 1024,
+    "height_px": 1024,
+    "projection": "orthographic",
+    "frame_width_mm": 22.859344258904457,
+    "camera_position_mm": [
+      40.979331970214844,
+      -76.83625030517578,
+      46.101749420166016
+    ],
+    "target_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "camera_right": [
+      0.882352888584137,
+      0.4705882668495178,
+      -0.0
+    ],
+    "camera_up": [
+      -0.22018246352672577,
+      0.4128420650959015,
+      0.8837878108024597
+    ],
+    "towards_camera": [
+      0.41590020060539246,
+      -0.7798128128051758,
+      0.4678876996040344
+    ],
+    "part_ref": "p12_parallel_key"
+  }
+}

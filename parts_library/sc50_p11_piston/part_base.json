@@ -1,0 +1,106 @@
+{
+  "part_ref": "p11_piston",
+  "part_number": 11,
+  "name": "Piston",
+  "category": "slider",
+  "role": "Guides the wrist pin and carries the two illustrative split rings.",
+  "material_ref": "al6061",
+  "dimensions_mm_unless_labelled": {
+    "OD": 49.84,
+    "ID": 42,
+    "height": 38,
+    "pin_to_crown": 22,
+    "pin_to_skirt": 16,
+    "crown_t": 11,
+    "pin_bore": 10.06,
+    "pin_boss_OD": 19,
+    "boss_inside_gap": 14,
+    "clip_seat_d": 11.5,
+    "clip_seat_abs_y": [
+      22.35,
+      23.45
+    ],
+    "ring_root_d": 46.4,
+    "lower_groove_z_from_pin": [
+      12,
+      14.12
+    ],
+    "upper_groove_z_from_pin": [
+      17,
+      18.62
+    ]
+  },
+  "inspection": "Check skirt diameter, boss coaxiality, groove width and crown height.",
+  "appearance_srgb": "#D2DCE2",
+  "cad_size_xyz_mm": [
+    49.8400002,
+    49.8400002,
+    38.0000001
+  ],
+  "geometry_frame": "CAD bounding box midpoint, +Z up, mm. Coordinate dimensions refer to the functional axes in the assembled reference pose.",
+  "assets": {
+    "glb": "model.glb",
+    "step": "model.step",
+    "image": "iso.png",
+    "front": "front.svg",
+    "top": "top.svg",
+    "right": "right.svg"
+  },
+  "mesh_statistics": {
+    "vertices": 8474,
+    "triangles": 16952,
+    "volume_mm3": 40497.1869809,
+    "surface_area_mm2": 16840.616777,
+    "bounds_size_mm": [
+      49.838507,
+      49.84,
+      38.0
+    ],
+    "min_triangle_area_mm2": 0.0024908213017624803,
+    "connected_shells": 1,
+    "watertight": true,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "winding_consistent": true,
+    "outward": true,
+    "unused_vertices": 0,
+    "duplicate_faces": 0,
+    "degenerate_faces": 0,
+    "cad_volume_mm3": 40499.91072214476,
+    "volume_error_percent": 0.0067253,
+    "max_size_error_mm": 0.0014932
+  },
+  "camera": {
+    "image": "iso.png",
+    "width_px": 1024,
+    "height_px": 1024,
+    "projection": "orthographic",
+    "frame_width_mm": 65.88131189346313,
+    "camera_position_mm": [
+      137.4990234375,
+      -236.5562744140625,
+      143.4125213623047
+    ],
+    "target_mm": [
+      0.0004412623238749802,
+      0.0004289601056370884,
+      9.209118800868055e-09
+    ],
+    "camera_right": [
+      0.8645617961883545,
+      0.5025265216827393,
+      -0.0
+    ],
+    "camera_up": [
+      -0.23329144716262817,
+      0.4013616442680359,
+      0.8857109546661377
+    ],
+    "towards_camera": [
+      0.4450932741165161,
+      -0.7657518982887268,
+      0.4642370939254761
+    ],
+    "part_ref": "p11_piston"
+  }
+}

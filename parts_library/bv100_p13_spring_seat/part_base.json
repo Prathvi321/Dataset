@@ -1,0 +1,87 @@
+{
+  "part_ref": "p13_spring_seat",
+  "part_number": 13,
+  "name": "Spring seat washer",
+  "category": "washer",
+  "role": "Provides the bearing face between the retaining clip and spring.",
+  "units": "mm",
+  "dimensions": {
+    "bore_diameter": 20.5,
+    "outside_diameter": 30,
+    "thickness": 2
+  },
+  "geometry_frame": "local XYZ, +Z up, CAD bounding box midpoint at origin",
+  "cad_size_xyz_mm": [
+    2.0,
+    30.0,
+    30.0
+  ],
+  "appearance": {
+    "finish": "Satin steel finish",
+    "srgb": "#D5DBE1",
+    "metallic_factor": 0.69,
+    "roughness_factor": 0.33
+  },
+  "assets": {
+    "glb": "model.glb",
+    "step": "model.step",
+    "image": "iso.png"
+  },
+  "mesh_statistics": {
+    "vertices": 1200,
+    "triangles": 2400,
+    "volume_mm3": 753.5344325,
+    "surface_area_mm2": 1070.829491,
+    "bounds_size_mm": [
+      2.0,
+      30.0,
+      30.0
+    ],
+    "min_triangle_area_mm2": 0.21467084529462427,
+    "connected_shells": 1,
+    "watertight": true,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "winding_consistent": true,
+    "outward": true,
+    "unused_vertices": 0,
+    "duplicate_faces": 0,
+    "degenerate_faces": 0,
+    "cad_volume_mm3": 753.589538,
+    "volume_error_percent": 0.0073124,
+    "max_size_error_mm": 0.0
+  },
+  "camera": {
+    "image": "iso.png",
+    "width_px": 1024,
+    "height_px": 1024,
+    "projection": "orthographic",
+    "frame_width_mm": 33.848173916339874,
+    "camera_position_mm": [
+      121.95022583007812,
+      -62.538578033447266,
+      50.03086471557617
+    ],
+    "target_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "camera_right": [
+      0.45631664991378784,
+      0.889817476272583,
+      -0.0
+    ],
+    "camera_up": [
+      -0.30513474345207214,
+      0.1564793586730957,
+      0.9393651485443115
+    ],
+    "towards_camera": [
+      0.8358635306358337,
+      -0.4286479651927948,
+      0.34291836619377136
+    ],
+    "part_ref": "p13_spring_seat"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "part_ref": "p06_flywheel",
+  "part_number": 6,
+  "name": "Flywheel",
+  "category": "rotor",
+  "role": "Places mass away from the axis to store rotational energy.",
+  "material_ref": "steel4140",
+  "dimensions_mm_unless_labelled": {
+    "rim_OD": 76,
+    "rim_ID": 62,
+    "rim_width": 12,
+    "hub_OD": 27,
+    "hub_length": 17.95,
+    "web_d": 66,
+    "web_t": 6,
+    "bore_d": 16.1,
+    "flat_z": -6.06,
+    "relief_count": 6,
+    "relief_d": 12,
+    "bolt_circle_d": 44
+  },
+  "inspection": "Verify D fit, axial gaps, runout and balance separately.",
+  "appearance_srgb": "#425F76",
+  "cad_size_xyz_mm": [
+    76.0,
+    17.95,
+    76.0
+  ],
+  "geometry_frame": "CAD bounding box midpoint, +Z up, mm. Coordinate dimensions refer to the functional axes in the assembled reference pose.",
+  "assets": {
+    "glb": "model.glb",
+    "step": "model.step",
+    "image": "iso.png",
+    "front": "front.svg",
+    "top": "top.svg",
+    "right": "right.svg"
+  },
+  "mesh_statistics": {
+    "vertices": 7800,
+    "triangles": 15624,
+    "volume_mm3": 35697.8974609,
+    "surface_area_mm2": 14632.398046,
+    "bounds_size_mm": [
+      75.999626,
+      17.950001,
+      75.999252
+    ],
+    "min_triangle_area_mm2": 0.1682337875822668,
+    "connected_shells": 1,
+    "watertight": true,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "winding_consistent": true,
+    "outward": true,
+    "unused_vertices": 0,
+    "duplicate_faces": 0,
+    "degenerate_faces": 0,
+    "cad_volume_mm3": 35698.66629144092,
+    "volume_error_percent": 0.0021537,
+    "max_size_error_mm": 0.000748
+  },
+  "camera": {
+    "image": "iso.png",
+    "width_px": 1024,
+    "height_px": 1024,
+    "projection": "orthographic",
+    "frame_width_mm": 86.3337591290474,
+    "camera_position_mm": [
+      165.63192749023438,
+      -285.1831970214844,
+      172.7555694580078
+    ],
+    "target_mm": [
+      0.00015268541756086051,
+      -0.2252626121044159,
+      -0.0001728162169456482
+    ],
+    "camera_right": [
+      0.8645617961883545,
+      0.5025265216827393,
+      -0.0
+    ],
+    "camera_up": [
+      -0.23329144716262817,
+      0.4013616442680359,
+      0.8857109546661377
+    ],
+    "towards_camera": [
+      0.4450932741165161,
+      -0.7657518982887268,
+      0.4642370939254761
+    ],
+    "part_ref": "p06_flywheel"
+  }
+}

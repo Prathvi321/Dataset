@@ -1,0 +1,93 @@
+{
+  "part_ref": "p08_swivel_base",
+  "part_number": 8,
+  "name": "Swivel base",
+  "category": "frame",
+  "role": "Locates the swivel axis and provides three bench mounting points.",
+  "units": "mm",
+  "dimensions": {
+    "disc_diameter": 180,
+    "disc_thickness": 18,
+    "pilot_diameter": 60,
+    "pilot_height": 4,
+    "mount_holes": 3,
+    "mount_hole_diameter": 11,
+    "mount_pitch_circle": 200,
+    "slot_radius": 66,
+    "slot_width": 11
+  },
+  "geometry_frame": "local XYZ, +Z up, CAD bounding box midpoint at origin",
+  "cad_size_xyz_mm": [
+    206.0,
+    205.20508076,
+    22.0
+  ],
+  "appearance": {
+    "finish": "Blue graphite enamel",
+    "srgb": "#2B4357",
+    "metallic_factor": 0.25,
+    "roughness_factor": 0.39
+  },
+  "assets": {
+    "glb": "model.glb",
+    "step": "model.step",
+    "image": "iso.png"
+  },
+  "mesh_statistics": {
+    "vertices": 7526,
+    "triangles": 15068,
+    "volume_mm3": 448347.7728962,
+    "surface_area_mm2": 74354.724731,
+    "bounds_size_mm": [
+      205.999123,
+      205.203644,
+      22.0
+    ],
+    "min_triangle_area_mm2": 0.004132296877287445,
+    "connected_shells": 1,
+    "watertight": true,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "winding_consistent": true,
+    "outward": true,
+    "unused_vertices": 0,
+    "duplicate_faces": 0,
+    "degenerate_faces": 0,
+    "cad_volume_mm3": 448361.161987,
+    "volume_error_percent": 0.0029862,
+    "max_size_error_mm": 0.0014368
+  },
+  "camera": {
+    "image": "iso.png",
+    "width_px": 1024,
+    "height_px": 1024,
+    "projection": "orthographic",
+    "frame_width_mm": 236.202210187912,
+    "camera_position_mm": [
+      241.37493896484375,
+      -576.0596923828125,
+      815.3046875
+    ],
+    "target_mm": [
+      11.508004188537598,
+      -14.16270923614502,
+      -1.9999991655349731
+    ],
+    "camera_right": [
+      0.9255469441413879,
+      0.3786328136920929,
+      -0.0
+    ],
+    "camera_up": [
+      -0.3039528727531433,
+      0.7429959774017334,
+      0.5962965488433838
+    ],
+    "towards_camera": [
+      0.22577743232250214,
+      -0.5519004464149475,
+      0.8027642369270325
+    ],
+    "part_ref": "p08_swivel_base"
+  }
+}

@@ -1,0 +1,14 @@
+interface,female_ref,male_ref,type,opening_mm,member_mm,nominal_gap_mm,centred_per_side_mm,illustrative_min_total_gap_mm,illustrative_max_total_gap_mm,assumption
+Skirt in barrel,p03_finned_cylinder,p11_piston,diametral,50,49.84,0.16,0.08,0.12,0.2,Independent worst-case width perturbation +/-0.02 mm on each feature. Illustrative only. No thermal or geometric variation.
+Ring in bore,p03_finned_cylinder,p14_upper_ring,diametral,50,49.94,0.06,0.03,0.02,0.1,Independent worst-case width perturbation +/-0.02 mm on each feature. Illustrative only. No thermal or geometric variation.
+Main journal,p04_main_bushing,p05_crankshaft,diametral,16.08,16,0.08,0.04,0.04,0.12,Independent worst-case width perturbation +/-0.02 mm on each feature. Illustrative only. No thermal or geometric variation.
+Big end,p09_big_end_bush,p08_crankpin,diametral,12.06,12,0.06,0.03,0.02,0.1,Independent worst-case width perturbation +/-0.02 mm on each feature. Illustrative only. No thermal or geometric variation.
+Small end,p10_small_end_bush,p12_wrist_pin,diametral,10.06,10,0.06,0.03,0.02,0.1,Independent worst-case width perturbation +/-0.02 mm on each feature. Illustrative only. No thermal or geometric variation.
+Piston bosses,p11_piston,p12_wrist_pin,diametral,10.06,10,0.06,0.03,0.02,0.1,Independent worst-case width perturbation +/-0.02 mm on each feature. Illustrative only. No thermal or geometric variation.
+Flywheel round portion,p06_flywheel,p05_crankshaft,diametral,16.1,16,0.1,0.05,0.06,0.14,Independent worst-case width perturbation +/-0.02 mm on each feature. Illustrative only. No thermal or geometric variation.
+Column hole,p03_finned_cylinder,p16_column_screw,diametral,6.6,6,0.6,0.3,0.56,0.64,Independent worst-case width perturbation +/-0.02 mm on each feature. Illustrative only. No thermal or geometric variation.
+Upper ring side,p11_piston,p14_upper_ring,total axial,1.62,1.5,0.12,0.06,0.08,0.16,Independent worst-case width perturbation +/-0.02 mm on each feature. Illustrative only. No thermal or geometric variation.
+Lower ring side,p11_piston,p15_lower_ring,total axial,2.12,2,0.12,0.06,0.08,0.16,Independent worst-case width perturbation +/-0.02 mm on each feature. Illustrative only. No thermal or geometric variation.
+Pin clip side,p11_piston,p13_pin_clip,total axial,1.1,1,0.1,0.05,0.06,0.14,Independent worst-case width perturbation +/-0.02 mm on each feature. Illustrative only. No thermal or geometric variation.
+Rod in bosses,p11_piston,p07_connecting_rod,total axial,14,12,2,1.0,1.96,2.04,Independent worst-case width perturbation +/-0.02 mm on each feature. Illustrative only. No thermal or geometric variation.
+Big-end axial room,p08_crankpin,p07_connecting_rod,total axial,13.5,12,1.5,0.75,1.46,1.54,Independent worst-case width perturbation +/-0.02 mm on each feature. Illustrative only. No thermal or geometric variation.

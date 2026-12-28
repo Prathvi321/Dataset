@@ -1,0 +1,90 @@
+{
+  "part_ref": "p14_compression_spring",
+  "part_number": 14,
+  "name": "Compression spring",
+  "category": "compliant element",
+  "role": "Occupies the space between the spring seat and slide nose in the installed pose.",
+  "units": "mm",
+  "dimensions": {
+    "wire_diameter": 2,
+    "mean_coil_diameter": 24,
+    "turns": 5,
+    "installed_length": 16,
+    "free_length_design": 20,
+    "installed_pitch": 2.8
+  },
+  "geometry_frame": "local XYZ, +Z up, CAD bounding box midpoint at origin",
+  "cad_size_xyz_mm": [
+    16.0000002,
+    26.00000591,
+    26.00000591
+  ],
+  "appearance": {
+    "finish": "Spring steel finish",
+    "srgb": "#9CABBD",
+    "metallic_factor": 0.72,
+    "roughness_factor": 0.27
+  },
+  "assets": {
+    "glb": "model.glb",
+    "step": "model.step",
+    "image": "iso.png"
+  },
+  "mesh_statistics": {
+    "vertices": 134514,
+    "triangles": 269024,
+    "volume_mm3": 1183.590794,
+    "surface_area_mm2": 2375.323067,
+    "bounds_size_mm": [
+      16.0,
+      26.0,
+      26.0
+    ],
+    "min_triangle_area_mm2": 0.008076361983531986,
+    "connected_shells": 1,
+    "watertight": true,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "winding_consistent": true,
+    "outward": true,
+    "unused_vertices": 0,
+    "duplicate_faces": 0,
+    "degenerate_faces": 0,
+    "cad_volume_mm3": 1184.35296,
+    "volume_error_percent": 0.0643529,
+    "max_size_error_mm": 5.9e-06
+  },
+  "camera": {
+    "image": "iso.png",
+    "width_px": 1024,
+    "height_px": 1024,
+    "projection": "orthographic",
+    "frame_width_mm": 32.90571644902229,
+    "camera_position_mm": [
+      74.29266357421875,
+      -107.724365234375,
+      63.0030632019043
+    ],
+    "target_mm": [
+      -0.029601791873574257,
+      0.042922694236040115,
+      -0.17086359858512878
+    ],
+    "camera_right": [
+      0.8232128024101257,
+      0.5677329301834106,
+      -0.0
+    ],
+    "camera_up": [
+      -0.24674439430236816,
+      0.3577793836593628,
+      0.9006171226501465
+    ],
+    "towards_camera": [
+      0.5113099813461304,
+      -0.7413995265960693,
+      0.43461349606513977
+    ],
+    "part_ref": "p14_compression_spring"
+  }
+}

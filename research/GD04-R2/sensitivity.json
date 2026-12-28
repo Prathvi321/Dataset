@@ -1,0 +1,75 @@
+{
+  "status": "Hypothetical worst-case arithmetic using independent symmetric bounds. No tolerance specification, compliance, angular misalignment or statistical confidence.",
+  "input_order": [
+    [
+      "bushing ID",
+      "journal OD"
+    ],
+    [
+      "slot width",
+      "pin OD"
+    ],
+    [
+      "two flange heights individually (first)",
+      "second flange height",
+      "output spacer",
+      "input washer",
+      "disc thickness"
+    ],
+    [
+      "lock radius",
+      "concave radius",
+      "projected centre offset"
+    ]
+  ],
+  "rows": [
+    {
+      "quantity": "journal radial",
+      "nominal_mm": 0.04,
+      "absolute_input_variations_mm": [
+        0.01,
+        0.01
+      ],
+      "multiplier": 0.5,
+      "minimum_mm": 0.03,
+      "maximum_mm": 0.05
+    },
+    {
+      "quantity": "slot centred side",
+      "nominal_mm": 0.12,
+      "absolute_input_variations_mm": [
+        0.02,
+        0.01
+      ],
+      "multiplier": 0.5,
+      "minimum_mm": 0.105,
+      "maximum_mm": 0.135
+    },
+    {
+      "quantity": "axial face",
+      "nominal_mm": 0.6,
+      "absolute_input_variations_mm": [
+        0.02,
+        0.02,
+        0.03,
+        0.02,
+        0.02
+      ],
+      "multiplier": 1,
+      "minimum_mm": 0.49,
+      "maximum_mm": 0.71
+    },
+    {
+      "quantity": "dwell nominal radial",
+      "nominal_mm": 0.35,
+      "absolute_input_variations_mm": [
+        0.03,
+        0.03,
+        0.02
+      ],
+      "multiplier": 1,
+      "minimum_mm": 0.27,
+      "maximum_mm": 0.43
+    }
+  ]
+}

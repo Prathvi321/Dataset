@@ -1,0 +1,393 @@
+[
+  {
+    "instance_id": "p01_fixed_body_01",
+    "valid_solid": true,
+    "volume_mm3": 909933.984693,
+    "bbox_mm": [
+      [
+        -88.0,
+        -82.0,
+        18.0
+      ],
+      [
+        82.0,
+        82.0,
+        150.0
+      ]
+    ]
+  },
+  {
+    "instance_id": "p02_nut_anchor_bolt_01",
+    "valid_solid": true,
+    "volume_mm3": 2032.336016,
+    "bbox_mm": [
+      [
+        -35.5055535,
+        -6.5,
+        31.7
+      ],
+      [
+        -20.4944465,
+        6.5,
+        62.0
+      ]
+    ]
+  },
+  {
+    "instance_id": "p03_split_washer_01",
+    "valid_solid": true,
+    "volume_mm3": 231.837781,
+    "bbox_mm": [
+      [
+        -35.4,
+        -7.4,
+        37.0
+      ],
+      [
+        -20.61691122,
+        7.4,
+        39.0
+      ]
+    ]
+  },
+  {
+    "instance_id": "p04_spindle_nut_01",
+    "valid_solid": true,
+    "volume_mm3": 35694.195373,
+    "bbox_mm": [
+      [
+        -44.0000001,
+        -17.0000001,
+        51.7999999
+      ],
+      [
+        -11.9999999,
+        17.0000001,
+        93.0000001
+      ]
+    ]
+  },
+  {
+    "instance_id": "p05_jaw_screw_01",
+    "valid_solid": true,
+    "volume_mm3": 731.907591,
+    "bbox_mm": [
+      [
+        29.5,
+        -37.0,
+        132.5
+      ],
+      [
+        49.5,
+        -27.0,
+        142.5
+      ]
+    ]
+  },
+  {
+    "instance_id": "p05_jaw_screw_02",
+    "valid_solid": true,
+    "volume_mm3": 731.907591,
+    "bbox_mm": [
+      [
+        29.5,
+        27.0,
+        132.5
+      ],
+      [
+        49.5,
+        37.0,
+        142.5
+      ]
+    ]
+  },
+  {
+    "instance_id": "p05_jaw_screw_03",
+    "valid_solid": true,
+    "volume_mm3": 731.907591,
+    "bbox_mm": [
+      [
+        90.5,
+        27.0,
+        132.5
+      ],
+      [
+        110.5,
+        37.0,
+        142.5
+      ]
+    ]
+  },
+  {
+    "instance_id": "p05_jaw_screw_04",
+    "valid_solid": true,
+    "volume_mm3": 731.907591,
+    "bbox_mm": [
+      [
+        90.5,
+        -37.0,
+        132.5
+      ],
+      [
+        110.5,
+        -27.0,
+        142.5
+      ]
+    ]
+  },
+  {
+    "instance_id": "p06_serrated_jaw_plate_01",
+    "valid_solid": true,
+    "volume_mm3": 18622.227687,
+    "bbox_mm": [
+      [
+        42.0,
+        -50.0,
+        125.0
+      ],
+      [
+        50.0,
+        50.0,
+        150.0
+      ]
+    ]
+  },
+  {
+    "instance_id": "p06_serrated_jaw_plate_02",
+    "valid_solid": true,
+    "volume_mm3": 18622.227687,
+    "bbox_mm": [
+      [
+        90.0,
+        -50.0,
+        125.0
+      ],
+      [
+        98.0,
+        50.0,
+        150.0
+      ]
+    ]
+  },
+  {
+    "instance_id": "p07_swivel_lock_nut_01",
+    "valid_solid": true,
+    "volume_mm3": 7929.617155,
+    "bbox_mm": [
+      [
+        -11.0000001,
+        -77.0000001,
+        29.9999999
+      ],
+      [
+        11.0000001,
+        -54.9999999,
+        56.0000001
+      ]
+    ]
+  },
+  {
+    "instance_id": "p07_swivel_lock_nut_02",
+    "valid_solid": true,
+    "volume_mm3": 7929.617155,
+    "bbox_mm": [
+      [
+        -11.0000001,
+        54.9999999,
+        29.9999999
+      ],
+      [
+        11.0000001,
+        77.0000001,
+        56.0000001
+      ]
+    ]
+  },
+  {
+    "instance_id": "p08_swivel_base_01",
+    "valid_solid": true,
+    "volume_mm3": 448361.161987,
+    "bbox_mm": [
+      [
+        -116.0,
+        -102.60254038,
+        0.0
+      ],
+      [
+        90.0,
+        102.60254038,
+        22.0
+      ]
+    ]
+  },
+  {
+    "instance_id": "p09_square_head_bolt_01",
+    "valid_solid": true,
+    "volume_mm3": 3924.893572,
+    "bbox_mm": [
+      [
+        -7.0,
+        -73.0,
+        2.0
+      ],
+      [
+        7.0,
+        -59.0,
+        43.0
+      ]
+    ]
+  },
+  {
+    "instance_id": "p09_square_head_bolt_02",
+    "valid_solid": true,
+    "volume_mm3": 3924.893572,
+    "bbox_mm": [
+      [
+        -7.0,
+        59.0,
+        2.0
+      ],
+      [
+        7.0,
+        73.0,
+        43.0
+      ]
+    ]
+  },
+  {
+    "instance_id": "p10_lock_bar_01",
+    "valid_solid": true,
+    "volume_mm3": 1639.911365,
+    "bbox_mm": [
+      [
+        -24.0,
+        -70.5,
+        44.5
+      ],
+      [
+        24.0,
+        -61.5,
+        53.5
+      ]
+    ]
+  },
+  {
+    "instance_id": "p10_lock_bar_02",
+    "valid_solid": true,
+    "volume_mm3": 1639.911365,
+    "bbox_mm": [
+      [
+        -24.0,
+        61.5,
+        44.5
+      ],
+      [
+        24.0,
+        70.5,
+        53.5
+      ]
+    ]
+  },
+  {
+    "instance_id": "p11_moving_jaw_and_slide_01",
+    "valid_solid": true,
+    "volume_mm3": 427610.697856,
+    "bbox_mm": [
+      [
+        -100.0,
+        -50.0,
+        52.0
+      ],
+      [
+        140.0,
+        50.0,
+        150.0
+      ]
+    ]
+  },
+  {
+    "instance_id": "p12_retaining_clip_01",
+    "valid_solid": true,
+    "volume_mm3": 535.867208,
+    "bbox_mm": [
+      [
+        104.5,
+        -14.5,
+        61.5
+      ],
+      [
+        106.0,
+        14.5,
+        90.18626096
+      ]
+    ]
+  },
+  {
+    "instance_id": "p13_spring_seat_01",
+    "valid_solid": true,
+    "volume_mm3": 753.589538,
+    "bbox_mm": [
+      [
+        106.0,
+        -15.0,
+        61.0
+      ],
+      [
+        108.0,
+        15.0,
+        91.0
+      ]
+    ]
+  },
+  {
+    "instance_id": "p14_compression_spring_01",
+    "valid_solid": true,
+    "volume_mm3": 1184.35296,
+    "bbox_mm": [
+      [
+        107.9999999,
+        -13.00000296,
+        62.99999704
+      ],
+      [
+        124.0000001,
+        13.00000296,
+        89.00000296
+      ]
+    ]
+  },
+  {
+    "instance_id": "p15_lead_screw_01",
+    "valid_solid": true,
+    "volume_mm3": 87763.140942,
+    "bbox_mm": [
+      [
+        -88.0000001,
+        -18.0000001,
+        57.9999999
+      ],
+      [
+        170.0000001,
+        18.0000001,
+        94.0000001
+      ]
+    ]
+  },
+  {
+    "instance_id": "p16_operating_handle_01",
+    "valid_solid": true,
+    "volume_mm3": 12955.928103,
+    "bbox_mm": [
+      [
+        147.0,
+        -70.0,
+        68.0
+      ],
+      [
+        163.0,
+        70.0,
+        84.0
+      ]
+    ]
+  }
+]

@@ -1,0 +1,100 @@
+{
+  "part_ref": "p07_geneva_wheel",
+  "part_number": 7,
+  "name": "Geneva wheel",
+  "category": "index",
+  "role": "Four straight slots receive the pin. Four concave seats face the sector during dwell.",
+  "material_ref": "steel4140",
+  "dimensions_mm_unless_labelled": {
+    "outside_radius": 40.21162021107829,
+    "thickness": 10,
+    "slots": 4,
+    "slot_pitch_deg": 90,
+    "slot_width": 8.24,
+    "slot_end_centre_radius": 15.25,
+    "slot_end_radius": 4.12,
+    "dwell_radius": 24.35,
+    "arc_centres_abs_xy": [
+      40,
+      40
+    ],
+    "D_bore_d": 10.1,
+    "flat_y": -4.06,
+    "marker_xy": [
+      17,
+      17
+    ],
+    "marker_d": 4,
+    "marker_depth": 1.8
+  },
+  "inspection": "Inspect slot spacing, width and entry burrs. The blind top mark identifies one quadrant.",
+  "appearance_srgb": "#E18A28",
+  "cad_size_xyz_mm": [
+    80.0,
+    80.0,
+    10.0
+  ],
+  "geometry_frame": "CAD bounding box midpoint, +Z up, mm. Coordinate dimensions refer to the functional axes in the assembled reference pose.",
+  "assets": {
+    "glb": "model.glb",
+    "step": "model.step",
+    "image": "iso.png"
+  },
+  "mesh_statistics": {
+    "vertices": 2912,
+    "triangles": 5824,
+    "volume_mm3": 34267.9395405,
+    "surface_area_mm2": 11949.943289,
+    "bounds_size_mm": [
+      80.0,
+      80.0,
+      10.0
+    ],
+    "min_triangle_area_mm2": 2.2517340767080896e-05,
+    "connected_shells": 1,
+    "watertight": true,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "winding_consistent": true,
+    "outward": true,
+    "unused_vertices": 0,
+    "duplicate_faces": 0,
+    "degenerate_faces": 0,
+    "cad_volume_mm3": 34267.44912293516,
+    "volume_error_percent": 0.0014311,
+    "max_size_error_mm": 0.0
+  },
+  "camera": {
+    "image": "iso.png",
+    "width_px": 1024,
+    "height_px": 1024,
+    "projection": "orthographic",
+    "frame_width_mm": 93.29093247652054,
+    "camera_position_mm": [
+      61.051048278808594,
+      -183.15316772460938,
+      352.7393493652344
+    ],
+    "target_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "camera_right": [
+      0.9486833214759827,
+      0.3162277638912201,
+      -0.0
+    ],
+    "camera_up": [
+      -0.2773974537849426,
+      0.8321923613548279,
+      0.4801110327243805
+    ],
+    "towards_camera": [
+      0.15182442963123322,
+      -0.45547330379486084,
+      0.8772077560424805
+    ],
+    "part_ref": "p07_geneva_wheel"
+  }
+}

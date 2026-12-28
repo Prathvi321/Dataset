@@ -1,0 +1,7 @@
+{
+  "test": "pairwise CAD common volume at the supplied reference phase",
+  "bbox_pairs_tested": 253,
+  "solid_pairs_tested": 64,
+  "positive_volume_tolerance_mm3": 1e-05,
+  "interferences": []
+}

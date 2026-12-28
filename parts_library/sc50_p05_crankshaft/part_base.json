@@ -1,0 +1,100 @@
+{
+  "part_ref": "p05_crankshaft",
+  "part_number": 5,
+  "name": "Crankshaft",
+  "category": "rotor",
+  "role": "An integral web carries the crankpin at the specified throw. The rear flat drives the wheel.",
+  "material_ref": "steel4140",
+  "dimensions_mm_unless_labelled": {
+    "throw": 20,
+    "web_d": 68,
+    "web_t": 11.8,
+    "shaft_d": 16,
+    "shaft_length": 42.2,
+    "D_flat_z": -6,
+    "D_start_y": 43.1,
+    "crankpin_seat": "M8 nominal",
+    "pin_depth": 10.5,
+    "retainer_tap": "M6 nominal",
+    "tap_depth": 18.5,
+    "relief_holes_d": 13,
+    "relief_pitch_R": 22,
+    "relief_angles_deg": [
+      -60,
+      60
+    ]
+  },
+  "inspection": "Check throw, journal runout, flat orientation and shoulder squareness.",
+  "appearance_srgb": "#48788E",
+  "cad_size_xyz_mm": [
+    68.0,
+    54.0,
+    68.0
+  ],
+  "geometry_frame": "CAD bounding box midpoint, +Z up, mm. Coordinate dimensions refer to the functional axes in the assembled reference pose.",
+  "assets": {
+    "glb": "model.glb",
+    "step": "model.step",
+    "image": "iso.png",
+    "front": "front.svg",
+    "top": "top.svg",
+    "right": "right.svg"
+  },
+  "mesh_statistics": {
+    "vertices": 4549,
+    "triangles": 9102,
+    "volume_mm3": 46894.2770972,
+    "surface_area_mm2": 12933.096967,
+    "bounds_size_mm": [
+      67.999626,
+      54.0,
+      67.999249
+    ],
+    "min_triangle_area_mm2": 2.391398896861574e-05,
+    "connected_shells": 1,
+    "watertight": true,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "winding_consistent": true,
+    "outward": true,
+    "unused_vertices": 0,
+    "duplicate_faces": 0,
+    "degenerate_faces": 0,
+    "cad_volume_mm3": 46895.64875770532,
+    "volume_error_percent": 0.0029249,
+    "max_size_error_mm": 0.000751
+  },
+  "camera": {
+    "image": "iso.png",
+    "width_px": 1024,
+    "height_px": 1024,
+    "projection": "orthographic",
+    "frame_width_mm": 79.48371022939682,
+    "camera_position_mm": [
+      183.50453186035156,
+      -275.10626220703125,
+      118.38633728027344
+    ],
+    "target_mm": [
+      -2.7776381969451904,
+      -14.311236381530762,
+      -2.697075128555298
+    ],
+    "camera_right": [
+      0.8137334585189819,
+      0.5812381505966187,
+      -0.0
+    ],
+    "camera_up": [
+      -0.2054227739572525,
+      0.2875919044017792,
+      0.9354637265205383
+    ],
+    "towards_camera": [
+      0.5437272787094116,
+      -0.7612181901931763,
+      0.35342273116111755
+    ],
+    "part_ref": "p05_crankshaft"
+  }
+}

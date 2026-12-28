@@ -1,0 +1,82 @@
+{
+  "part_ref": "p11_locating_pin",
+  "part_number": 11,
+  "name": "Locating pin",
+  "category": "alignment",
+  "material_ref": "steel",
+  "role": "Aligns journal seats and the two housing bores across the cover stack.",
+  "dimensions_mm_unless_labelled": {
+    "diameter": 5,
+    "length": 32
+  },
+  "geometry_frame": "millimetres, Z up, CAD bounding box midpoint",
+  "cad_size_xyz_mm": [
+    5.0,
+    5.0,
+    32.0
+  ],
+  "render_finish": "Steel A3B4C1",
+  "srgb_hex": "#A3B4C1",
+  "assets": {
+    "glb": "model.glb",
+    "step": "model.step",
+    "image": "iso.png"
+  },
+  "mesh_statistics": {
+    "vertices": 560,
+    "triangles": 1116,
+    "volume_mm3": 628.2657964,
+    "surface_area_mm2": 541.910889,
+    "bounds_size_mm": [
+      5.0,
+      5.0,
+      32.0
+    ],
+    "min_triangle_area_mm2": 3.529850789618649e-05,
+    "connected_shells": 1,
+    "watertight": true,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "winding_consistent": true,
+    "outward": true,
+    "unused_vertices": 0,
+    "duplicate_faces": 0,
+    "degenerate_faces": 0,
+    "cad_volume_mm3": 628.3185307,
+    "volume_error_percent": 0.0083929,
+    "max_size_error_mm": 0.0
+  },
+  "camera": {
+    "image": "iso.png",
+    "width_px": 1024,
+    "height_px": 1024,
+    "projection": "orthographic",
+    "frame_width_mm": 35.51993891596794,
+    "camera_position_mm": [
+      63.67564392089844,
+      -119.39183044433594,
+      71.63509368896484
+    ],
+    "target_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "camera_right": [
+      0.882352888584137,
+      0.4705882668495178,
+      -0.0
+    ],
+    "camera_up": [
+      -0.22018246352672577,
+      0.4128420650959015,
+      0.8837878108024597
+    ],
+    "towards_camera": [
+      0.41590020060539246,
+      -0.7798128128051758,
+      0.4678876996040344
+    ],
+    "part_ref": "p11_locating_pin"
+  }
+}

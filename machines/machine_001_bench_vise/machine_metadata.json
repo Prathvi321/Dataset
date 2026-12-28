@@ -1,0 +1,921 @@
+{
+  "machine_id": "machine_001_bench_vise",
+  "machine_name": "BV100 manual bench vise",
+  "version": "1.0",
+  "reference": "BV100 CAD dimension sheets, revision A",
+  "function": "A hand-driven spindle adjusts the opening between two replaceable serrated jaw plates.",
+  "unique_part_count": 16,
+  "total_parts": 23,
+  "frame": {
+    "length_unit": "mm",
+    "orientation": "right-handed XYZ, Z up",
+    "origin": "underside of base at swivel axis",
+    "positive_x": "towards handle along the spindle",
+    "positive_y": "across the jaws",
+    "local_to_machine": "Rotate by rotation_xyzw, then add translation_mm. In the exploded layout use exploded_translation_mm instead.",
+    "gltf_root": "One parent converts raw CAD coordinates to glTF viewer coordinates. [x, y, z] mm becomes [x, z, -y] / 1000 metres."
+  },
+  "assets": {
+    "assembly_glb": "assembly_full.glb",
+    "exploded_glb": "assembly_exploded.glb",
+    "assembly_step": "assembly_full.step",
+    "camera_metadata": "cameras.json"
+  },
+  "parts": [
+    {
+      "instance_id": "p01_fixed_body_01",
+      "part_ref": "p01_fixed_body",
+      "part_number": 1,
+      "copy": 1,
+      "mask_id": 1,
+      "step_label": "01_Fixed_body",
+      "translation_mm": [
+        -3.0,
+        0.0,
+        84.0
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        -3.0,
+        0.0,
+        126.0
+      ],
+      "moves_with_jaw": false,
+      "in_place_step": "parts_in_place/p01_fixed_body_01.step",
+      "side": "stationary"
+    },
+    {
+      "instance_id": "p02_nut_anchor_bolt_01",
+      "part_ref": "p02_nut_anchor_bolt",
+      "part_number": 2,
+      "copy": 1,
+      "mask_id": 2,
+      "step_label": "02_Nut_bolt_M8",
+      "translation_mm": [
+        -28.0,
+        0.0,
+        46.85
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        -178.0,
+        0.0,
+        40.85
+      ],
+      "moves_with_jaw": false,
+      "in_place_step": "parts_in_place/p02_nut_anchor_bolt_01.step",
+      "side": "stationary"
+    },
+    {
+      "instance_id": "p03_split_washer_01",
+      "part_ref": "p03_split_washer",
+      "part_number": 3,
+      "copy": 1,
+      "mask_id": 3,
+      "step_label": "03_Split_washer_M8",
+      "translation_mm": [
+        -28.00845561,
+        0.0,
+        38.0
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        -178.00845561,
+        0.0,
+        72.0
+      ],
+      "moves_with_jaw": false,
+      "in_place_step": "parts_in_place/p03_split_washer_01.step",
+      "side": "stationary"
+    },
+    {
+      "instance_id": "p04_spindle_nut_01",
+      "part_ref": "p04_spindle_nut",
+      "part_number": 4,
+      "copy": 1,
+      "mask_id": 4,
+      "step_label": "04_Spindle_nut",
+      "translation_mm": [
+        -28.0,
+        0.0,
+        72.4
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        -178.0,
+        0.0,
+        130.4
+      ],
+      "moves_with_jaw": false,
+      "in_place_step": "parts_in_place/p04_spindle_nut_01.step",
+      "side": "stationary"
+    },
+    {
+      "instance_id": "p05_jaw_screw_01",
+      "part_ref": "p05_jaw_screw",
+      "part_number": 5,
+      "copy": 1,
+      "mask_id": 5,
+      "step_label": "05_Jaw_screw_1",
+      "translation_mm": [
+        39.5,
+        -32.0,
+        137.5
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        166.5,
+        -32.0,
+        303.5
+      ],
+      "moves_with_jaw": false,
+      "in_place_step": "parts_in_place/p05_jaw_screw_01.step",
+      "side": "stationary",
+      "role": "stationary jaw fastener"
+    },
+    {
+      "instance_id": "p05_jaw_screw_02",
+      "part_ref": "p05_jaw_screw",
+      "part_number": 5,
+      "copy": 2,
+      "mask_id": 6,
+      "step_label": "05_Jaw_screw_2",
+      "translation_mm": [
+        39.5,
+        32.0,
+        137.5
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        166.5,
+        32.0,
+        303.5
+      ],
+      "moves_with_jaw": false,
+      "in_place_step": "parts_in_place/p05_jaw_screw_02.step",
+      "side": "stationary",
+      "role": "stationary jaw fastener"
+    },
+    {
+      "instance_id": "p05_jaw_screw_03",
+      "part_ref": "p05_jaw_screw",
+      "part_number": 5,
+      "copy": 3,
+      "mask_id": 7,
+      "step_label": "05_Jaw_screw_3",
+      "translation_mm": [
+        100.5,
+        32.0,
+        137.5
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "exploded_translation_mm": [
+        247.5,
+        32.0,
+        303.5
+      ],
+      "moves_with_jaw": true,
+      "in_place_step": "parts_in_place/p05_jaw_screw_03.step",
+      "side": "moving",
+      "role": "moving jaw fastener"
+    },
+    {
+      "instance_id": "p05_jaw_screw_04",
+      "part_ref": "p05_jaw_screw",
+      "part_number": 5,
+      "copy": 4,
+      "mask_id": 8,
+      "step_label": "05_Jaw_screw_4",
+      "translation_mm": [
+        100.5,
+        -32.0,
+        137.5
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "exploded_translation_mm": [
+        247.5,
+        -32.0,
+        303.5
+      ],
+      "moves_with_jaw": true,
+      "in_place_step": "parts_in_place/p05_jaw_screw_04.step",
+      "side": "moving",
+      "role": "moving jaw fastener"
+    },
+    {
+      "instance_id": "p06_serrated_jaw_plate_01",
+      "part_ref": "p06_serrated_jaw_plate",
+      "part_number": 6,
+      "copy": 1,
+      "mask_id": 9,
+      "step_label": "06_Jaw_plate_fixed",
+      "translation_mm": [
+        46.0,
+        0.0,
+        137.5
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        111.0,
+        0.0,
+        303.5
+      ],
+      "moves_with_jaw": false,
+      "in_place_step": "parts_in_place/p06_serrated_jaw_plate_01.step",
+      "side": "stationary",
+      "role": "stationary jaw plate"
+    },
+    {
+      "instance_id": "p06_serrated_jaw_plate_02",
+      "part_ref": "p06_serrated_jaw_plate",
+      "part_number": 6,
+      "copy": 2,
+      "mask_id": 10,
+      "step_label": "06_Jaw_plate_moving",
+      "translation_mm": [
+        94.0,
+        0.0,
+        137.5
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "exploded_translation_mm": [
+        307.0,
+        0.0,
+        303.5
+      ],
+      "moves_with_jaw": true,
+      "in_place_step": "parts_in_place/p06_serrated_jaw_plate_02.step",
+      "side": "moving",
+      "role": "moving jaw plate"
+    },
+    {
+      "instance_id": "p07_swivel_lock_nut_01",
+      "part_ref": "p07_swivel_lock_nut",
+      "part_number": 7,
+      "copy": 1,
+      "mask_id": 11,
+      "step_label": "07_Lock_nut_1",
+      "translation_mm": [
+        0.0,
+        -66.0,
+        43.0
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        -68.0,
+        -211.0,
+        25.0
+      ],
+      "moves_with_jaw": false,
+      "in_place_step": "parts_in_place/p07_swivel_lock_nut_01.step",
+      "side": "lock"
+    },
+    {
+      "instance_id": "p07_swivel_lock_nut_02",
+      "part_ref": "p07_swivel_lock_nut",
+      "part_number": 7,
+      "copy": 2,
+      "mask_id": 12,
+      "step_label": "07_Lock_nut_2",
+      "translation_mm": [
+        0.0,
+        66.0,
+        43.0
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        138.0,
+        211.0,
+        -102.0
+      ],
+      "moves_with_jaw": false,
+      "in_place_step": "parts_in_place/p07_swivel_lock_nut_02.step",
+      "side": "lock"
+    },
+    {
+      "instance_id": "p08_swivel_base_01",
+      "part_ref": "p08_swivel_base",
+      "part_number": 8,
+      "copy": 1,
+      "mask_id": 13,
+      "step_label": "08_Swivel_base",
+      "translation_mm": [
+        -13.0,
+        0.0,
+        11.0
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        -13.0,
+        0.0,
+        -134.0
+      ],
+      "moves_with_jaw": false,
+      "in_place_step": "parts_in_place/p08_swivel_base_01.step",
+      "side": "base"
+    },
+    {
+      "instance_id": "p09_square_head_bolt_01",
+      "part_ref": "p09_square_head_bolt",
+      "part_number": 9,
+      "copy": 1,
+      "mask_id": 14,
+      "step_label": "09_Square_bolt_1",
+      "translation_mm": [
+        0.0,
+        -66.0,
+        22.5
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        -68.0,
+        -211.0,
+        -55.5
+      ],
+      "moves_with_jaw": false,
+      "in_place_step": "parts_in_place/p09_square_head_bolt_01.step",
+      "side": "lock"
+    },
+    {
+      "instance_id": "p09_square_head_bolt_02",
+      "part_ref": "p09_square_head_bolt",
+      "part_number": 9,
+      "copy": 2,
+      "mask_id": 15,
+      "step_label": "09_Square_bolt_2",
+      "translation_mm": [
+        0.0,
+        66.0,
+        22.5
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        138.0,
+        211.0,
+        -169.5
+      ],
+      "moves_with_jaw": false,
+      "in_place_step": "parts_in_place/p09_square_head_bolt_02.step",
+      "side": "lock"
+    },
+    {
+      "instance_id": "p10_lock_bar_01",
+      "part_ref": "p10_lock_bar",
+      "part_number": 10,
+      "copy": 1,
+      "mask_id": 16,
+      "step_label": "10_Lock_bar_1",
+      "translation_mm": [
+        0.0,
+        -66.0,
+        49.0
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        -14.0,
+        -211.0,
+        31.0
+      ],
+      "moves_with_jaw": false,
+      "in_place_step": "parts_in_place/p10_lock_bar_01.step",
+      "side": "lock"
+    },
+    {
+      "instance_id": "p10_lock_bar_02",
+      "part_ref": "p10_lock_bar",
+      "part_number": 10,
+      "copy": 2,
+      "mask_id": 17,
+      "step_label": "10_Lock_bar_2",
+      "translation_mm": [
+        0.0,
+        66.0,
+        49.0
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        192.0,
+        211.0,
+        -96.0
+      ],
+      "moves_with_jaw": false,
+      "in_place_step": "parts_in_place/p10_lock_bar_02.step",
+      "side": "lock"
+    },
+    {
+      "instance_id": "p11_moving_jaw_and_slide_01",
+      "part_ref": "p11_moving_jaw_and_slide",
+      "part_number": 11,
+      "copy": 1,
+      "mask_id": 18,
+      "step_label": "11_Moving_jaw_and_slide",
+      "translation_mm": [
+        20.0,
+        0.0,
+        101.0
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        308.0,
+        0.0,
+        143.0
+      ],
+      "moves_with_jaw": true,
+      "in_place_step": "parts_in_place/p11_moving_jaw_and_slide_01.step",
+      "side": "moving"
+    },
+    {
+      "instance_id": "p12_retaining_clip_01",
+      "part_ref": "p12_retaining_clip",
+      "part_number": 12,
+      "copy": 1,
+      "mask_id": 19,
+      "step_label": "12_Retaining_clip",
+      "translation_mm": [
+        105.25,
+        0.0,
+        75.84313048
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        129.25,
+        0.0,
+        -125.15686952
+      ],
+      "moves_with_jaw": true,
+      "in_place_step": "parts_in_place/p12_retaining_clip_01.step",
+      "side": "moving"
+    },
+    {
+      "instance_id": "p13_spring_seat_01",
+      "part_ref": "p13_spring_seat",
+      "part_number": 13,
+      "copy": 1,
+      "mask_id": 20,
+      "step_label": "13_Spring_seat",
+      "translation_mm": [
+        107.0,
+        0.0,
+        76.0
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        155.0,
+        0.0,
+        -125.0
+      ],
+      "moves_with_jaw": true,
+      "in_place_step": "parts_in_place/p13_spring_seat_01.step",
+      "side": "moving"
+    },
+    {
+      "instance_id": "p14_compression_spring_01",
+      "part_ref": "p14_compression_spring",
+      "part_number": 14,
+      "copy": 1,
+      "mask_id": 21,
+      "step_label": "14_Compression_spring",
+      "translation_mm": [
+        116.0,
+        0.0,
+        76.0
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        186.0,
+        0.0,
+        -125.0
+      ],
+      "moves_with_jaw": true,
+      "in_place_step": "parts_in_place/p14_compression_spring_01.step",
+      "side": "moving"
+    },
+    {
+      "instance_id": "p15_lead_screw_01",
+      "part_ref": "p15_lead_screw",
+      "part_number": 15,
+      "copy": 1,
+      "mask_id": 22,
+      "step_label": "15_Lead_screw",
+      "translation_mm": [
+        41.0,
+        0.0,
+        76.0
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        357.0,
+        0.0,
+        -125.0
+      ],
+      "moves_with_jaw": true,
+      "in_place_step": "parts_in_place/p15_lead_screw_01.step",
+      "side": "moving"
+    },
+    {
+      "instance_id": "p16_operating_handle_01",
+      "part_ref": "p16_operating_handle",
+      "part_number": 16,
+      "copy": 1,
+      "mask_id": 23,
+      "step_label": "16_Tommy_bar",
+      "translation_mm": [
+        155.0,
+        0.0,
+        76.0
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        471.0,
+        138.0,
+        -125.0
+      ],
+      "moves_with_jaw": true,
+      "in_place_step": "parts_in_place/p16_operating_handle_01.step",
+      "side": "moving"
+    }
+  ],
+  "interactions": [
+    {
+      "part_a": "p08_swivel_base_01",
+      "part_b": "p01_fixed_body_01",
+      "joint_type": "revolute",
+      "interaction": "The flange rotates on the base pilot while both locks are released.",
+      "axis_in_cad_frame": "Z"
+    },
+    {
+      "part_a": "p01_fixed_body_01",
+      "part_b": "p11_moving_jaw_and_slide_01",
+      "joint_type": "prismatic",
+      "interaction": "The rectangular slide travels in the guide.",
+      "axis_in_cad_frame": "X"
+    },
+    {
+      "part_a": "p01_fixed_body_01",
+      "part_b": "p04_spindle_nut_01",
+      "joint_type": "fixed",
+      "interaction": "The spindle nut rests on the guide floor."
+    },
+    {
+      "part_a": "p02_nut_anchor_bolt_01",
+      "part_b": "p04_spindle_nut_01",
+      "joint_type": "threaded fastener",
+      "interaction": "The M8 bolt enters the nut from below.",
+      "axis_in_cad_frame": "Z"
+    },
+    {
+      "part_a": "p02_nut_anchor_bolt_01",
+      "part_b": "p03_split_washer_01",
+      "joint_type": "seated",
+      "interaction": "The head supports the split washer."
+    },
+    {
+      "part_a": "p03_split_washer_01",
+      "part_b": "p01_fixed_body_01",
+      "joint_type": "seated",
+      "interaction": "The washer bears on the counterbore shoulder."
+    },
+    {
+      "part_a": "p06_serrated_jaw_plate_01",
+      "part_b": "p01_fixed_body_01",
+      "joint_type": "fixed",
+      "interaction": "The back of the plate rests against the jaw support."
+    },
+    {
+      "part_a": "p05_jaw_screw_01",
+      "part_b": "p06_serrated_jaw_plate_01",
+      "joint_type": "seated",
+      "interaction": "The low head sits inside the counterbore.",
+      "axis_in_cad_frame": "X"
+    },
+    {
+      "part_a": "p05_jaw_screw_01",
+      "part_b": "p01_fixed_body_01",
+      "joint_type": "threaded fastener",
+      "interaction": "The M6 screw threads into the jaw support.",
+      "axis_in_cad_frame": "X"
+    },
+    {
+      "part_a": "p05_jaw_screw_02",
+      "part_b": "p06_serrated_jaw_plate_01",
+      "joint_type": "seated",
+      "interaction": "The low head sits inside the counterbore.",
+      "axis_in_cad_frame": "X"
+    },
+    {
+      "part_a": "p05_jaw_screw_02",
+      "part_b": "p01_fixed_body_01",
+      "joint_type": "threaded fastener",
+      "interaction": "The M6 screw threads into the jaw support.",
+      "axis_in_cad_frame": "X"
+    },
+    {
+      "part_a": "p09_square_head_bolt_01",
+      "part_b": "p08_swivel_base_01",
+      "joint_type": "arc guide",
+      "interaction": "The square bolt head follows the lower track during swivel.",
+      "axis_in_cad_frame": "Z"
+    },
+    {
+      "part_a": "p09_square_head_bolt_01",
+      "part_b": "p01_fixed_body_01",
+      "joint_type": "clearance bore",
+      "interaction": "The shank runs through a hole in the upper flange.",
+      "axis_in_cad_frame": "Z"
+    },
+    {
+      "part_a": "p09_square_head_bolt_01",
+      "part_b": "p07_swivel_lock_nut_01",
+      "joint_type": "threaded fastener",
+      "interaction": "The M10 bolt and lock nut draw the flange down.",
+      "axis_in_cad_frame": "Z"
+    },
+    {
+      "part_a": "p07_swivel_lock_nut_01",
+      "part_b": "p01_fixed_body_01",
+      "joint_type": "seated",
+      "interaction": "The nut bears on the flange top."
+    },
+    {
+      "part_a": "p10_lock_bar_01",
+      "part_b": "p07_swivel_lock_nut_01",
+      "joint_type": "cross handle",
+      "interaction": "The bar passes through the nut and rotates it.",
+      "axis_in_cad_frame": "X"
+    },
+    {
+      "part_a": "p06_serrated_jaw_plate_02",
+      "part_b": "p11_moving_jaw_and_slide_01",
+      "joint_type": "fixed",
+      "interaction": "The back of the plate rests against the jaw support."
+    },
+    {
+      "part_a": "p05_jaw_screw_03",
+      "part_b": "p06_serrated_jaw_plate_02",
+      "joint_type": "seated",
+      "interaction": "The low head sits inside the counterbore.",
+      "axis_in_cad_frame": "X"
+    },
+    {
+      "part_a": "p05_jaw_screw_03",
+      "part_b": "p11_moving_jaw_and_slide_01",
+      "joint_type": "threaded fastener",
+      "interaction": "The M6 screw threads into the jaw support.",
+      "axis_in_cad_frame": "X"
+    },
+    {
+      "part_a": "p05_jaw_screw_04",
+      "part_b": "p06_serrated_jaw_plate_02",
+      "joint_type": "seated",
+      "interaction": "The low head sits inside the counterbore.",
+      "axis_in_cad_frame": "X"
+    },
+    {
+      "part_a": "p05_jaw_screw_04",
+      "part_b": "p11_moving_jaw_and_slide_01",
+      "joint_type": "threaded fastener",
+      "interaction": "The M6 screw threads into the jaw support.",
+      "axis_in_cad_frame": "X"
+    },
+    {
+      "part_a": "p09_square_head_bolt_02",
+      "part_b": "p08_swivel_base_01",
+      "joint_type": "arc guide",
+      "interaction": "The square bolt head follows the lower track during swivel.",
+      "axis_in_cad_frame": "Z"
+    },
+    {
+      "part_a": "p09_square_head_bolt_02",
+      "part_b": "p01_fixed_body_01",
+      "joint_type": "clearance bore",
+      "interaction": "The shank runs through a hole in the upper flange.",
+      "axis_in_cad_frame": "Z"
+    },
+    {
+      "part_a": "p09_square_head_bolt_02",
+      "part_b": "p07_swivel_lock_nut_02",
+      "joint_type": "threaded fastener",
+      "interaction": "The M10 bolt and lock nut draw the flange down.",
+      "axis_in_cad_frame": "Z"
+    },
+    {
+      "part_a": "p07_swivel_lock_nut_02",
+      "part_b": "p01_fixed_body_01",
+      "joint_type": "seated",
+      "interaction": "The nut bears on the flange top."
+    },
+    {
+      "part_a": "p10_lock_bar_02",
+      "part_b": "p07_swivel_lock_nut_02",
+      "joint_type": "cross handle",
+      "interaction": "The bar passes through the nut and rotates it.",
+      "axis_in_cad_frame": "X"
+    },
+    {
+      "part_a": "p15_lead_screw_01",
+      "part_b": "p04_spindle_nut_01",
+      "joint_type": "helical",
+      "interaction": "One positive revolution of the spindle advances it 4 mm towards +X.",
+      "axis_in_cad_frame": "X"
+    },
+    {
+      "part_a": "p15_lead_screw_01",
+      "part_b": "p11_moving_jaw_and_slide_01",
+      "joint_type": "journal and thrust face",
+      "interaction": "The front bore allows rotation. The hub shoulder bears on the nose.",
+      "axis_in_cad_frame": "X"
+    },
+    {
+      "part_a": "p16_operating_handle_01",
+      "part_b": "p15_lead_screw_01",
+      "joint_type": "cross handle",
+      "interaction": "The bar slides through the hub and turns with the screw.",
+      "axis_in_cad_frame": "Y"
+    },
+    {
+      "part_a": "p15_lead_screw_01",
+      "part_b": "p12_retaining_clip_01",
+      "joint_type": "groove retention",
+      "interaction": "The clip engages the annular groove."
+    },
+    {
+      "part_a": "p12_retaining_clip_01",
+      "part_b": "p13_spring_seat_01",
+      "joint_type": "seated",
+      "interaction": "The clip retains the seat washer."
+    },
+    {
+      "part_a": "p13_spring_seat_01",
+      "part_b": "p14_compression_spring_01",
+      "joint_type": "spring contact",
+      "interaction": "The seat washer supports one spring end."
+    },
+    {
+      "part_a": "p14_compression_spring_01",
+      "part_b": "p11_moving_jaw_and_slide_01",
+      "joint_type": "spring contact",
+      "interaction": "The opposite end bears on the inside of the jaw nose."
+    }
+  ],
+  "kinematics": {
+    "reference_gap_m": 0.04,
+    "opening_limits_m": [
+      0,
+      0.075
+    ],
+    "throat_depth_m": 0.05,
+    "lead_m_per_turn": 0.004,
+    "spindle_axis": [
+      1,
+      0,
+      0
+    ],
+    "spindle_point_m": [
+      0,
+      0,
+      0.076
+    ],
+    "positive_motion": "Opening toward +X, with right-handed rotation about +X",
+    "equation": "gap_m = 0.040 + angle_from_reference_rad * 0.004 / (2 * pi)",
+    "turns_from_closed_to_open": 18.75,
+    "swivel_limits_rad": [
+      -0.7853981633974483,
+      0.7853981633974483
+    ],
+    "swivel_pivot_m": [
+      0,
+      0,
+      0
+    ],
+    "swivel_axis": [
+      0,
+      0,
+      1
+    ],
+    "example": {
+      "delta_angle_rad": 12.566370614359172,
+      "gap_m": 0.048
+    },
+    "assumptions": "Ideal travel with constant installed spring length and centred handles. No clamping force, friction or compliance estimation."
+  },
+  "simplifications": [
+    "Nominal cylinders for M6, M8 and M10 threads. The spindle and its mating nut include helical geometry.",
+    "Static poses. The common part model for the spring uses installed length. Handle end stops are integral.",
+    "Display finishes are visual choices. No certified material or manufacturing tolerances are specified."
+  ]
+}

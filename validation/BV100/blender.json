@@ -1,0 +1,87 @@
+{
+  "blender": "4.3.2",
+  "object_count": 23,
+  "all_transforms_checked": true,
+  "parts": [
+    {
+      "part_ref": "p01_fixed_body",
+      "triangle_count": 10128,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p02_nut_anchor_bolt",
+      "triangle_count": 1220,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p03_split_washer",
+      "triangle_count": 2328,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p04_spindle_nut",
+      "triangle_count": 43056,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p05_jaw_screw",
+      "triangle_count": 2420,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p06_serrated_jaw_plate",
+      "triangle_count": 5432,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p07_swivel_lock_nut",
+      "triangle_count": 4266,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p08_swivel_base",
+      "triangle_count": 15068,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p09_square_head_bolt",
+      "triangle_count": 1212,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p10_lock_bar",
+      "triangle_count": 3596,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p11_moving_jaw_and_slide",
+      "triangle_count": 3676,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p12_retaining_clip",
+      "triangle_count": 2196,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p13_spring_seat",
+      "triangle_count": 2400,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p14_compression_spring",
+      "triangle_count": 269024,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p15_lead_screw",
+      "triangle_count": 234092,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p16_operating_handle",
+      "triangle_count": 3596,
+      "nonadjacent_intersections": 0
+    }
+  ]
+}

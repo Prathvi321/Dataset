@@ -1,0 +1,1015 @@
+{
+  "machine_id": "machine_003_geneva_drive",
+  "family_id": "GD04",
+  "design_id": "GD04-R2",
+  "version": "2.0",
+  "machine_name": "Four-slot external Geneva drive",
+  "unique_part_count": 14,
+  "total_parts": 21,
+  "frame": {
+    "origin": "base underside at input axis, excluding feet",
+    "CAD": "right handed Z-up millimetres",
+    "glTF": "root maps (x,y,z) to (x,z,-y)/1000 metres"
+  },
+  "assets": {
+    "cad": "assembly_full.step",
+    "glb": "assembly_full.glb",
+    "exploded": "assembly_exploded.glb",
+    "motion": "GD04-Motion.glb",
+    "cameras": "cameras.json",
+    "physics": "physics.json",
+    "scenarios": "scenarios.csv",
+    "poses": "trajectories.csv"
+  },
+  "parts": [
+    {
+      "part_number": 1,
+      "part_ref": "p01_base_plate",
+      "copy": 1,
+      "instance_id": "p01_base_plate_01",
+      "mask_id": 1,
+      "finish": "354D65",
+      "translation_mm": [
+        28.284271247,
+        0.0,
+        3.0
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        28,
+        0,
+        -60
+      ],
+      "motion_group": "fixed",
+      "in_place_step": "parts_in_place/p01_base_plate_01.step",
+      "material_ref": "al6061",
+      "pivot_mm": null,
+      "mask_scope": "GD04-R2"
+    },
+    {
+      "part_number": 2,
+      "part_ref": "p02_flanged_bushing",
+      "copy": 1,
+      "instance_id": "p02_flanged_bushing_01",
+      "mask_id": 2,
+      "finish": "D6A26B",
+      "translation_mm": [
+        0.0,
+        0.0,
+        7.0
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        -58,
+        0,
+        -10
+      ],
+      "motion_group": "fixed",
+      "in_place_step": "parts_in_place/p02_flanged_bushing_01.step",
+      "material_ref": "bronze954",
+      "pivot_mm": null,
+      "mask_scope": "GD04-R2"
+    },
+    {
+      "part_number": 2,
+      "part_ref": "p02_flanged_bushing",
+      "copy": 2,
+      "instance_id": "p02_flanged_bushing_02",
+      "mask_id": 3,
+      "finish": "D6A26B",
+      "translation_mm": [
+        56.568542495,
+        0.0,
+        7.0
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        -24,
+        0,
+        -10
+      ],
+      "motion_group": "fixed",
+      "in_place_step": "parts_in_place/p02_flanged_bushing_02.step",
+      "material_ref": "bronze954",
+      "pivot_mm": null,
+      "mask_scope": "GD04-R2"
+    },
+    {
+      "part_number": 3,
+      "part_ref": "p03_input_shaft",
+      "copy": 1,
+      "instance_id": "p03_input_shaft_01",
+      "mask_id": 4,
+      "finish": "ABBBC7",
+      "translation_mm": [
+        0.0,
+        0.0,
+        22.675
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        -96,
+        0,
+        22
+      ],
+      "motion_group": "input",
+      "in_place_step": "parts_in_place/p03_input_shaft_01.step",
+      "material_ref": "steel4140",
+      "pivot_mm": [
+        0,
+        0,
+        0
+      ],
+      "mask_scope": "GD04-R2"
+    },
+    {
+      "part_number": 4,
+      "part_ref": "p04_output_shaft",
+      "copy": 1,
+      "instance_id": "p04_output_shaft_01",
+      "mask_id": 5,
+      "finish": "ABBBC7",
+      "translation_mm": [
+        56.568542495,
+        0.0,
+        19.675
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        151,
+        0,
+        22
+      ],
+      "motion_group": "output",
+      "in_place_step": "parts_in_place/p04_output_shaft_01.step",
+      "material_ref": "steel4140",
+      "pivot_mm": [
+        56.568542494923804,
+        0,
+        0
+      ],
+      "mask_scope": "GD04-R2"
+    },
+    {
+      "part_number": 5,
+      "part_ref": "p05_drive_crank",
+      "copy": 1,
+      "instance_id": "p05_drive_crank_01",
+      "mask_id": 6,
+      "finish": "087F88",
+      "translation_mm": [
+        0.0,
+        0.0,
+        25.3
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        -24,
+        0,
+        72
+      ],
+      "motion_group": "input",
+      "in_place_step": "parts_in_place/p05_drive_crank_01.step",
+      "material_ref": "steel4140",
+      "pivot_mm": [
+        0,
+        0,
+        0
+      ],
+      "mask_scope": "GD04-R2"
+    },
+    {
+      "part_number": 6,
+      "part_ref": "p06_index_pin",
+      "copy": 1,
+      "instance_id": "p06_index_pin_01",
+      "mask_id": 7,
+      "finish": "D9E1E5",
+      "translation_mm": [
+        40.0,
+        0.0,
+        25.95
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        -90,
+        0,
+        78
+      ],
+      "motion_group": "input",
+      "in_place_step": "parts_in_place/p06_index_pin_01.step",
+      "material_ref": "steel4140",
+      "pivot_mm": [
+        0,
+        0,
+        0
+      ],
+      "mask_scope": "GD04-R2"
+    },
+    {
+      "part_number": 7,
+      "part_ref": "p07_geneva_wheel",
+      "copy": 1,
+      "instance_id": "p07_geneva_wheel_01",
+      "mask_id": 8,
+      "finish": "E18A28",
+      "translation_mm": [
+        56.568542495,
+        0.0,
+        30.6
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        86,
+        0,
+        72
+      ],
+      "motion_group": "output",
+      "in_place_step": "parts_in_place/p07_geneva_wheel_01.step",
+      "material_ref": "steel4140",
+      "pivot_mm": [
+        56.568542494923804,
+        0,
+        0
+      ],
+      "mask_scope": "GD04-R2"
+    },
+    {
+      "part_number": 8,
+      "part_ref": "p08_upper_collar",
+      "copy": 1,
+      "instance_id": "p08_upper_collar_01",
+      "mask_id": 9,
+      "finish": "566D82",
+      "translation_mm": [
+        0.0,
+        0.0,
+        38.6
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        67,
+        0,
+        129
+      ],
+      "motion_group": "input",
+      "in_place_step": "parts_in_place/p08_upper_collar_01.step",
+      "material_ref": "steel4140",
+      "pivot_mm": [
+        0,
+        0,
+        0
+      ],
+      "mask_scope": "GD04-R2"
+    },
+    {
+      "part_number": 8,
+      "part_ref": "p08_upper_collar",
+      "copy": 2,
+      "instance_id": "p08_upper_collar_02",
+      "mask_id": 10,
+      "finish": "566D82",
+      "translation_mm": [
+        56.568542495,
+        0.0,
+        38.6
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        101,
+        0,
+        129
+      ],
+      "motion_group": "output",
+      "in_place_step": "parts_in_place/p08_upper_collar_02.step",
+      "material_ref": "steel4140",
+      "pivot_mm": [
+        56.568542494923804,
+        0,
+        0
+      ],
+      "mask_scope": "GD04-R2"
+    },
+    {
+      "part_number": 9,
+      "part_ref": "p09_hand_crank",
+      "copy": 1,
+      "instance_id": "p09_hand_crank_01",
+      "mask_id": 11,
+      "finish": "9BAFBD",
+      "translation_mm": [
+        -17.0,
+        0.0,
+        58.35
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        -34,
+        0,
+        166
+      ],
+      "motion_group": "input",
+      "in_place_step": "parts_in_place/p09_hand_crank_01.step",
+      "material_ref": "al6061",
+      "pivot_mm": [
+        0,
+        0,
+        0
+      ],
+      "mask_scope": "GD04-R2"
+    },
+    {
+      "part_number": 10,
+      "part_ref": "p10_mount_screw",
+      "copy": 1,
+      "instance_id": "p10_mount_screw_01",
+      "mask_id": 12,
+      "finish": "9AABB8",
+      "translation_mm": [
+        -41.715728753,
+        -43.0,
+        2.5
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        -117,
+        0,
+        -56
+      ],
+      "motion_group": "fixed",
+      "in_place_step": "parts_in_place/p10_mount_screw_01.step",
+      "material_ref": "steel4140",
+      "pivot_mm": null,
+      "mask_scope": "GD04-R2"
+    },
+    {
+      "part_number": 10,
+      "part_ref": "p10_mount_screw",
+      "copy": 2,
+      "instance_id": "p10_mount_screw_02",
+      "mask_id": 13,
+      "finish": "9AABB8",
+      "translation_mm": [
+        98.284271247,
+        -43.0,
+        2.5
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        -90,
+        0,
+        -56
+      ],
+      "motion_group": "fixed",
+      "in_place_step": "parts_in_place/p10_mount_screw_02.step",
+      "material_ref": "steel4140",
+      "pivot_mm": null,
+      "mask_scope": "GD04-R2"
+    },
+    {
+      "part_number": 10,
+      "part_ref": "p10_mount_screw",
+      "copy": 3,
+      "instance_id": "p10_mount_screw_03",
+      "mask_id": 14,
+      "finish": "9AABB8",
+      "translation_mm": [
+        -41.715728753,
+        43.0,
+        2.5
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        144,
+        0,
+        -56
+      ],
+      "motion_group": "fixed",
+      "in_place_step": "parts_in_place/p10_mount_screw_03.step",
+      "material_ref": "steel4140",
+      "pivot_mm": null,
+      "mask_scope": "GD04-R2"
+    },
+    {
+      "part_number": 10,
+      "part_ref": "p10_mount_screw",
+      "copy": 4,
+      "instance_id": "p10_mount_screw_04",
+      "mask_id": 15,
+      "finish": "9AABB8",
+      "translation_mm": [
+        98.284271247,
+        43.0,
+        2.5
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        171,
+        0,
+        -56
+      ],
+      "motion_group": "fixed",
+      "in_place_step": "parts_in_place/p10_mount_screw_04.step",
+      "material_ref": "steel4140",
+      "pivot_mm": null,
+      "mask_scope": "GD04-R2"
+    },
+    {
+      "part_number": 11,
+      "part_ref": "p11_input_thrust_washer",
+      "copy": 1,
+      "instance_id": "p11_input_thrust_washer_01",
+      "mask_id": 16,
+      "finish": "CF9854",
+      "translation_mm": [
+        0.0,
+        0.0,
+        14.5
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        10,
+        0,
+        -10
+      ],
+      "motion_group": "input",
+      "in_place_step": "parts_in_place/p11_input_thrust_washer_01.step",
+      "material_ref": "bronze954",
+      "pivot_mm": [
+        0,
+        0,
+        0
+      ],
+      "mask_scope": "GD04-R2"
+    },
+    {
+      "part_number": 12,
+      "part_ref": "p12_output_spacer",
+      "copy": 1,
+      "instance_id": "p12_output_spacer_01",
+      "mask_id": 17,
+      "finish": "BC884A",
+      "translation_mm": [
+        56.568542495,
+        0.0,
+        19.8
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        49,
+        0,
+        -10
+      ],
+      "motion_group": "output",
+      "in_place_step": "parts_in_place/p12_output_spacer_01.step",
+      "material_ref": "bronze954",
+      "pivot_mm": [
+        56.568542494923804,
+        0,
+        0
+      ],
+      "mask_scope": "GD04-R2"
+    },
+    {
+      "part_number": 13,
+      "part_ref": "p13_cap_washer",
+      "copy": 1,
+      "instance_id": "p13_cap_washer_01",
+      "mask_id": 18,
+      "finish": "8D9FAD",
+      "translation_mm": [
+        0.0,
+        0.0,
+        48.6
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        67,
+        0,
+        165
+      ],
+      "motion_group": "input",
+      "in_place_step": "parts_in_place/p13_cap_washer_01.step",
+      "material_ref": "steel4140",
+      "pivot_mm": [
+        0,
+        0,
+        0
+      ],
+      "mask_scope": "GD04-R2"
+    },
+    {
+      "part_number": 13,
+      "part_ref": "p13_cap_washer",
+      "copy": 2,
+      "instance_id": "p13_cap_washer_02",
+      "mask_id": 19,
+      "finish": "8D9FAD",
+      "translation_mm": [
+        56.568542495,
+        0.0,
+        42.6
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        101,
+        0,
+        165
+      ],
+      "motion_group": "output",
+      "in_place_step": "parts_in_place/p13_cap_washer_02.step",
+      "material_ref": "steel4140",
+      "pivot_mm": [
+        56.568542494923804,
+        0,
+        0
+      ],
+      "mask_scope": "GD04-R2"
+    },
+    {
+      "part_number": 14,
+      "part_ref": "p14_retaining_screw",
+      "copy": 1,
+      "instance_id": "p14_retaining_screw_01",
+      "mask_id": 20,
+      "finish": "546677",
+      "translation_mm": [
+        0.0,
+        0.0,
+        46.1
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        67,
+        0,
+        206
+      ],
+      "motion_group": "input",
+      "in_place_step": "parts_in_place/p14_retaining_screw_01.step",
+      "material_ref": "steel4140",
+      "pivot_mm": [
+        0,
+        0,
+        0
+      ],
+      "mask_scope": "GD04-R2"
+    },
+    {
+      "part_number": 14,
+      "part_ref": "p14_retaining_screw",
+      "copy": 2,
+      "instance_id": "p14_retaining_screw_02",
+      "mask_id": 21,
+      "finish": "546677",
+      "translation_mm": [
+        56.568542495,
+        0.0,
+        40.1
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        101,
+        0,
+        206
+      ],
+      "motion_group": "output",
+      "in_place_step": "parts_in_place/p14_retaining_screw_02.step",
+      "material_ref": "steel4140",
+      "pivot_mm": [
+        56.568542494923804,
+        0,
+        0
+      ],
+      "mask_scope": "GD04-R2"
+    }
+  ],
+  "relationships": [
+    {
+      "edge_id": "E01",
+      "part_a": "p02_flanged_bushing_01",
+      "part_b": "p01_base_plate_01",
+      "relation": "seat",
+      "description": "Nominal equal diameters. Production fit unspecified.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E02",
+      "part_a": "p03_input_shaft_01",
+      "part_b": "p02_flanged_bushing_01",
+      "relation": "revolute",
+      "description": "10.00 mm shaft in 10.08 mm bore. Rotation about Z.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E03",
+      "part_a": "p03_input_shaft_01",
+      "part_b": "p02_flanged_bushing_01",
+      "relation": "axial stop",
+      "description": "The lower shoulder lies 0.10 mm below the bushing bottom.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E04",
+      "part_a": "p11_input_thrust_washer_01",
+      "part_b": "p02_flanged_bushing_01",
+      "relation": "thrust surface",
+      "description": "Rotating stack rests on the stationary flange in the nominal pose.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E05",
+      "part_a": "p11_input_thrust_washer_01",
+      "part_b": "p03_input_shaft_01",
+      "relation": "concentric",
+      "description": "Axial support fits over the shaft with diametral clearance.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E06",
+      "part_a": "p05_drive_crank_01",
+      "part_b": "p11_input_thrust_washer_01",
+      "relation": "axial seat",
+      "description": "Rotating member bears on the lower spacer.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E07",
+      "part_a": "p03_input_shaft_01",
+      "part_b": "p05_drive_crank_01",
+      "relation": "D coupling",
+      "description": "Mating flats transmit torque. Angular play is omitted from the prescribed motion.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E08",
+      "part_a": "p08_upper_collar_01",
+      "part_b": "p05_drive_crank_01",
+      "relation": "axial seat",
+      "description": "Collar seats above the rotor.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E09",
+      "part_a": "p08_upper_collar_01",
+      "part_b": "p03_input_shaft_01",
+      "relation": "concentric",
+      "description": "Collar is carried with the rotating stack.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E10",
+      "part_a": "p13_cap_washer_01",
+      "part_b": "p09_hand_crank_01",
+      "relation": "clamp seat",
+      "description": "Cap washer spans the upper bore.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E11",
+      "part_a": "p14_retaining_screw_01",
+      "part_b": "p13_cap_washer_01",
+      "relation": "head seat",
+      "description": "Retaining screw bears on washer.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E12",
+      "part_a": "p14_retaining_screw_01",
+      "part_b": "p03_input_shaft_01",
+      "relation": "nominal thread",
+      "description": "M5 screw enters the shaft. Threads and preload are idealised.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E13",
+      "part_a": "p02_flanged_bushing_02",
+      "part_b": "p01_base_plate_01",
+      "relation": "seat",
+      "description": "Nominal equal diameters. Production fit unspecified.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E14",
+      "part_a": "p04_output_shaft_01",
+      "part_b": "p02_flanged_bushing_02",
+      "relation": "revolute",
+      "description": "10.00 mm shaft in 10.08 mm bore. Rotation about Z.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E15",
+      "part_a": "p04_output_shaft_01",
+      "part_b": "p02_flanged_bushing_02",
+      "relation": "axial stop",
+      "description": "The lower shoulder lies 0.10 mm below the bushing bottom.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E16",
+      "part_a": "p12_output_spacer_01",
+      "part_b": "p02_flanged_bushing_02",
+      "relation": "thrust surface",
+      "description": "Rotating stack rests on the stationary flange in the nominal pose.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E17",
+      "part_a": "p12_output_spacer_01",
+      "part_b": "p04_output_shaft_01",
+      "relation": "concentric",
+      "description": "Axial support fits over the shaft with diametral clearance.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E18",
+      "part_a": "p07_geneva_wheel_01",
+      "part_b": "p12_output_spacer_01",
+      "relation": "axial seat",
+      "description": "Rotating member bears on the lower spacer.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E19",
+      "part_a": "p04_output_shaft_01",
+      "part_b": "p07_geneva_wheel_01",
+      "relation": "D coupling",
+      "description": "Mating flats transmit torque. Angular play is omitted from the prescribed motion.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E20",
+      "part_a": "p08_upper_collar_02",
+      "part_b": "p07_geneva_wheel_01",
+      "relation": "axial seat",
+      "description": "Collar seats above the rotor.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E21",
+      "part_a": "p08_upper_collar_02",
+      "part_b": "p04_output_shaft_01",
+      "relation": "concentric",
+      "description": "Collar is carried with the rotating stack.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E22",
+      "part_a": "p13_cap_washer_02",
+      "part_b": "p08_upper_collar_02",
+      "relation": "clamp seat",
+      "description": "Cap washer spans the upper bore.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E23",
+      "part_a": "p14_retaining_screw_02",
+      "part_b": "p13_cap_washer_02",
+      "relation": "head seat",
+      "description": "Retaining screw bears on washer.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E24",
+      "part_a": "p14_retaining_screw_02",
+      "part_b": "p04_output_shaft_01",
+      "relation": "nominal thread",
+      "description": "M5 screw enters the shaft. Threads and preload are idealised.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E25",
+      "part_a": "p09_hand_crank_01",
+      "part_b": "p03_input_shaft_01",
+      "relation": "D coupling",
+      "description": "Input torque enters via the flat.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E26",
+      "part_a": "p09_hand_crank_01",
+      "part_b": "p08_upper_collar_01",
+      "relation": "axial seat",
+      "description": "Handle rests on the input collar.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E27",
+      "part_a": "p06_index_pin_01",
+      "part_b": "p05_drive_crank_01",
+      "relation": "shoulder and nominal thread",
+      "description": "M6 stem locates the hardened-pin candidate. Shoulder seats on the disc.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E28",
+      "part_a": "p06_index_pin_01",
+      "part_b": "p07_geneva_wheel_01",
+      "relation": "intermittent pin in slot",
+      "description": "Slot centreline follows the pin during ideal indexing. Clearance is centred.",
+      "evidence": "ideal constraint"
+    },
+    {
+      "edge_id": "E29",
+      "part_a": "p05_drive_crank_01",
+      "part_b": "p07_geneva_wheel_01",
+      "relation": "dwell sector",
+      "description": "The circular sector opposes wheel rotation during dwell with running clearance.",
+      "evidence": "ideal constraint"
+    },
+    {
+      "edge_id": "E30",
+      "part_a": "p05_drive_crank_01",
+      "part_b": "p07_geneva_wheel_01",
+      "relation": "axial clearance",
+      "description": "Disc top at Z = 25 mm. Wheel bottom at Z = 25.6 mm.",
+      "evidence": "geometry"
+    },
+    {
+      "edge_id": "E31",
+      "part_a": "p05_drive_crank_01",
+      "part_b": "p12_output_spacer_01",
+      "relation": "swept clearance",
+      "description": "The output spacer lies outside the rotating disc.",
+      "evidence": "sampled"
+    },
+    {
+      "edge_id": "E32",
+      "part_a": "p09_hand_crank_01",
+      "part_b": "p13_cap_washer_02",
+      "relation": "swept clearance",
+      "description": "The handle passes clear of the output cap washer.",
+      "evidence": "sampled"
+    },
+    {
+      "edge_id": "E33",
+      "part_a": "p10_mount_screw_01",
+      "part_b": "p01_base_plate_01",
+      "relation": "mounting",
+      "description": "Head seats on the frame. External support omitted.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E34",
+      "part_a": "p10_mount_screw_02",
+      "part_b": "p01_base_plate_01",
+      "relation": "mounting",
+      "description": "Head seats on the frame. External support omitted.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E35",
+      "part_a": "p10_mount_screw_03",
+      "part_b": "p01_base_plate_01",
+      "relation": "mounting",
+      "description": "Head seats on the frame. External support omitted.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E36",
+      "part_a": "p10_mount_screw_04",
+      "part_b": "p01_base_plate_01",
+      "relation": "mounting",
+      "description": "Head seats on the frame. External support omitted.",
+      "evidence": "design_intent"
+    }
+  ],
+  "kinematics": {
+    "independent_dof": 1,
+    "input_axis_mm": [
+      0,
+      0,
+      0
+    ],
+    "output_axis_mm": [
+      56.568542494923804,
+      0,
+      0
+    ],
+    "axes": "+Z",
+    "positive": "CCW viewed from +Z",
+    "driver_pin_radius_mm": 40,
+    "slot_count": 4,
+    "engagement_deg": [
+      -45,
+      45
+    ],
+    "dwell_deg": [
+      45,
+      315
+    ],
+    "input_period_deg": 360,
+    "signed_output_step_deg": -90,
+    "station_interval_turns": 0.25,
+    "animation_input_deg": [
+      -90,
+      1350
+    ],
+    "animation_duration_s": 12
+  },
+  "scope": "Educational nominal CAD and prescribed motion. No manufacturing tolerances, strength or service ratings. Thread forms, lubricant and external bed omitted. Figures show ideal unloaded motion."
+}

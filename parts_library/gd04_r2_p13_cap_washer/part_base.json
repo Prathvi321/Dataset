@@ -1,0 +1,83 @@
+{
+  "part_ref": "p13_cap_washer",
+  "part_number": 13,
+  "name": "Cap washer",
+  "category": "retention",
+  "role": "Bridges the upper bore under each top screw head.",
+  "material_ref": "steel4140",
+  "dimensions_mm_unless_labelled": {
+    "OD": 16,
+    "ID": 5.4,
+    "thickness": 2
+  },
+  "inspection": "Verify overlap and bearing contact on the stack.",
+  "appearance_srgb": "#8D9FAD",
+  "cad_size_xyz_mm": [
+    16.0,
+    16.0,
+    2.0
+  ],
+  "geometry_frame": "CAD bounding box midpoint, +Z up, mm. Coordinate dimensions refer to the functional axes in the assembled reference pose.",
+  "assets": {
+    "glb": "model.glb",
+    "step": "model.step",
+    "image": "iso.png"
+  },
+  "mesh_statistics": {
+    "vertices": 1120,
+    "triangles": 2240,
+    "volume_mm3": 356.2895367,
+    "surface_area_mm2": 490.746881,
+    "bounds_size_mm": [
+      16.0,
+      16.0,
+      2.0
+    ],
+    "min_triangle_area_mm2": 0.060586473513037496,
+    "connected_shells": 1,
+    "watertight": true,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "winding_consistent": true,
+    "outward": true,
+    "unused_vertices": 0,
+    "duplicate_faces": 0,
+    "degenerate_faces": 0,
+    "cad_volume_mm3": 356.31943877016215,
+    "volume_error_percent": 0.0083919,
+    "max_size_error_mm": 0.0
+  },
+  "camera": {
+    "image": "iso.png",
+    "width_px": 1024,
+    "height_px": 1024,
+    "projection": "orthographic",
+    "frame_width_mm": 18.55987310409546,
+    "camera_position_mm": [
+      30.756227493286133,
+      -57.66792678833008,
+      46.13434600830078
+    ],
+    "target_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "camera_right": [
+      0.8823529481887817,
+      0.47058823704719543,
+      -0.0
+    ],
+    "camera_up": [
+      -0.27138033509254456,
+      0.5088381171226501,
+      0.8169679045677185
+    ],
+    "towards_camera": [
+      0.38445547223091125,
+      -0.7208539843559265,
+      0.5766832232475281
+    ],
+    "part_ref": "p13_cap_washer"
+  }
+}

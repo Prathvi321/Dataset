@@ -1,0 +1,9 @@
+{
+  "blender": "4.3.2",
+  "poses": 97,
+  "axis": "Z",
+  "rotor_phase_check": true,
+  "key_position_max_error_mm": 1.1265277862548828e-05,
+  "seconds": 4,
+  "visible_parts": 11
+}

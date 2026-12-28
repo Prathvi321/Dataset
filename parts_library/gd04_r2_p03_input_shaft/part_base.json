@@ -1,0 +1,89 @@
+{
+  "part_ref": "p03_input_shaft",
+  "part_number": 3,
+  "name": "Input shaft",
+  "category": "drive",
+  "role": "The upper D profile couples the handle and driver. The lower shoulder limits lift.",
+  "material_ref": "steel4140",
+  "dimensions_mm_unless_labelled": {
+    "length": 49.55,
+    "shaft_d": 10,
+    "shoulder_d": 14,
+    "shoulder_height": 2,
+    "D_flat_y": -4,
+    "flat_from_z": 14.25,
+    "top_z": 47.45,
+    "top_tap": "M5 nominal",
+    "tap_depth": 13
+  },
+  "inspection": "Check journal runout and D-flat orientation.",
+  "appearance_srgb": "#ABBBC7",
+  "cad_size_xyz_mm": [
+    14.0,
+    14.0,
+    49.55
+  ],
+  "geometry_frame": "CAD bounding box midpoint, +Z up, mm. Coordinate dimensions refer to the functional axes in the assembled reference pose.",
+  "assets": {
+    "glb": "model.glb",
+    "step": "model.step",
+    "image": "iso.png"
+  },
+  "mesh_statistics": {
+    "vertices": 1683,
+    "triangles": 3362,
+    "volume_mm3": 3651.2469335,
+    "surface_area_mm2": 2079.370299,
+    "bounds_size_mm": [
+      14.0,
+      14.0,
+      49.549999
+    ],
+    "min_triangle_area_mm2": 3.529850789618649e-05,
+    "connected_shells": 1,
+    "watertight": true,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "winding_consistent": true,
+    "outward": true,
+    "unused_vertices": 0,
+    "duplicate_faces": 0,
+    "degenerate_faces": 0,
+    "cad_volume_mm3": 3651.4840236038863,
+    "volume_error_percent": 0.006493,
+    "max_size_error_mm": 1e-06
+  },
+  "camera": {
+    "image": "iso.png",
+    "width_px": 1024,
+    "height_px": 1024,
+    "projection": "orthographic",
+    "frame_width_mm": 54.98499795794487,
+    "camera_position_mm": [
+      90.95079803466797,
+      -170.53273010253906,
+      135.72027587890625
+    ],
+    "target_mm": [
+      -0.166812002658844,
+      0.3127693235874176,
+      -0.956129789352417
+    ],
+    "camera_right": [
+      0.8823529481887817,
+      0.47058823704719543,
+      -0.0
+    ],
+    "camera_up": [
+      -0.27138033509254456,
+      0.5088381171226501,
+      0.8169679045677185
+    ],
+    "towards_camera": [
+      0.38445547223091125,
+      -0.7208539843559265,
+      0.5766832232475281
+    ],
+    "part_ref": "p03_input_shaft"
+  }
+}

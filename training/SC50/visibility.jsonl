@@ -1,0 +1,448 @@
+{"image_id": 1, "instance_id": "p01_bearing_frame_01", "mask_id": 1, "part_number": 1, "state": "visible", "visible_pixels": 115463, "bbox_xywh": [173, 537, 678, 438]}
+{"image_id": 1, "instance_id": "p02_support_column_01", "mask_id": 2, "part_number": 2, "state": "visible", "visible_pixels": 19316, "bbox_xywh": [249, 472, 60, 329]}
+{"image_id": 1, "instance_id": "p02_support_column_02", "mask_id": 3, "part_number": 2, "state": "visible", "visible_pixels": 19616, "bbox_xywh": [605, 529, 60, 337]}
+{"image_id": 1, "instance_id": "p02_support_column_03", "mask_id": 4, "part_number": 2, "state": "visible", "visible_pixels": 14927, "bbox_xywh": [321, 485, 60, 262]}
+{"image_id": 1, "instance_id": "p02_support_column_04", "mask_id": 5, "part_number": 2, "state": "visible", "visible_pixels": 18744, "bbox_xywh": [677, 474, 60, 338]}
+{"image_id": 1, "instance_id": "p03_finned_cylinder_01", "mask_id": 6, "part_number": 3, "state": "visible", "visible_pixels": 146993, "bbox_xywh": [225, 49, 536, 490]}
+{"image_id": 1, "instance_id": "p04_main_bushing_01", "mask_id": 7, "part_number": 4, "state": "visible", "visible_pixels": 56, "bbox_xywh": [577, 555, 11, 21]}
+{"image_id": 1, "instance_id": "p05_crankshaft_01", "mask_id": 8, "part_number": 5, "state": "visible", "visible_pixels": 37225, "bbox_xywh": [375, 500, 230, 243]}
+{"image_id": 1, "instance_id": "p06_flywheel_01", "mask_id": 9, "part_number": 6, "state": "visible", "visible_pixels": 1949, "bbox_xywh": [433, 496, 317, 189]}
+{"image_id": 1, "instance_id": "p07_connecting_rod_01", "mask_id": 10, "part_number": 7, "state": "visible", "visible_pixels": 2174, "bbox_xywh": [435, 508, 116, 85]}
+{"image_id": 1, "instance_id": "p08_crankpin_01", "mask_id": 11, "part_number": 8, "state": "visible", "visible_pixels": 5148, "bbox_xywh": [435, 510, 82, 81]}
+{"image_id": 1, "instance_id": "p09_big_end_bush_01", "mask_id": 12, "part_number": 9, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 1, "instance_id": "p10_small_end_bush_01", "mask_id": 13, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 1, "instance_id": "p11_piston_01", "mask_id": 14, "part_number": 11, "state": "visible", "visible_pixels": 8391, "bbox_xywh": [391, 88, 204, 56]}
+{"image_id": 1, "instance_id": "p12_wrist_pin_01", "mask_id": 15, "part_number": 12, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 1, "instance_id": "p13_pin_clip_01", "mask_id": 16, "part_number": 13, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 1, "instance_id": "p13_pin_clip_02", "mask_id": 17, "part_number": 13, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 1, "instance_id": "p14_upper_ring_01", "mask_id": 18, "part_number": 14, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 1, "instance_id": "p15_lower_ring_01", "mask_id": 19, "part_number": 15, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 1, "instance_id": "p16_column_screw_01", "mask_id": 20, "part_number": 16, "state": "visible", "visible_pixels": 1565, "bbox_xywh": [258, 379, 43, 39]}
+{"image_id": 1, "instance_id": "p16_column_screw_02", "mask_id": 21, "part_number": 16, "state": "visible", "visible_pixels": 1572, "bbox_xywh": [613, 443, 43, 40]}
+{"image_id": 1, "instance_id": "p16_column_screw_03", "mask_id": 22, "part_number": 16, "state": "visible", "visible_pixels": 564, "bbox_xywh": [330, 324, 19, 40]}
+{"image_id": 1, "instance_id": "p16_column_screw_04", "mask_id": 23, "part_number": 16, "state": "visible", "visible_pixels": 1572, "bbox_xywh": [685, 389, 43, 40]}
+{"image_id": 1, "instance_id": "p16_column_screw_05", "mask_id": 24, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 1, "instance_id": "p16_column_screw_06", "mask_id": 25, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 1, "instance_id": "p16_column_screw_07", "mask_id": 26, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 1, "instance_id": "p16_column_screw_08", "mask_id": 27, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 1, "instance_id": "p17_flywheel_retainer_01", "mask_id": 28, "part_number": 17, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 2, "instance_id": "p01_bearing_frame_01", "mask_id": 1, "part_number": 1, "state": "visible", "visible_pixels": 336982, "bbox_xywh": [56, 49, 912, 926]}
+{"image_id": 2, "instance_id": "p02_support_column_01", "mask_id": 2, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 2, "instance_id": "p02_support_column_02", "mask_id": 3, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 2, "instance_id": "p02_support_column_03", "mask_id": 4, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 2, "instance_id": "p02_support_column_04", "mask_id": 5, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 2, "instance_id": "p03_finned_cylinder_01", "mask_id": 6, "part_number": 3, "state": "visible", "visible_pixels": 294954, "bbox_xywh": [93, 329, 838, 516]}
+{"image_id": 2, "instance_id": "p04_main_bushing_01", "mask_id": 7, "part_number": 4, "state": "visible", "visible_pixels": 2, "bbox_xywh": [402, 435, 220, 1]}
+{"image_id": 2, "instance_id": "p05_crankshaft_01", "mask_id": 8, "part_number": 5, "state": "visible", "visible_pixels": 172, "bbox_xywh": [334, 264, 356, 265]}
+{"image_id": 2, "instance_id": "p06_flywheel_01", "mask_id": 9, "part_number": 6, "state": "visible", "visible_pixels": 60210, "bbox_xywh": [228, 129, 568, 135]}
+{"image_id": 2, "instance_id": "p07_connecting_rod_01", "mask_id": 10, "part_number": 7, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 2, "instance_id": "p08_crankpin_01", "mask_id": 11, "part_number": 8, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 2, "instance_id": "p09_big_end_bush_01", "mask_id": 12, "part_number": 9, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 2, "instance_id": "p10_small_end_bush_01", "mask_id": 13, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 2, "instance_id": "p11_piston_01", "mask_id": 14, "part_number": 11, "state": "visible", "visible_pixels": 108956, "bbox_xywh": [326, 401, 372, 372]}
+{"image_id": 2, "instance_id": "p12_wrist_pin_01", "mask_id": 15, "part_number": 12, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 2, "instance_id": "p13_pin_clip_01", "mask_id": 16, "part_number": 13, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 2, "instance_id": "p13_pin_clip_02", "mask_id": 17, "part_number": 13, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 2, "instance_id": "p14_upper_ring_01", "mask_id": 18, "part_number": 14, "state": "visible", "visible_pixels": 439, "bbox_xywh": [325, 400, 374, 373]}
+{"image_id": 2, "instance_id": "p15_lower_ring_01", "mask_id": 19, "part_number": 15, "state": "visible", "visible_pixels": 11, "bbox_xywh": [325, 433, 374, 333]}
+{"image_id": 2, "instance_id": "p16_column_screw_01", "mask_id": 20, "part_number": 16, "state": "visible", "visible_pixels": 4388, "bbox_xywh": [131, 691, 75, 75]}
+{"image_id": 2, "instance_id": "p16_column_screw_02", "mask_id": 21, "part_number": 16, "state": "visible", "visible_pixels": 4388, "bbox_xywh": [818, 691, 75, 75]}
+{"image_id": 2, "instance_id": "p16_column_screw_03", "mask_id": 22, "part_number": 16, "state": "visible", "visible_pixels": 4387, "bbox_xywh": [131, 407, 75, 75]}
+{"image_id": 2, "instance_id": "p16_column_screw_04", "mask_id": 23, "part_number": 16, "state": "visible", "visible_pixels": 4387, "bbox_xywh": [818, 407, 75, 75]}
+{"image_id": 2, "instance_id": "p16_column_screw_05", "mask_id": 24, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 2, "instance_id": "p16_column_screw_06", "mask_id": 25, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 2, "instance_id": "p16_column_screw_07", "mask_id": 26, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 2, "instance_id": "p16_column_screw_08", "mask_id": 27, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 2, "instance_id": "p17_flywheel_retainer_01", "mask_id": 28, "part_number": 17, "state": "visible", "visible_pixels": 6308, "bbox_xywh": [430, 77, 164, 52]}
+{"image_id": 3, "instance_id": "p01_bearing_frame_01", "mask_id": 1, "part_number": 1, "state": "visible", "visible_pixels": 71288, "bbox_xywh": [214, 588, 596, 387]}
+{"image_id": 3, "instance_id": "p02_support_column_01", "mask_id": 2, "part_number": 2, "state": "visible", "visible_pixels": 28152, "bbox_xywh": [254, 478, 68, 414]}
+{"image_id": 3, "instance_id": "p02_support_column_02", "mask_id": 3, "part_number": 2, "state": "visible", "visible_pixels": 28152, "bbox_xywh": [702, 478, 68, 414]}
+{"image_id": 3, "instance_id": "p02_support_column_03", "mask_id": 4, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 3, "instance_id": "p02_support_column_04", "mask_id": 5, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 3, "instance_id": "p03_finned_cylinder_01", "mask_id": 6, "part_number": 3, "state": "visible", "visible_pixels": 142862, "bbox_xywh": [239, 49, 546, 429]}
+{"image_id": 3, "instance_id": "p04_main_bushing_01", "mask_id": 7, "part_number": 4, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 3, "instance_id": "p05_crankshaft_01", "mask_id": 8, "part_number": 5, "state": "visible", "visible_pixels": 68386, "bbox_xywh": [346, 511, 332, 328]}
+{"image_id": 3, "instance_id": "p06_flywheel_01", "mask_id": 9, "part_number": 6, "state": "visible", "visible_pixels": 15218, "bbox_xywh": [327, 488, 370, 324]}
+{"image_id": 3, "instance_id": "p07_connecting_rod_01", "mask_id": 10, "part_number": 7, "state": "visible", "visible_pixels": 6894, "bbox_xywh": [453, 478, 118, 156]}
+{"image_id": 3, "instance_id": "p08_crankpin_01", "mask_id": 11, "part_number": 8, "state": "visible", "visible_pixels": 6738, "bbox_xywh": [466, 529, 92, 93]}
+{"image_id": 3, "instance_id": "p09_big_end_bush_01", "mask_id": 12, "part_number": 9, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 3, "instance_id": "p10_small_end_bush_01", "mask_id": 13, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 3, "instance_id": "p11_piston_01", "mask_id": 14, "part_number": 11, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 3, "instance_id": "p12_wrist_pin_01", "mask_id": 15, "part_number": 12, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 3, "instance_id": "p13_pin_clip_01", "mask_id": 16, "part_number": 13, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 3, "instance_id": "p13_pin_clip_02", "mask_id": 17, "part_number": 13, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 3, "instance_id": "p14_upper_ring_01", "mask_id": 18, "part_number": 14, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 3, "instance_id": "p15_lower_ring_01", "mask_id": 19, "part_number": 15, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 3, "instance_id": "p16_column_screw_01", "mask_id": 20, "part_number": 16, "state": "visible", "visible_pixels": 1421, "bbox_xywh": [263, 400, 49, 29]}
+{"image_id": 3, "instance_id": "p16_column_screw_02", "mask_id": 21, "part_number": 16, "state": "visible", "visible_pixels": 1421, "bbox_xywh": [712, 400, 49, 29]}
+{"image_id": 3, "instance_id": "p16_column_screw_03", "mask_id": 22, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 3, "instance_id": "p16_column_screw_04", "mask_id": 23, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 3, "instance_id": "p16_column_screw_05", "mask_id": 24, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 3, "instance_id": "p16_column_screw_06", "mask_id": 25, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 3, "instance_id": "p16_column_screw_07", "mask_id": 26, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 3, "instance_id": "p16_column_screw_08", "mask_id": 27, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 3, "instance_id": "p17_flywheel_retainer_01", "mask_id": 28, "part_number": 17, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 4, "instance_id": "p01_bearing_frame_01", "mask_id": 1, "part_number": 1, "state": "visible", "visible_pixels": 78435, "bbox_xywh": [210, 551, 604, 424]}
+{"image_id": 4, "instance_id": "p02_support_column_01", "mask_id": 2, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 4, "instance_id": "p02_support_column_02", "mask_id": 3, "part_number": 2, "state": "visible", "visible_pixels": 28566, "bbox_xywh": [336, 478, 69, 414]}
+{"image_id": 4, "instance_id": "p02_support_column_03", "mask_id": 4, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 4, "instance_id": "p02_support_column_04", "mask_id": 5, "part_number": 2, "state": "visible", "visible_pixels": 28152, "bbox_xywh": [522, 478, 68, 414]}
+{"image_id": 4, "instance_id": "p03_finned_cylinder_01", "mask_id": 6, "part_number": 3, "state": "visible", "visible_pixels": 129826, "bbox_xywh": [295, 49, 336, 429]}
+{"image_id": 4, "instance_id": "p04_main_bushing_01", "mask_id": 7, "part_number": 4, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 4, "instance_id": "p05_crankshaft_01", "mask_id": 8, "part_number": 5, "state": "visible", "visible_pixels": 8368, "bbox_xywh": [497, 507, 177, 332]}
+{"image_id": 4, "instance_id": "p06_flywheel_01", "mask_id": 9, "part_number": 6, "state": "visible", "visible_pixels": 25420, "bbox_xywh": [674, 488, 88, 370]}
+{"image_id": 4, "instance_id": "p07_connecting_rod_01", "mask_id": 10, "part_number": 7, "state": "visible", "visible_pixels": 8307, "bbox_xywh": [434, 478, 58, 156]}
+{"image_id": 4, "instance_id": "p08_crankpin_01", "mask_id": 11, "part_number": 8, "state": "visible", "visible_pixels": 2738, "bbox_xywh": [407, 529, 90, 93]}
+{"image_id": 4, "instance_id": "p09_big_end_bush_01", "mask_id": 12, "part_number": 9, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 4, "instance_id": "p10_small_end_bush_01", "mask_id": 13, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 4, "instance_id": "p11_piston_01", "mask_id": 14, "part_number": 11, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 4, "instance_id": "p12_wrist_pin_01", "mask_id": 15, "part_number": 12, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 4, "instance_id": "p13_pin_clip_01", "mask_id": 16, "part_number": 13, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 4, "instance_id": "p13_pin_clip_02", "mask_id": 17, "part_number": 13, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 4, "instance_id": "p14_upper_ring_01", "mask_id": 18, "part_number": 14, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 4, "instance_id": "p15_lower_ring_01", "mask_id": 19, "part_number": 15, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 4, "instance_id": "p16_column_screw_01", "mask_id": 20, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 4, "instance_id": "p16_column_screw_02", "mask_id": 21, "part_number": 16, "state": "visible", "visible_pixels": 1421, "bbox_xywh": [346, 400, 49, 29]}
+{"image_id": 4, "instance_id": "p16_column_screw_03", "mask_id": 22, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 4, "instance_id": "p16_column_screw_04", "mask_id": 23, "part_number": 16, "state": "visible", "visible_pixels": 1392, "bbox_xywh": [532, 400, 48, 29]}
+{"image_id": 4, "instance_id": "p16_column_screw_05", "mask_id": 24, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 4, "instance_id": "p16_column_screw_06", "mask_id": 25, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 4, "instance_id": "p16_column_screw_07", "mask_id": 26, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 4, "instance_id": "p16_column_screw_08", "mask_id": 27, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 4, "instance_id": "p17_flywheel_retainer_01", "mask_id": 28, "part_number": 17, "state": "visible", "visible_pixels": 2672, "bbox_xywh": [762, 619, 34, 108]}
+{"image_id": 5, "instance_id": "p01_bearing_frame_01", "mask_id": 1, "part_number": 1, "state": "visible", "visible_pixels": 94692, "bbox_xywh": [185, 561, 654, 414]}
+{"image_id": 5, "instance_id": "p02_support_column_01", "mask_id": 2, "part_number": 2, "state": "visible", "visible_pixels": 18038, "bbox_xywh": [718, 464, 54, 354]}
+{"image_id": 5, "instance_id": "p02_support_column_02", "mask_id": 3, "part_number": 2, "state": "visible", "visible_pixels": 3359, "bbox_xywh": [341, 478, 55, 252]}
+{"image_id": 5, "instance_id": "p02_support_column_03", "mask_id": 4, "part_number": 2, "state": "visible", "visible_pixels": 21282, "bbox_xywh": [657, 502, 61, 354]}
+{"image_id": 5, "instance_id": "p02_support_column_04", "mask_id": 5, "part_number": 2, "state": "visible", "visible_pixels": 12208, "bbox_xywh": [280, 473, 61, 351]}
+{"image_id": 5, "instance_id": "p03_finned_cylinder_01", "mask_id": 6, "part_number": 3, "state": "visible", "visible_pixels": 142808, "bbox_xywh": [259, 49, 535, 458]}
+{"image_id": 5, "instance_id": "p04_main_bushing_01", "mask_id": 7, "part_number": 4, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 5, "instance_id": "p05_crankshaft_01", "mask_id": 8, "part_number": 5, "state": "visible", "visible_pixels": 13681, "bbox_xywh": [360, 490, 296, 261]}
+{"image_id": 5, "instance_id": "p06_flywheel_01", "mask_id": 9, "part_number": 6, "state": "visible", "visible_pixels": 69643, "bbox_xywh": [288, 509, 328, 333]}
+{"image_id": 5, "instance_id": "p07_connecting_rod_01", "mask_id": 10, "part_number": 7, "state": "visible", "visible_pixels": 42, "bbox_xywh": [554, 496, 19, 9]}
+{"image_id": 5, "instance_id": "p08_crankpin_01", "mask_id": 11, "part_number": 8, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 5, "instance_id": "p09_big_end_bush_01", "mask_id": 12, "part_number": 9, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 5, "instance_id": "p10_small_end_bush_01", "mask_id": 13, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 5, "instance_id": "p11_piston_01", "mask_id": 14, "part_number": 11, "state": "visible", "visible_pixels": 3750, "bbox_xywh": [432, 84, 189, 28]}
+{"image_id": 5, "instance_id": "p12_wrist_pin_01", "mask_id": 15, "part_number": 12, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 5, "instance_id": "p13_pin_clip_01", "mask_id": 16, "part_number": 13, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 5, "instance_id": "p13_pin_clip_02", "mask_id": 17, "part_number": 13, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 5, "instance_id": "p14_upper_ring_01", "mask_id": 18, "part_number": 14, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 5, "instance_id": "p15_lower_ring_01", "mask_id": 19, "part_number": 15, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 5, "instance_id": "p16_column_screw_01", "mask_id": 20, "part_number": 16, "state": "visible", "visible_pixels": 1474, "bbox_xywh": [720, 380, 44, 36]}
+{"image_id": 5, "instance_id": "p16_column_screw_02", "mask_id": 21, "part_number": 16, "state": "visible", "visible_pixels": 1271, "bbox_xywh": [343, 348, 44, 36]}
+{"image_id": 5, "instance_id": "p16_column_screw_03", "mask_id": 22, "part_number": 16, "state": "visible", "visible_pixels": 1452, "bbox_xywh": [666, 418, 43, 36]}
+{"image_id": 5, "instance_id": "p16_column_screw_04", "mask_id": 23, "part_number": 16, "state": "visible", "visible_pixels": 1448, "bbox_xywh": [289, 386, 43, 36]}
+{"image_id": 5, "instance_id": "p16_column_screw_05", "mask_id": 24, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 5, "instance_id": "p16_column_screw_06", "mask_id": 25, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 5, "instance_id": "p16_column_screw_07", "mask_id": 26, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 5, "instance_id": "p16_column_screw_08", "mask_id": 27, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 5, "instance_id": "p17_flywheel_retainer_01", "mask_id": 28, "part_number": 17, "state": "visible", "visible_pixels": 7052, "bbox_xywh": [389, 639, 95, 96]}
+{"image_id": 6, "instance_id": "p01_bearing_frame_01", "mask_id": 1, "part_number": 1, "state": "visible", "visible_pixels": 237211, "bbox_xywh": [171, 406, 682, 569]}
+{"image_id": 6, "instance_id": "p02_support_column_01", "mask_id": 2, "part_number": 2, "state": "visible", "visible_pixels": 7772, "bbox_xywh": [250, 399, 60, 147]}
+{"image_id": 6, "instance_id": "p02_support_column_02", "mask_id": 3, "part_number": 2, "state": "visible", "visible_pixels": 9462, "bbox_xywh": [595, 254, 59, 196]}
+{"image_id": 6, "instance_id": "p02_support_column_03", "mask_id": 4, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 6, "instance_id": "p02_support_column_04", "mask_id": 5, "part_number": 2, "state": "visible", "visible_pixels": 9071, "bbox_xywh": [673, 363, 60, 197]}
+{"image_id": 6, "instance_id": "p03_finned_cylinder_01", "mask_id": 6, "part_number": 3, "state": "visible", "visible_pixels": 116459, "bbox_xywh": [226, 49, 531, 472]}
+{"image_id": 6, "instance_id": "p04_main_bushing_01", "mask_id": 7, "part_number": 4, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 6, "instance_id": "p05_crankshaft_01", "mask_id": 8, "part_number": 5, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 6, "instance_id": "p06_flywheel_01", "mask_id": 9, "part_number": 6, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 6, "instance_id": "p07_connecting_rod_01", "mask_id": 10, "part_number": 7, "state": "visible", "visible_pixels": 5808, "bbox_xywh": [434, 322, 98, 146]}
+{"image_id": 6, "instance_id": "p08_crankpin_01", "mask_id": 11, "part_number": 8, "state": "visible", "visible_pixels": 3580, "bbox_xywh": [432, 396, 82, 68]}
+{"image_id": 6, "instance_id": "p09_big_end_bush_01", "mask_id": 12, "part_number": 9, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 6, "instance_id": "p10_small_end_bush_01", "mask_id": 13, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 6, "instance_id": "p11_piston_01", "mask_id": 14, "part_number": 11, "state": "visible", "visible_pixels": 1529, "bbox_xywh": [421, 322, 141, 42]}
+{"image_id": 6, "instance_id": "p12_wrist_pin_01", "mask_id": 15, "part_number": 12, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 6, "instance_id": "p13_pin_clip_01", "mask_id": 16, "part_number": 13, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 6, "instance_id": "p13_pin_clip_02", "mask_id": 17, "part_number": 13, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 6, "instance_id": "p14_upper_ring_01", "mask_id": 18, "part_number": 14, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 6, "instance_id": "p15_lower_ring_01", "mask_id": 19, "part_number": 15, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 6, "instance_id": "p16_column_screw_01", "mask_id": 20, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 6, "instance_id": "p16_column_screw_02", "mask_id": 21, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 6, "instance_id": "p16_column_screw_03", "mask_id": 22, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 6, "instance_id": "p16_column_screw_04", "mask_id": 23, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 6, "instance_id": "p16_column_screw_05", "mask_id": 24, "part_number": 16, "state": "visible", "visible_pixels": 1106, "bbox_xywh": [259, 685, 42, 32]}
+{"image_id": 6, "instance_id": "p16_column_screw_06", "mask_id": 25, "part_number": 16, "state": "visible", "visible_pixels": 1117, "bbox_xywh": [603, 540, 43, 32]}
+{"image_id": 6, "instance_id": "p16_column_screw_07", "mask_id": 26, "part_number": 16, "state": "visible", "visible_pixels": 1116, "bbox_xywh": [337, 793, 43, 32]}
+{"image_id": 6, "instance_id": "p16_column_screw_08", "mask_id": 27, "part_number": 16, "state": "visible", "visible_pixels": 1115, "bbox_xywh": [681, 649, 43, 32]}
+{"image_id": 6, "instance_id": "p17_flywheel_retainer_01", "mask_id": 28, "part_number": 17, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 7, "instance_id": "p01_bearing_frame_01", "mask_id": 1, "part_number": 1, "state": "visible", "visible_pixels": 49677, "bbox_xywh": [120, 656, 311, 264]}
+{"image_id": 7, "instance_id": "p02_support_column_01", "mask_id": 2, "part_number": 2, "state": "visible", "visible_pixels": 6290, "bbox_xywh": [49, 447, 32, 198]}
+{"image_id": 7, "instance_id": "p02_support_column_02", "mask_id": 3, "part_number": 2, "state": "visible", "visible_pixels": 6481, "bbox_xywh": [113, 449, 33, 199]}
+{"image_id": 7, "instance_id": "p02_support_column_03", "mask_id": 4, "part_number": 2, "state": "visible", "visible_pixels": 6485, "bbox_xywh": [178, 451, 33, 199]}
+{"image_id": 7, "instance_id": "p02_support_column_04", "mask_id": 5, "part_number": 2, "state": "visible", "visible_pixels": 6287, "bbox_xywh": [243, 454, 32, 198]}
+{"image_id": 7, "instance_id": "p03_finned_cylinder_01", "mask_id": 6, "part_number": 3, "state": "visible", "visible_pixels": 45198, "bbox_xywh": [123, 151, 273, 248]}
+{"image_id": 7, "instance_id": "p04_main_bushing_01", "mask_id": 7, "part_number": 4, "state": "visible", "visible_pixels": 3810, "bbox_xywh": [346, 487, 70, 77]}
+{"image_id": 7, "instance_id": "p05_crankshaft_01", "mask_id": 8, "part_number": 5, "state": "visible", "visible_pixels": 19218, "bbox_xywh": [434, 440, 161, 159]}
+{"image_id": 7, "instance_id": "p06_flywheel_01", "mask_id": 9, "part_number": 6, "state": "visible", "visible_pixels": 21672, "bbox_xywh": [634, 422, 179, 177]}
+{"image_id": 7, "instance_id": "p07_connecting_rod_01", "mask_id": 10, "part_number": 7, "state": "visible", "visible_pixels": 6922, "bbox_xywh": [505, 118, 59, 233]}
+{"image_id": 7, "instance_id": "p08_crankpin_01", "mask_id": 11, "part_number": 8, "state": "visible", "visible_pixels": 1701, "bbox_xywh": [608, 293, 45, 49]}
+{"image_id": 7, "instance_id": "p09_big_end_bush_01", "mask_id": 12, "part_number": 9, "state": "visible", "visible_pixels": 1033, "bbox_xywh": [614, 216, 40, 44]}
+{"image_id": 7, "instance_id": "p10_small_end_bush_01", "mask_id": 13, "part_number": 10, "state": "visible", "visible_pixels": 883, "bbox_xywh": [616, 147, 36, 40]}
+{"image_id": 7, "instance_id": "p11_piston_01", "mask_id": 14, "part_number": 11, "state": "visible", "visible_pixels": 12995, "bbox_xywh": [735, 204, 116, 120]}
+{"image_id": 7, "instance_id": "p12_wrist_pin_01", "mask_id": 15, "part_number": 12, "state": "visible", "visible_pixels": 1179, "bbox_xywh": [926, 245, 35, 53]}
+{"image_id": 7, "instance_id": "p13_pin_clip_01", "mask_id": 16, "part_number": 13, "state": "visible", "visible_pixels": 262, "bbox_xywh": [877, 148, 27, 26]}
+{"image_id": 7, "instance_id": "p13_pin_clip_02", "mask_id": 17, "part_number": 13, "state": "visible", "visible_pixels": 260, "bbox_xywh": [949, 151, 26, 25]}
+{"image_id": 7, "instance_id": "p14_upper_ring_01", "mask_id": 18, "part_number": 14, "state": "visible", "visible_pixels": 1176, "bbox_xywh": [717, 104, 116, 39]}
+{"image_id": 7, "instance_id": "p15_lower_ring_01", "mask_id": 19, "part_number": 15, "state": "visible", "visible_pixels": 1408, "bbox_xywh": [721, 366, 117, 39]}
+{"image_id": 7, "instance_id": "p16_column_screw_01", "mask_id": 20, "part_number": 16, "state": "visible", "visible_pixels": 1052, "bbox_xywh": [483, 773, 24, 64]}
+{"image_id": 7, "instance_id": "p16_column_screw_02", "mask_id": 21, "part_number": 16, "state": "visible", "visible_pixels": 1033, "bbox_xywh": [546, 776, 23, 63]}
+{"image_id": 7, "instance_id": "p16_column_screw_03", "mask_id": 22, "part_number": 16, "state": "visible", "visible_pixels": 1045, "bbox_xywh": [608, 778, 24, 63]}
+{"image_id": 7, "instance_id": "p16_column_screw_04", "mask_id": 23, "part_number": 16, "state": "visible", "visible_pixels": 1035, "bbox_xywh": [671, 780, 23, 64]}
+{"image_id": 7, "instance_id": "p16_column_screw_05", "mask_id": 24, "part_number": 16, "state": "visible", "visible_pixels": 1034, "bbox_xywh": [733, 784, 23, 63]}
+{"image_id": 7, "instance_id": "p16_column_screw_06", "mask_id": 25, "part_number": 16, "state": "visible", "visible_pixels": 1031, "bbox_xywh": [796, 786, 23, 63]}
+{"image_id": 7, "instance_id": "p16_column_screw_07", "mask_id": 26, "part_number": 16, "state": "visible", "visible_pixels": 1036, "bbox_xywh": [858, 788, 23, 64]}
+{"image_id": 7, "instance_id": "p16_column_screw_08", "mask_id": 27, "part_number": 16, "state": "visible", "visible_pixels": 1048, "bbox_xywh": [920, 791, 24, 63]}
+{"image_id": 7, "instance_id": "p17_flywheel_retainer_01", "mask_id": 28, "part_number": 17, "state": "visible", "visible_pixels": 2054, "bbox_xywh": [899, 508, 51, 50]}
+{"image_id": 8, "instance_id": "p01_bearing_frame_01", "mask_id": 1, "part_number": 1, "state": "visible", "visible_pixels": 63418, "bbox_xywh": [231, 584, 562, 366]}
+{"image_id": 8, "instance_id": "p02_support_column_01", "mask_id": 2, "part_number": 2, "state": "visible", "visible_pixels": 25088, "bbox_xywh": [268, 480, 64, 392]}
+{"image_id": 8, "instance_id": "p02_support_column_02", "mask_id": 3, "part_number": 2, "state": "visible", "visible_pixels": 25088, "bbox_xywh": [692, 480, 64, 392]}
+{"image_id": 8, "instance_id": "p02_support_column_03", "mask_id": 4, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 8, "instance_id": "p02_support_column_04", "mask_id": 5, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 8, "instance_id": "p03_finned_cylinder_01", "mask_id": 6, "part_number": 3, "state": "visible", "visible_pixels": 81768, "bbox_xywh": [254, 74, 516, 406]}
+{"image_id": 8, "instance_id": "p04_main_bushing_01", "mask_id": 7, "part_number": 4, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 8, "instance_id": "p05_crankshaft_01", "mask_id": 8, "part_number": 5, "state": "visible", "visible_pixels": 61156, "bbox_xywh": [355, 511, 314, 310]}
+{"image_id": 8, "instance_id": "p06_flywheel_01", "mask_id": 9, "part_number": 6, "state": "visible", "visible_pixels": 13662, "bbox_xywh": [337, 489, 350, 307]}
+{"image_id": 8, "instance_id": "p07_connecting_rod_01", "mask_id": 10, "part_number": 7, "state": "visible", "visible_pixels": 12288, "bbox_xywh": [457, 277, 110, 350]}
+{"image_id": 8, "instance_id": "p08_crankpin_01", "mask_id": 11, "part_number": 8, "state": "visible", "visible_pixels": 6038, "bbox_xywh": [468, 528, 88, 88]}
+{"image_id": 8, "instance_id": "p09_big_end_bush_01", "mask_id": 12, "part_number": 9, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 8, "instance_id": "p10_small_end_bush_01", "mask_id": 13, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 8, "instance_id": "p11_piston_01", "mask_id": 14, "part_number": 11, "state": "visible", "visible_pixels": 35076, "bbox_xywh": [397, 101, 230, 176]}
+{"image_id": 8, "instance_id": "p12_wrist_pin_01", "mask_id": 15, "part_number": 12, "state": "visible", "visible_pixels": 600, "bbox_xywh": [493, 184, 42, 38]}
+{"image_id": 8, "instance_id": "p13_pin_clip_01", "mask_id": 16, "part_number": 13, "state": "visible", "visible_pixels": 484, "bbox_xywh": [489, 180, 46, 46]}
+{"image_id": 8, "instance_id": "p13_pin_clip_02", "mask_id": 17, "part_number": 13, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 8, "instance_id": "p14_upper_ring_01", "mask_id": 18, "part_number": 14, "state": "visible", "visible_pixels": 1610, "bbox_xywh": [397, 117, 230, 7]}
+{"image_id": 8, "instance_id": "p15_lower_ring_01", "mask_id": 19, "part_number": 15, "state": "visible", "visible_pixels": 2070, "bbox_xywh": [397, 138, 230, 9]}
+{"image_id": 8, "instance_id": "p16_column_screw_01", "mask_id": 20, "part_number": 16, "state": "visible", "visible_pixels": 1288, "bbox_xywh": [277, 406, 46, 28]}
+{"image_id": 8, "instance_id": "p16_column_screw_02", "mask_id": 21, "part_number": 16, "state": "visible", "visible_pixels": 1288, "bbox_xywh": [701, 406, 46, 28]}
+{"image_id": 8, "instance_id": "p16_column_screw_03", "mask_id": 22, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 8, "instance_id": "p16_column_screw_04", "mask_id": 23, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 8, "instance_id": "p16_column_screw_05", "mask_id": 24, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 8, "instance_id": "p16_column_screw_06", "mask_id": 25, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 8, "instance_id": "p16_column_screw_07", "mask_id": 26, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 8, "instance_id": "p16_column_screw_08", "mask_id": 27, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 8, "instance_id": "p17_flywheel_retainer_01", "mask_id": 28, "part_number": 17, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 9, "instance_id": "p01_bearing_frame_01", "mask_id": 1, "part_number": 1, "state": "visible", "visible_pixels": 63644, "bbox_xywh": [231, 549, 562, 401]}
+{"image_id": 9, "instance_id": "p02_support_column_01", "mask_id": 2, "part_number": 2, "state": "visible", "visible_pixels": 25088, "bbox_xywh": [268, 480, 64, 392]}
+{"image_id": 9, "instance_id": "p02_support_column_02", "mask_id": 3, "part_number": 2, "state": "visible", "visible_pixels": 25088, "bbox_xywh": [692, 480, 64, 392]}
+{"image_id": 9, "instance_id": "p02_support_column_03", "mask_id": 4, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 9, "instance_id": "p02_support_column_04", "mask_id": 5, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 9, "instance_id": "p03_finned_cylinder_01", "mask_id": 6, "part_number": 3, "state": "visible", "visible_pixels": 82928, "bbox_xywh": [254, 74, 516, 406]}
+{"image_id": 9, "instance_id": "p04_main_bushing_01", "mask_id": 7, "part_number": 4, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 9, "instance_id": "p05_crankshaft_01", "mask_id": 8, "part_number": 5, "state": "visible", "visible_pixels": 59944, "bbox_xywh": [355, 507, 314, 314]}
+{"image_id": 9, "instance_id": "p06_flywheel_01", "mask_id": 9, "part_number": 6, "state": "visible", "visible_pixels": 13826, "bbox_xywh": [337, 489, 350, 307]}
+{"image_id": 9, "instance_id": "p07_connecting_rod_01", "mask_id": 10, "part_number": 7, "state": "visible", "visible_pixels": 12403, "bbox_xywh": [496, 310, 137, 344]}
+{"image_id": 9, "instance_id": "p08_crankpin_01", "mask_id": 11, "part_number": 8, "state": "visible", "visible_pixels": 6035, "bbox_xywh": [533, 555, 88, 88]}
+{"image_id": 9, "instance_id": "p09_big_end_bush_01", "mask_id": 12, "part_number": 9, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 9, "instance_id": "p10_small_end_bush_01", "mask_id": 13, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 9, "instance_id": "p11_piston_01", "mask_id": 14, "part_number": 11, "state": "visible", "visible_pixels": 35114, "bbox_xywh": [397, 134, 230, 176]}
+{"image_id": 9, "instance_id": "p12_wrist_pin_01", "mask_id": 15, "part_number": 12, "state": "visible", "visible_pixels": 608, "bbox_xywh": [493, 216, 42, 39]}
+{"image_id": 9, "instance_id": "p13_pin_clip_01", "mask_id": 16, "part_number": 13, "state": "visible", "visible_pixels": 476, "bbox_xywh": [489, 213, 46, 46]}
+{"image_id": 9, "instance_id": "p13_pin_clip_02", "mask_id": 17, "part_number": 13, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 9, "instance_id": "p14_upper_ring_01", "mask_id": 18, "part_number": 14, "state": "visible", "visible_pixels": 1610, "bbox_xywh": [397, 150, 230, 7]}
+{"image_id": 9, "instance_id": "p15_lower_ring_01", "mask_id": 19, "part_number": 15, "state": "visible", "visible_pixels": 2070, "bbox_xywh": [397, 171, 230, 9]}
+{"image_id": 9, "instance_id": "p16_column_screw_01", "mask_id": 20, "part_number": 16, "state": "visible", "visible_pixels": 1288, "bbox_xywh": [277, 406, 46, 28]}
+{"image_id": 9, "instance_id": "p16_column_screw_02", "mask_id": 21, "part_number": 16, "state": "visible", "visible_pixels": 1288, "bbox_xywh": [701, 406, 46, 28]}
+{"image_id": 9, "instance_id": "p16_column_screw_03", "mask_id": 22, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 9, "instance_id": "p16_column_screw_04", "mask_id": 23, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 9, "instance_id": "p16_column_screw_05", "mask_id": 24, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 9, "instance_id": "p16_column_screw_06", "mask_id": 25, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 9, "instance_id": "p16_column_screw_07", "mask_id": 26, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 9, "instance_id": "p16_column_screw_08", "mask_id": 27, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 9, "instance_id": "p17_flywheel_retainer_01", "mask_id": 28, "part_number": 17, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 10, "instance_id": "p01_bearing_frame_01", "mask_id": 1, "part_number": 1, "state": "visible", "visible_pixels": 62821, "bbox_xywh": [231, 556, 562, 394]}
+{"image_id": 10, "instance_id": "p02_support_column_01", "mask_id": 2, "part_number": 2, "state": "visible", "visible_pixels": 25088, "bbox_xywh": [268, 480, 64, 392]}
+{"image_id": 10, "instance_id": "p02_support_column_02", "mask_id": 3, "part_number": 2, "state": "visible", "visible_pixels": 25088, "bbox_xywh": [692, 480, 64, 392]}
+{"image_id": 10, "instance_id": "p02_support_column_03", "mask_id": 4, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 10, "instance_id": "p02_support_column_04", "mask_id": 5, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 10, "instance_id": "p03_finned_cylinder_01", "mask_id": 6, "part_number": 3, "state": "visible", "visible_pixels": 85856, "bbox_xywh": [254, 74, 516, 406]}
+{"image_id": 10, "instance_id": "p04_main_bushing_01", "mask_id": 7, "part_number": 4, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 10, "instance_id": "p05_crankshaft_01", "mask_id": 8, "part_number": 5, "state": "visible", "visible_pixels": 58374, "bbox_xywh": [355, 507, 314, 314]}
+{"image_id": 10, "instance_id": "p06_flywheel_01", "mask_id": 9, "part_number": 6, "state": "visible", "visible_pixels": 13687, "bbox_xywh": [337, 489, 350, 307]}
+{"image_id": 10, "instance_id": "p07_connecting_rod_01", "mask_id": 10, "part_number": 7, "state": "visible", "visible_pixels": 12491, "bbox_xywh": [501, 381, 159, 339]}
+{"image_id": 10, "instance_id": "p08_crankpin_01", "mask_id": 11, "part_number": 8, "state": "visible", "visible_pixels": 6034, "bbox_xywh": [560, 620, 88, 88]}
+{"image_id": 10, "instance_id": "p09_big_end_bush_01", "mask_id": 12, "part_number": 9, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 10, "instance_id": "p10_small_end_bush_01", "mask_id": 13, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 10, "instance_id": "p11_piston_01", "mask_id": 14, "part_number": 11, "state": "visible", "visible_pixels": 35078, "bbox_xywh": [397, 205, 230, 176]}
+{"image_id": 10, "instance_id": "p12_wrist_pin_01", "mask_id": 15, "part_number": 12, "state": "visible", "visible_pixels": 599, "bbox_xywh": [493, 288, 42, 38]}
+{"image_id": 10, "instance_id": "p13_pin_clip_01", "mask_id": 16, "part_number": 13, "state": "visible", "visible_pixels": 483, "bbox_xywh": [489, 284, 46, 46]}
+{"image_id": 10, "instance_id": "p13_pin_clip_02", "mask_id": 17, "part_number": 13, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 10, "instance_id": "p14_upper_ring_01", "mask_id": 18, "part_number": 14, "state": "visible", "visible_pixels": 1610, "bbox_xywh": [397, 221, 230, 7]}
+{"image_id": 10, "instance_id": "p15_lower_ring_01", "mask_id": 19, "part_number": 15, "state": "visible", "visible_pixels": 2070, "bbox_xywh": [397, 242, 230, 9]}
+{"image_id": 10, "instance_id": "p16_column_screw_01", "mask_id": 20, "part_number": 16, "state": "visible", "visible_pixels": 1288, "bbox_xywh": [277, 406, 46, 28]}
+{"image_id": 10, "instance_id": "p16_column_screw_02", "mask_id": 21, "part_number": 16, "state": "visible", "visible_pixels": 1288, "bbox_xywh": [701, 406, 46, 28]}
+{"image_id": 10, "instance_id": "p16_column_screw_03", "mask_id": 22, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 10, "instance_id": "p16_column_screw_04", "mask_id": 23, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 10, "instance_id": "p16_column_screw_05", "mask_id": 24, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 10, "instance_id": "p16_column_screw_06", "mask_id": 25, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 10, "instance_id": "p16_column_screw_07", "mask_id": 26, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 10, "instance_id": "p16_column_screw_08", "mask_id": 27, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 10, "instance_id": "p17_flywheel_retainer_01", "mask_id": 28, "part_number": 17, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 11, "instance_id": "p01_bearing_frame_01", "mask_id": 1, "part_number": 1, "state": "visible", "visible_pixels": 63479, "bbox_xywh": [231, 608, 562, 342]}
+{"image_id": 11, "instance_id": "p02_support_column_01", "mask_id": 2, "part_number": 2, "state": "visible", "visible_pixels": 25088, "bbox_xywh": [268, 480, 64, 392]}
+{"image_id": 11, "instance_id": "p02_support_column_02", "mask_id": 3, "part_number": 2, "state": "visible", "visible_pixels": 25088, "bbox_xywh": [692, 480, 64, 392]}
+{"image_id": 11, "instance_id": "p02_support_column_03", "mask_id": 4, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 11, "instance_id": "p02_support_column_04", "mask_id": 5, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 11, "instance_id": "p03_finned_cylinder_01", "mask_id": 6, "part_number": 3, "state": "visible", "visible_pixels": 89506, "bbox_xywh": [254, 74, 516, 406]}
+{"image_id": 11, "instance_id": "p04_main_bushing_01", "mask_id": 7, "part_number": 4, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 11, "instance_id": "p05_crankshaft_01", "mask_id": 8, "part_number": 5, "state": "visible", "visible_pixels": 54503, "bbox_xywh": [355, 508, 314, 313]}
+{"image_id": 11, "instance_id": "p06_flywheel_01", "mask_id": 9, "part_number": 6, "state": "visible", "visible_pixels": 13927, "bbox_xywh": [337, 489, 350, 307]}
+{"image_id": 11, "instance_id": "p07_connecting_rod_01", "mask_id": 10, "part_number": 7, "state": "visible", "visible_pixels": 12945, "bbox_xywh": [502, 480, 131, 305]}
+{"image_id": 11, "instance_id": "p08_crankpin_01", "mask_id": 11, "part_number": 8, "state": "visible", "visible_pixels": 6031, "bbox_xywh": [533, 686, 88, 87]}
+{"image_id": 11, "instance_id": "p09_big_end_bush_01", "mask_id": 12, "part_number": 9, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 11, "instance_id": "p10_small_end_bush_01", "mask_id": 13, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 11, "instance_id": "p11_piston_01", "mask_id": 14, "part_number": 11, "state": "visible", "visible_pixels": 33256, "bbox_xywh": [397, 265, 230, 169]}
+{"image_id": 11, "instance_id": "p12_wrist_pin_01", "mask_id": 15, "part_number": 12, "state": "visible", "visible_pixels": 609, "bbox_xywh": [493, 347, 42, 39]}
+{"image_id": 11, "instance_id": "p13_pin_clip_01", "mask_id": 16, "part_number": 13, "state": "visible", "visible_pixels": 477, "bbox_xywh": [489, 343, 46, 46]}
+{"image_id": 11, "instance_id": "p13_pin_clip_02", "mask_id": 17, "part_number": 13, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 11, "instance_id": "p14_upper_ring_01", "mask_id": 18, "part_number": 14, "state": "visible", "visible_pixels": 1610, "bbox_xywh": [397, 281, 230, 7]}
+{"image_id": 11, "instance_id": "p15_lower_ring_01", "mask_id": 19, "part_number": 15, "state": "visible", "visible_pixels": 2300, "bbox_xywh": [397, 301, 230, 10]}
+{"image_id": 11, "instance_id": "p16_column_screw_01", "mask_id": 20, "part_number": 16, "state": "visible", "visible_pixels": 1288, "bbox_xywh": [277, 406, 46, 28]}
+{"image_id": 11, "instance_id": "p16_column_screw_02", "mask_id": 21, "part_number": 16, "state": "visible", "visible_pixels": 1288, "bbox_xywh": [701, 406, 46, 28]}
+{"image_id": 11, "instance_id": "p16_column_screw_03", "mask_id": 22, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 11, "instance_id": "p16_column_screw_04", "mask_id": 23, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 11, "instance_id": "p16_column_screw_05", "mask_id": 24, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 11, "instance_id": "p16_column_screw_06", "mask_id": 25, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 11, "instance_id": "p16_column_screw_07", "mask_id": 26, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 11, "instance_id": "p16_column_screw_08", "mask_id": 27, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 11, "instance_id": "p17_flywheel_retainer_01", "mask_id": 28, "part_number": 17, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 12, "instance_id": "p01_bearing_frame_01", "mask_id": 1, "part_number": 1, "state": "visible", "visible_pixels": 64684, "bbox_xywh": [231, 685, 562, 265]}
+{"image_id": 12, "instance_id": "p02_support_column_01", "mask_id": 2, "part_number": 2, "state": "visible", "visible_pixels": 25088, "bbox_xywh": [268, 480, 64, 392]}
+{"image_id": 12, "instance_id": "p02_support_column_02", "mask_id": 3, "part_number": 2, "state": "visible", "visible_pixels": 25088, "bbox_xywh": [692, 480, 64, 392]}
+{"image_id": 12, "instance_id": "p02_support_column_03", "mask_id": 4, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 12, "instance_id": "p02_support_column_04", "mask_id": 5, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 12, "instance_id": "p03_finned_cylinder_01", "mask_id": 6, "part_number": 3, "state": "visible", "visible_pixels": 94334, "bbox_xywh": [254, 74, 516, 406]}
+{"image_id": 12, "instance_id": "p04_main_bushing_01", "mask_id": 7, "part_number": 4, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 12, "instance_id": "p05_crankshaft_01", "mask_id": 8, "part_number": 5, "state": "visible", "visible_pixels": 53002, "bbox_xywh": [355, 507, 314, 314]}
+{"image_id": 12, "instance_id": "p06_flywheel_01", "mask_id": 9, "part_number": 6, "state": "visible", "visible_pixels": 13948, "bbox_xywh": [337, 489, 350, 307]}
+{"image_id": 12, "instance_id": "p07_connecting_rod_01", "mask_id": 10, "part_number": 7, "state": "visible", "visible_pixels": 13626, "bbox_xywh": [457, 480, 110, 332]}
+{"image_id": 12, "instance_id": "p08_crankpin_01", "mask_id": 11, "part_number": 8, "state": "visible", "visible_pixels": 6036, "bbox_xywh": [468, 713, 88, 87]}
+{"image_id": 12, "instance_id": "p09_big_end_bush_01", "mask_id": 12, "part_number": 9, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 12, "instance_id": "p10_small_end_bush_01", "mask_id": 13, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 12, "instance_id": "p11_piston_01", "mask_id": 14, "part_number": 11, "state": "visible", "visible_pixels": 28652, "bbox_xywh": [397, 286, 230, 148]}
+{"image_id": 12, "instance_id": "p12_wrist_pin_01", "mask_id": 15, "part_number": 12, "state": "visible", "visible_pixels": 602, "bbox_xywh": [493, 368, 42, 39]}
+{"image_id": 12, "instance_id": "p13_pin_clip_01", "mask_id": 16, "part_number": 13, "state": "visible", "visible_pixels": 490, "bbox_xywh": [489, 364, 46, 47]}
+{"image_id": 12, "instance_id": "p13_pin_clip_02", "mask_id": 17, "part_number": 13, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 12, "instance_id": "p14_upper_ring_01", "mask_id": 18, "part_number": 14, "state": "visible", "visible_pixels": 1610, "bbox_xywh": [397, 302, 230, 7]}
+{"image_id": 12, "instance_id": "p15_lower_ring_01", "mask_id": 19, "part_number": 15, "state": "visible", "visible_pixels": 2070, "bbox_xywh": [397, 323, 230, 9]}
+{"image_id": 12, "instance_id": "p16_column_screw_01", "mask_id": 20, "part_number": 16, "state": "visible", "visible_pixels": 1288, "bbox_xywh": [277, 406, 46, 28]}
+{"image_id": 12, "instance_id": "p16_column_screw_02", "mask_id": 21, "part_number": 16, "state": "visible", "visible_pixels": 1288, "bbox_xywh": [701, 406, 46, 28]}
+{"image_id": 12, "instance_id": "p16_column_screw_03", "mask_id": 22, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 12, "instance_id": "p16_column_screw_04", "mask_id": 23, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 12, "instance_id": "p16_column_screw_05", "mask_id": 24, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 12, "instance_id": "p16_column_screw_06", "mask_id": 25, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 12, "instance_id": "p16_column_screw_07", "mask_id": 26, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 12, "instance_id": "p16_column_screw_08", "mask_id": 27, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 12, "instance_id": "p17_flywheel_retainer_01", "mask_id": 28, "part_number": 17, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 13, "instance_id": "p01_bearing_frame_01", "mask_id": 1, "part_number": 1, "state": "visible", "visible_pixels": 63479, "bbox_xywh": [231, 608, 562, 342]}
+{"image_id": 13, "instance_id": "p02_support_column_01", "mask_id": 2, "part_number": 2, "state": "visible", "visible_pixels": 25088, "bbox_xywh": [268, 480, 64, 392]}
+{"image_id": 13, "instance_id": "p02_support_column_02", "mask_id": 3, "part_number": 2, "state": "visible", "visible_pixels": 25088, "bbox_xywh": [692, 480, 64, 392]}
+{"image_id": 13, "instance_id": "p02_support_column_03", "mask_id": 4, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 13, "instance_id": "p02_support_column_04", "mask_id": 5, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 13, "instance_id": "p03_finned_cylinder_01", "mask_id": 6, "part_number": 3, "state": "visible", "visible_pixels": 89506, "bbox_xywh": [254, 74, 516, 406]}
+{"image_id": 13, "instance_id": "p04_main_bushing_01", "mask_id": 7, "part_number": 4, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 13, "instance_id": "p05_crankshaft_01", "mask_id": 8, "part_number": 5, "state": "visible", "visible_pixels": 54503, "bbox_xywh": [355, 508, 314, 313]}
+{"image_id": 13, "instance_id": "p06_flywheel_01", "mask_id": 9, "part_number": 6, "state": "visible", "visible_pixels": 13927, "bbox_xywh": [337, 489, 350, 307]}
+{"image_id": 13, "instance_id": "p07_connecting_rod_01", "mask_id": 10, "part_number": 7, "state": "visible", "visible_pixels": 12945, "bbox_xywh": [391, 480, 131, 305]}
+{"image_id": 13, "instance_id": "p08_crankpin_01", "mask_id": 11, "part_number": 8, "state": "visible", "visible_pixels": 6031, "bbox_xywh": [403, 686, 88, 87]}
+{"image_id": 13, "instance_id": "p09_big_end_bush_01", "mask_id": 12, "part_number": 9, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 13, "instance_id": "p10_small_end_bush_01", "mask_id": 13, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 13, "instance_id": "p11_piston_01", "mask_id": 14, "part_number": 11, "state": "visible", "visible_pixels": 33256, "bbox_xywh": [397, 265, 230, 169]}
+{"image_id": 13, "instance_id": "p12_wrist_pin_01", "mask_id": 15, "part_number": 12, "state": "visible", "visible_pixels": 609, "bbox_xywh": [493, 347, 42, 39]}
+{"image_id": 13, "instance_id": "p13_pin_clip_01", "mask_id": 16, "part_number": 13, "state": "visible", "visible_pixels": 477, "bbox_xywh": [489, 343, 46, 46]}
+{"image_id": 13, "instance_id": "p13_pin_clip_02", "mask_id": 17, "part_number": 13, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 13, "instance_id": "p14_upper_ring_01", "mask_id": 18, "part_number": 14, "state": "visible", "visible_pixels": 1610, "bbox_xywh": [397, 281, 230, 7]}
+{"image_id": 13, "instance_id": "p15_lower_ring_01", "mask_id": 19, "part_number": 15, "state": "visible", "visible_pixels": 2300, "bbox_xywh": [397, 301, 230, 10]}
+{"image_id": 13, "instance_id": "p16_column_screw_01", "mask_id": 20, "part_number": 16, "state": "visible", "visible_pixels": 1288, "bbox_xywh": [277, 406, 46, 28]}
+{"image_id": 13, "instance_id": "p16_column_screw_02", "mask_id": 21, "part_number": 16, "state": "visible", "visible_pixels": 1288, "bbox_xywh": [701, 406, 46, 28]}
+{"image_id": 13, "instance_id": "p16_column_screw_03", "mask_id": 22, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 13, "instance_id": "p16_column_screw_04", "mask_id": 23, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 13, "instance_id": "p16_column_screw_05", "mask_id": 24, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 13, "instance_id": "p16_column_screw_06", "mask_id": 25, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 13, "instance_id": "p16_column_screw_07", "mask_id": 26, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 13, "instance_id": "p16_column_screw_08", "mask_id": 27, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 13, "instance_id": "p17_flywheel_retainer_01", "mask_id": 28, "part_number": 17, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 14, "instance_id": "p01_bearing_frame_01", "mask_id": 1, "part_number": 1, "state": "visible", "visible_pixels": 62821, "bbox_xywh": [231, 556, 562, 394]}
+{"image_id": 14, "instance_id": "p02_support_column_01", "mask_id": 2, "part_number": 2, "state": "visible", "visible_pixels": 25088, "bbox_xywh": [268, 480, 64, 392]}
+{"image_id": 14, "instance_id": "p02_support_column_02", "mask_id": 3, "part_number": 2, "state": "visible", "visible_pixels": 25088, "bbox_xywh": [692, 480, 64, 392]}
+{"image_id": 14, "instance_id": "p02_support_column_03", "mask_id": 4, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 14, "instance_id": "p02_support_column_04", "mask_id": 5, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 14, "instance_id": "p03_finned_cylinder_01", "mask_id": 6, "part_number": 3, "state": "visible", "visible_pixels": 85856, "bbox_xywh": [254, 74, 516, 406]}
+{"image_id": 14, "instance_id": "p04_main_bushing_01", "mask_id": 7, "part_number": 4, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 14, "instance_id": "p05_crankshaft_01", "mask_id": 8, "part_number": 5, "state": "visible", "visible_pixels": 58374, "bbox_xywh": [355, 507, 314, 314]}
+{"image_id": 14, "instance_id": "p06_flywheel_01", "mask_id": 9, "part_number": 6, "state": "visible", "visible_pixels": 13687, "bbox_xywh": [337, 489, 350, 307]}
+{"image_id": 14, "instance_id": "p07_connecting_rod_01", "mask_id": 10, "part_number": 7, "state": "visible", "visible_pixels": 12491, "bbox_xywh": [364, 381, 159, 339]}
+{"image_id": 14, "instance_id": "p08_crankpin_01", "mask_id": 11, "part_number": 8, "state": "visible", "visible_pixels": 6034, "bbox_xywh": [376, 620, 88, 88]}
+{"image_id": 14, "instance_id": "p09_big_end_bush_01", "mask_id": 12, "part_number": 9, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 14, "instance_id": "p10_small_end_bush_01", "mask_id": 13, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 14, "instance_id": "p11_piston_01", "mask_id": 14, "part_number": 11, "state": "visible", "visible_pixels": 35078, "bbox_xywh": [397, 205, 230, 176]}
+{"image_id": 14, "instance_id": "p12_wrist_pin_01", "mask_id": 15, "part_number": 12, "state": "visible", "visible_pixels": 599, "bbox_xywh": [493, 288, 42, 38]}
+{"image_id": 14, "instance_id": "p13_pin_clip_01", "mask_id": 16, "part_number": 13, "state": "visible", "visible_pixels": 483, "bbox_xywh": [489, 284, 46, 46]}
+{"image_id": 14, "instance_id": "p13_pin_clip_02", "mask_id": 17, "part_number": 13, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 14, "instance_id": "p14_upper_ring_01", "mask_id": 18, "part_number": 14, "state": "visible", "visible_pixels": 1610, "bbox_xywh": [397, 221, 230, 7]}
+{"image_id": 14, "instance_id": "p15_lower_ring_01", "mask_id": 19, "part_number": 15, "state": "visible", "visible_pixels": 2070, "bbox_xywh": [397, 242, 230, 9]}
+{"image_id": 14, "instance_id": "p16_column_screw_01", "mask_id": 20, "part_number": 16, "state": "visible", "visible_pixels": 1288, "bbox_xywh": [277, 406, 46, 28]}
+{"image_id": 14, "instance_id": "p16_column_screw_02", "mask_id": 21, "part_number": 16, "state": "visible", "visible_pixels": 1288, "bbox_xywh": [701, 406, 46, 28]}
+{"image_id": 14, "instance_id": "p16_column_screw_03", "mask_id": 22, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 14, "instance_id": "p16_column_screw_04", "mask_id": 23, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 14, "instance_id": "p16_column_screw_05", "mask_id": 24, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 14, "instance_id": "p16_column_screw_06", "mask_id": 25, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 14, "instance_id": "p16_column_screw_07", "mask_id": 26, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 14, "instance_id": "p16_column_screw_08", "mask_id": 27, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 14, "instance_id": "p17_flywheel_retainer_01", "mask_id": 28, "part_number": 17, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 15, "instance_id": "p01_bearing_frame_01", "mask_id": 1, "part_number": 1, "state": "visible", "visible_pixels": 63644, "bbox_xywh": [231, 549, 562, 401]}
+{"image_id": 15, "instance_id": "p02_support_column_01", "mask_id": 2, "part_number": 2, "state": "visible", "visible_pixels": 25088, "bbox_xywh": [268, 480, 64, 392]}
+{"image_id": 15, "instance_id": "p02_support_column_02", "mask_id": 3, "part_number": 2, "state": "visible", "visible_pixels": 25088, "bbox_xywh": [692, 480, 64, 392]}
+{"image_id": 15, "instance_id": "p02_support_column_03", "mask_id": 4, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 15, "instance_id": "p02_support_column_04", "mask_id": 5, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 15, "instance_id": "p03_finned_cylinder_01", "mask_id": 6, "part_number": 3, "state": "visible", "visible_pixels": 82928, "bbox_xywh": [254, 74, 516, 406]}
+{"image_id": 15, "instance_id": "p04_main_bushing_01", "mask_id": 7, "part_number": 4, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 15, "instance_id": "p05_crankshaft_01", "mask_id": 8, "part_number": 5, "state": "visible", "visible_pixels": 59944, "bbox_xywh": [355, 507, 314, 314]}
+{"image_id": 15, "instance_id": "p06_flywheel_01", "mask_id": 9, "part_number": 6, "state": "visible", "visible_pixels": 13826, "bbox_xywh": [337, 489, 350, 307]}
+{"image_id": 15, "instance_id": "p07_connecting_rod_01", "mask_id": 10, "part_number": 7, "state": "visible", "visible_pixels": 12403, "bbox_xywh": [391, 310, 137, 344]}
+{"image_id": 15, "instance_id": "p08_crankpin_01", "mask_id": 11, "part_number": 8, "state": "visible", "visible_pixels": 6035, "bbox_xywh": [403, 555, 88, 88]}
+{"image_id": 15, "instance_id": "p09_big_end_bush_01", "mask_id": 12, "part_number": 9, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 15, "instance_id": "p10_small_end_bush_01", "mask_id": 13, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 15, "instance_id": "p11_piston_01", "mask_id": 14, "part_number": 11, "state": "visible", "visible_pixels": 35114, "bbox_xywh": [397, 134, 230, 176]}
+{"image_id": 15, "instance_id": "p12_wrist_pin_01", "mask_id": 15, "part_number": 12, "state": "visible", "visible_pixels": 608, "bbox_xywh": [493, 216, 42, 39]}
+{"image_id": 15, "instance_id": "p13_pin_clip_01", "mask_id": 16, "part_number": 13, "state": "visible", "visible_pixels": 476, "bbox_xywh": [489, 213, 46, 46]}
+{"image_id": 15, "instance_id": "p13_pin_clip_02", "mask_id": 17, "part_number": 13, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 15, "instance_id": "p14_upper_ring_01", "mask_id": 18, "part_number": 14, "state": "visible", "visible_pixels": 1610, "bbox_xywh": [397, 150, 230, 7]}
+{"image_id": 15, "instance_id": "p15_lower_ring_01", "mask_id": 19, "part_number": 15, "state": "visible", "visible_pixels": 2070, "bbox_xywh": [397, 171, 230, 9]}
+{"image_id": 15, "instance_id": "p16_column_screw_01", "mask_id": 20, "part_number": 16, "state": "visible", "visible_pixels": 1288, "bbox_xywh": [277, 406, 46, 28]}
+{"image_id": 15, "instance_id": "p16_column_screw_02", "mask_id": 21, "part_number": 16, "state": "visible", "visible_pixels": 1288, "bbox_xywh": [701, 406, 46, 28]}
+{"image_id": 15, "instance_id": "p16_column_screw_03", "mask_id": 22, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 15, "instance_id": "p16_column_screw_04", "mask_id": 23, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 15, "instance_id": "p16_column_screw_05", "mask_id": 24, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 15, "instance_id": "p16_column_screw_06", "mask_id": 25, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 15, "instance_id": "p16_column_screw_07", "mask_id": 26, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 15, "instance_id": "p16_column_screw_08", "mask_id": 27, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 15, "instance_id": "p17_flywheel_retainer_01", "mask_id": 28, "part_number": 17, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 16, "instance_id": "p01_bearing_frame_01", "mask_id": 1, "part_number": 1, "state": "visible", "visible_pixels": 110936, "bbox_xywh": [178, 520, 668, 455]}
+{"image_id": 16, "instance_id": "p02_support_column_01", "mask_id": 2, "part_number": 2, "state": "visible", "visible_pixels": 20199, "bbox_xywh": [249, 478, 61, 338]}
+{"image_id": 16, "instance_id": "p02_support_column_02", "mask_id": 3, "part_number": 2, "state": "visible", "visible_pixels": 20085, "bbox_xywh": [619, 525, 60, 342]}
+{"image_id": 16, "instance_id": "p02_support_column_03", "mask_id": 4, "part_number": 2, "state": "visible", "visible_pixels": 16422, "bbox_xywh": [312, 487, 61, 277]}
+{"image_id": 16, "instance_id": "p02_support_column_04", "mask_id": 5, "part_number": 2, "state": "visible", "visible_pixels": 19286, "bbox_xywh": [681, 472, 61, 344]}
+{"image_id": 16, "instance_id": "p03_finned_cylinder_01", "mask_id": 6, "part_number": 3, "state": "visible", "visible_pixels": 99864, "bbox_xywh": [227, 49, 537, 483]}
+{"image_id": 16, "instance_id": "p04_main_bushing_01", "mask_id": 7, "part_number": 4, "state": "visible", "visible_pixels": 8, "bbox_xywh": [551, 539, 5, 5]}
+{"image_id": 16, "instance_id": "p05_crankshaft_01", "mask_id": 8, "part_number": 5, "state": "visible", "visible_pixels": 36960, "bbox_xywh": [371, 501, 248, 251]}
+{"image_id": 16, "instance_id": "p06_flywheel_01", "mask_id": 9, "part_number": 6, "state": "visible", "visible_pixels": 1613, "bbox_xywh": [448, 422, 296, 262]}
+{"image_id": 16, "instance_id": "p07_connecting_rod_01", "mask_id": 10, "part_number": 7, "state": "visible", "visible_pixels": 11595, "bbox_xywh": [486, 402, 133, 289]}
+{"image_id": 16, "instance_id": "p08_crankpin_01", "mask_id": 11, "part_number": 8, "state": "visible", "visible_pixels": 5528, "bbox_xywh": [519, 603, 84, 85]}
+{"image_id": 16, "instance_id": "p09_big_end_bush_01", "mask_id": 12, "part_number": 9, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 16, "instance_id": "p10_small_end_bush_01", "mask_id": 13, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 16, "instance_id": "p11_piston_01", "mask_id": 14, "part_number": 11, "state": "visible", "visible_pixels": 40416, "bbox_xywh": [387, 179, 209, 229]}
+{"image_id": 16, "instance_id": "p12_wrist_pin_01", "mask_id": 15, "part_number": 12, "state": "visible", "visible_pixels": 840, "bbox_xywh": [442, 320, 34, 34]}
+{"image_id": 16, "instance_id": "p13_pin_clip_01", "mask_id": 16, "part_number": 13, "state": "visible", "visible_pixels": 350, "bbox_xywh": [437, 319, 39, 39]}
+{"image_id": 16, "instance_id": "p13_pin_clip_02", "mask_id": 17, "part_number": 13, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 16, "instance_id": "p14_upper_ring_01", "mask_id": 18, "part_number": 14, "state": "visible", "visible_pixels": 1365, "bbox_xywh": [387, 231, 209, 42]}
+{"image_id": 16, "instance_id": "p15_lower_ring_01", "mask_id": 19, "part_number": 15, "state": "visible", "visible_pixels": 1776, "bbox_xywh": [387, 250, 209, 43]}
+{"image_id": 16, "instance_id": "p16_column_screw_01", "mask_id": 20, "part_number": 16, "state": "visible", "visible_pixels": 1555, "bbox_xywh": [258, 386, 43, 39]}
+{"image_id": 16, "instance_id": "p16_column_screw_02", "mask_id": 21, "part_number": 16, "state": "visible", "visible_pixels": 1580, "bbox_xywh": [627, 438, 44, 39]}
+{"image_id": 16, "instance_id": "p16_column_screw_03", "mask_id": 22, "part_number": 16, "state": "visible", "visible_pixels": 1533, "bbox_xywh": [320, 334, 44, 40]}
+{"image_id": 16, "instance_id": "p16_column_screw_04", "mask_id": 23, "part_number": 16, "state": "visible", "visible_pixels": 1554, "bbox_xywh": [690, 386, 43, 39]}
+{"image_id": 16, "instance_id": "p16_column_screw_05", "mask_id": 24, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 16, "instance_id": "p16_column_screw_06", "mask_id": 25, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 16, "instance_id": "p16_column_screw_07", "mask_id": 26, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 16, "instance_id": "p16_column_screw_08", "mask_id": 27, "part_number": 16, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 16, "instance_id": "p17_flywheel_retainer_01", "mask_id": 28, "part_number": 17, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}

@@ -1,0 +1,439 @@
+[
+  {
+    "part_ref": "p01_port_housing",
+    "part_number": 1,
+    "copy": 1,
+    "instance_id": "p01_port_housing_01",
+    "mask_id": 1,
+    "translation_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation_xyzw": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "finish": "146979"
+  },
+  {
+    "part_ref": "p02_front_flange",
+    "part_number": 2,
+    "copy": 1,
+    "instance_id": "p02_front_flange_01",
+    "mask_id": 2,
+    "translation_mm": [
+      0.0,
+      0.0,
+      23.04
+    ],
+    "rotation_xyzw": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "finish": "294863"
+  },
+  {
+    "part_ref": "p03_rear_cover",
+    "part_number": 3,
+    "copy": 1,
+    "instance_id": "p03_rear_cover_01",
+    "mask_id": 3,
+    "translation_mm": [
+      0.0,
+      0.0,
+      -20.04
+    ],
+    "rotation_xyzw": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "finish": "294863"
+  },
+  {
+    "part_ref": "p04_drive_rotor",
+    "part_number": 4,
+    "copy": 1,
+    "instance_id": "p04_drive_rotor_01",
+    "mask_id": 4,
+    "translation_mm": [
+      -20.0,
+      0.0,
+      16.625
+    ],
+    "rotation_xyzw": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "finish": "D09B47"
+  },
+  {
+    "part_ref": "p05_idler_rotor",
+    "part_number": 5,
+    "copy": 1,
+    "instance_id": "p05_idler_rotor_01",
+    "mask_id": 5,
+    "translation_mm": [
+      20.0,
+      -0.0,
+      0.0
+    ],
+    "rotation_xyzw": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "finish": "9CAFC1"
+  },
+  {
+    "part_ref": "p06_wear_plate",
+    "part_number": 6,
+    "copy": 1,
+    "instance_id": "p06_wear_plate_01",
+    "mask_id": 6,
+    "translation_mm": [
+      0.0,
+      0.0,
+      9.54
+    ],
+    "rotation_xyzw": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "finish": "B78856"
+  },
+  {
+    "part_ref": "p06_wear_plate",
+    "part_number": 6,
+    "copy": 2,
+    "instance_id": "p06_wear_plate_02",
+    "mask_id": 7,
+    "translation_mm": [
+      0.0,
+      0.0,
+      -9.54
+    ],
+    "rotation_xyzw": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "finish": "B78856"
+  },
+  {
+    "part_ref": "p07_journal_bushing",
+    "part_number": 7,
+    "copy": 1,
+    "instance_id": "p07_journal_bushing_01",
+    "mask_id": 8,
+    "translation_mm": [
+      -20.0,
+      0.0,
+      17.04
+    ],
+    "rotation_xyzw": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "finish": "C59156"
+  },
+  {
+    "part_ref": "p07_journal_bushing",
+    "part_number": 7,
+    "copy": 2,
+    "instance_id": "p07_journal_bushing_02",
+    "mask_id": 9,
+    "translation_mm": [
+      20.0,
+      0.0,
+      17.04
+    ],
+    "rotation_xyzw": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "finish": "C59156"
+  },
+  {
+    "part_ref": "p07_journal_bushing",
+    "part_number": 7,
+    "copy": 3,
+    "instance_id": "p07_journal_bushing_03",
+    "mask_id": 10,
+    "translation_mm": [
+      -20.0,
+      0.0,
+      -17.04
+    ],
+    "rotation_xyzw": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "finish": "C59156"
+  },
+  {
+    "part_ref": "p07_journal_bushing",
+    "part_number": 7,
+    "copy": 4,
+    "instance_id": "p07_journal_bushing_04",
+    "mask_id": 11,
+    "translation_mm": [
+      20.0,
+      0.0,
+      -17.04
+    ],
+    "rotation_xyzw": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "finish": "C59156"
+  },
+  {
+    "part_ref": "p08_face_seal",
+    "part_number": 8,
+    "copy": 1,
+    "instance_id": "p08_face_seal_01",
+    "mask_id": 12,
+    "translation_mm": [
+      0.0,
+      0.0,
+      10.54
+    ],
+    "rotation_xyzw": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "finish": "293340"
+  },
+  {
+    "part_ref": "p08_face_seal",
+    "part_number": 8,
+    "copy": 2,
+    "instance_id": "p08_face_seal_02",
+    "mask_id": 13,
+    "translation_mm": [
+      0.0,
+      0.0,
+      -10.54
+    ],
+    "rotation_xyzw": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "finish": "293340"
+  },
+  {
+    "part_ref": "p09_shaft_seal",
+    "part_number": 9,
+    "copy": 1,
+    "instance_id": "p09_shaft_seal_01",
+    "mask_id": 14,
+    "translation_mm": [
+      -20.0,
+      0.0,
+      32.04
+    ],
+    "rotation_xyzw": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "finish": "202B39"
+  },
+  {
+    "part_ref": "p10_cover_screw",
+    "part_number": 10,
+    "copy": 1,
+    "instance_id": "p10_cover_screw_01",
+    "mask_id": 15,
+    "translation_mm": [
+      -48.0,
+      -31.0,
+      7.04
+    ],
+    "rotation_xyzw": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "finish": "91A1B1"
+  },
+  {
+    "part_ref": "p10_cover_screw",
+    "part_number": 10,
+    "copy": 2,
+    "instance_id": "p10_cover_screw_02",
+    "mask_id": 16,
+    "translation_mm": [
+      0.0,
+      -33.0,
+      7.04
+    ],
+    "rotation_xyzw": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "finish": "91A1B1"
+  },
+  {
+    "part_ref": "p10_cover_screw",
+    "part_number": 10,
+    "copy": 3,
+    "instance_id": "p10_cover_screw_03",
+    "mask_id": 17,
+    "translation_mm": [
+      48.0,
+      -31.0,
+      7.04
+    ],
+    "rotation_xyzw": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "finish": "91A1B1"
+  },
+  {
+    "part_ref": "p10_cover_screw",
+    "part_number": 10,
+    "copy": 4,
+    "instance_id": "p10_cover_screw_04",
+    "mask_id": 18,
+    "translation_mm": [
+      48.0,
+      31.0,
+      7.04
+    ],
+    "rotation_xyzw": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "finish": "91A1B1"
+  },
+  {
+    "part_ref": "p10_cover_screw",
+    "part_number": 10,
+    "copy": 5,
+    "instance_id": "p10_cover_screw_05",
+    "mask_id": 19,
+    "translation_mm": [
+      0.0,
+      33.0,
+      7.04
+    ],
+    "rotation_xyzw": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "finish": "91A1B1"
+  },
+  {
+    "part_ref": "p10_cover_screw",
+    "part_number": 10,
+    "copy": 6,
+    "instance_id": "p10_cover_screw_06",
+    "mask_id": 20,
+    "translation_mm": [
+      -48.0,
+      31.0,
+      7.04
+    ],
+    "rotation_xyzw": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "finish": "91A1B1"
+  },
+  {
+    "part_ref": "p11_locating_pin",
+    "part_number": 11,
+    "copy": 1,
+    "instance_id": "p11_locating_pin_01",
+    "mask_id": 21,
+    "translation_mm": [
+      -51.0,
+      0.0,
+      0.0
+    ],
+    "rotation_xyzw": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "finish": "A3B4C1"
+  },
+  {
+    "part_ref": "p11_locating_pin",
+    "part_number": 11,
+    "copy": 2,
+    "instance_id": "p11_locating_pin_02",
+    "mask_id": 22,
+    "translation_mm": [
+      51.0,
+      0.0,
+      0.0
+    ],
+    "rotation_xyzw": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "finish": "A3B4C1"
+  },
+  {
+    "part_ref": "p12_parallel_key",
+    "part_number": 12,
+    "copy": 1,
+    "instance_id": "p12_parallel_key_01",
+    "mask_id": 23,
+    "translation_mm": [
+      -20.0,
+      -8.0,
+      46.0
+    ],
+    "rotation_xyzw": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "finish": "BCC8D4"
+  }
+]

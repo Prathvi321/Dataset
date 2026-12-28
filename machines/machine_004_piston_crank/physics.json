@@ -1,0 +1,89 @@
+{
+  "units": "SI except columns ending deg and rpm",
+  "model": "Constant speed. Bilateral joints, rigid bodies, no friction, gravity, losses, deformation or angular acceleration of the crank. F = p A is a constant external downward force surrogate on both strokes. Static rod and guide magnitudes exclude inertia. No gas cycle, safe speed, stress or measured output is implied.",
+  "geometry": {
+    "r_m": 0.02,
+    "L_m": 0.08,
+    "bore_m": 0.05,
+    "stroke_m": 0.04,
+    "bore_area_m2": 0.001963495408493621,
+    "swept_volume_m3": 7.853981633974484e-05,
+    "rod_crank_ratio": 4.0,
+    "max_rod_tilt_rad": 0.25268025514207865,
+    "rod_com_fraction_from_big_end": 0.4282881922921469
+  },
+  "groups": {
+    "fixed": {
+      "mass_kg": 1.7168734801867611,
+      "centroid_at_TDC_m": [
+        -1.2251006782947324e-16,
+        0.00787959705993946,
+        -0.006384431535233009
+      ],
+      "Iyy_centroid_kg_m2": 0.006754121364412293,
+      "I_about_main_axis_TDC_kg_m2": 0.006824102786012693
+    },
+    "slider": {
+      "mass_kg": 0.13468664206095973,
+      "centroid_at_TDC_m": [
+        -6.688874770453742e-07,
+        -1.6209229193792935e-13,
+        0.10683772355436987
+      ],
+      "Iyy_centroid_kg_m2": 3.625259211422276e-05,
+      "I_about_main_axis_TDC_kg_m2": 0.001573606219437436
+    },
+    "crank": {
+      "mass_kg": 0.6897700722813537,
+      "centroid_at_TDC_m": [
+        -2.812260965438798e-16,
+        0.03159241629399505,
+        0.0002438021917945535
+      ],
+      "Iyy_centroid_kg_m2": 0.0004223281110507047,
+      "I_about_main_axis_TDC_kg_m2": 0.0004223691106449335
+    },
+    "rod": {
+      "mass_kg": 0.08820480078387258,
+      "centroid_at_TDC_m": [
+        4.65501006971039e-17,
+        6.450904326294796e-17,
+        0.054263055383371755
+      ],
+      "Iyy_centroid_kg_m2": 9.54933645514371e-05,
+      "I_about_main_axis_TDC_kg_m2": 0.00035521056399492374
+    },
+    "all": {
+      "mass_kg": 2.629534995312947,
+      "centroid_at_TDC_m": [
+        -3.4260889762129434e-08,
+        0.01343194692611189,
+        0.0031879334188282798
+      ],
+      "Iyy_centroid_kg_m2": 0.009148564927652115,
+      "I_about_main_axis_TDC_kg_m2": 0.009175288680089988
+    }
+  },
+  "reference_case": {
+    "case_id": "C23",
+    "rpm": 300,
+    "uniform_equivalent_Pa": 50000,
+    "extra_slider_kg": 0.05,
+    "period_s": 0.2,
+    "axial_force_down_N": 98.17477042468104,
+    "mean_abs_speed_m_s": 0.4,
+    "peak_abs_speed_m_s": 0.6477226046286556,
+    "peak_abs_accel_m_s2": 24.674011002723397,
+    "peak_static_rod_compression_N": 101.3944668993403,
+    "peak_static_side_N": 25.348616724835072,
+    "peak_abs_inertia_drive_Nm": 0.05664662572639822,
+    "peak_abs_assist_Nm": 2.0241331394645488,
+    "min_drive_Nm": -2.0260995176387695,
+    "max_drive_Nm": 2.0260995176387695,
+    "max_energy_J": 0.2649793717525389,
+    "kinetic_swing_J": 0.0479124758198545,
+    "axial_downstroke_work_J": 3.926990816987242
+  },
+  "scenario_increment_deg": 0.25,
+  "trajectory_rpm": 20
+}

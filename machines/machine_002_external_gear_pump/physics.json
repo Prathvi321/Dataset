@@ -1,0 +1,53 @@
+{
+  "model": "Equal spur gears, ideal symmetric engagement approximation. k = 1 is a scenario assumption. No operating rating.",
+  "sources": [
+    "S03",
+    "S04",
+    "S05",
+    "S06"
+  ],
+  "geometry": {
+    "teeth_per_gear": 20,
+    "module_m": 0.002,
+    "pressure_angle_rad": 0.3490658503988659,
+    "gear_face_width_m": 0.016,
+    "pitch_radius_m": 0.02,
+    "outside_radius_m": 0.022,
+    "root_radius_m": 0.0175,
+    "base_radius_m": 0.018793852415718168,
+    "centre_distance_m": 0.04,
+    "circular_pitch_m": 0.006283185307179587,
+    "base_pitch_m": 0.005904262868187099,
+    "nominal_contact_path_m": 0.009191982586389343,
+    "nominal_transverse_contact_ratio": 1.5568383033751572,
+    "assumed_engagement_coefficient": 1.0,
+    "estimated_displacement_m3_per_rev": 8.152555918806407e-06,
+    "alternative_annulus_estimate_m3_per_rev": 8.934689506809368e-06
+  },
+  "reference_case": {
+    "speed_rev_s": 25,
+    "delta_p_Pa": 3000000.0,
+    "assumed_eta_v": 0.9,
+    "assumed_eta_hm": 0.88,
+    "omega_rad_s": 157.07963267948966,
+    "ideal_flow_m3_s": 0.00020381389797016018,
+    "delivered_flow_m3_s": 0.00018343250817314416,
+    "volume_deficit_m3_s": 2.0381389797016015e-05,
+    "drive_torque_Nm": 4.423362181742482,
+    "shaft_power_W": 694.8201067164551,
+    "hydraulic_power_W": 550.2975245194325,
+    "loss_power_W": 144.52258219702264,
+    "overall_efficiency": 0.792,
+    "mesh_frequency_Hz": 500,
+    "pitch_velocity_m_s": 3.141592653589793
+  },
+  "relations": {
+    "D": "2*pi*b*(ra**2 - r**2 - k*pb**2/12)",
+    "Q": "D*n*eta_v",
+    "T": "delta_p*D/(2*pi*eta_hm)",
+    "P_in": "2*pi*n*T",
+    "P_hyd": "delta_p*Q",
+    "mesh_frequency": "z*n"
+  },
+  "sweep": "Synthetic design grid of independent inputs. Not measurements or an efficiency map."
+}

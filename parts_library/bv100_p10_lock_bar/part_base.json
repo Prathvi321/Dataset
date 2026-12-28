@@ -1,0 +1,89 @@
+{
+  "part_ref": "p10_lock_bar",
+  "part_number": 10,
+  "name": "Lock bar",
+  "category": "handle",
+  "role": "Supplies leverage to turn a swivel lock nut.",
+  "units": "mm",
+  "dimensions": {
+    "shaft_diameter": 6,
+    "shaft_length": 40,
+    "stop_diameter": 9,
+    "stop_length": 4,
+    "overall_length": 48
+  },
+  "geometry_frame": "local XYZ, +Z up, CAD bounding box midpoint at origin",
+  "cad_size_xyz_mm": [
+    48.0,
+    9.0,
+    9.0
+  ],
+  "appearance": {
+    "finish": "Satin steel finish",
+    "srgb": "#D5DBE1",
+    "metallic_factor": 0.69,
+    "roughness_factor": 0.33
+  },
+  "assets": {
+    "glb": "model.glb",
+    "step": "model.step",
+    "image": "iso.png"
+  },
+  "mesh_statistics": {
+    "vertices": 1800,
+    "triangles": 3596,
+    "volume_mm3": 1639.7914757,
+    "surface_area_mm2": 1178.06486,
+    "bounds_size_mm": [
+      48.0,
+      9.0,
+      9.0
+    ],
+    "min_triangle_area_mm2": 9.298537990787281e-05,
+    "connected_shells": 1,
+    "watertight": true,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "winding_consistent": true,
+    "outward": true,
+    "unused_vertices": 0,
+    "duplicate_faces": 0,
+    "degenerate_faces": 0,
+    "cad_volume_mm3": 1639.911365,
+    "volume_error_percent": 0.0073107,
+    "max_size_error_mm": 0.0
+  },
+  "camera": {
+    "image": "iso.png",
+    "width_px": 1024,
+    "height_px": 1024,
+    "projection": "orthographic",
+    "frame_width_mm": 53.62294241786003,
+    "camera_position_mm": [
+      99.1122817993164,
+      -175.64199829101562,
+      112.91270446777344
+    ],
+    "target_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "camera_right": [
+      0.8709102272987366,
+      0.4914422333240509,
+      -0.0
+    ],
+    "camera_up": [
+      -0.2400781661272049,
+      0.4254549443721771,
+      0.8725541234016418
+    ],
+    "towards_camera": [
+      0.42880991101264954,
+      -0.7599162459373474,
+      0.4885175824165344
+    ],
+    "part_ref": "p10_lock_bar"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "blender": "4.3.2",
+  "object_count": 23,
+  "all_transforms_checked": true,
+  "parts": [
+    {
+      "part_ref": "p01_port_housing",
+      "triangle_count": 26898,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p02_front_flange",
+      "triangle_count": 19112,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p03_rear_cover",
+      "triangle_count": 12332,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p04_drive_rotor",
+      "triangle_count": 68436,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p05_idler_rotor",
+      "triangle_count": 69532,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p06_wear_plate",
+      "triangle_count": 4612,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p07_journal_bushing",
+      "triangle_count": 2240,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p08_face_seal",
+      "triangle_count": 2272,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p09_shaft_seal",
+      "triangle_count": 4480,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p10_cover_screw",
+      "triangle_count": 2260,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p11_locating_pin",
+      "triangle_count": 1116,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p12_parallel_key",
+      "triangle_count": 12,
+      "nonadjacent_intersections": 0
+    }
+  ]
+}

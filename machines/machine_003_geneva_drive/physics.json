@@ -1,0 +1,50 @@
+{
+  "assumption": "Conditional rigid-body calculation at constant input speed. No friction, compliance, play, impact or test data. Modelled stack parts co-rotate. The slot reaction is the ideal force required to enforce the constraint.",
+  "sources": [
+    "S01",
+    "S02",
+    "S03",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S11"
+  ],
+  "masses": {
+    "mass_kg": 1.6987088782582755,
+    "J_input_kg_m2": 0.0007032054011746641,
+    "J_output_kg_m2": 0.00019877685694903437
+  },
+  "reference_case": {
+    "case_id": "C23",
+    "basis": "hypothetical_constant_speed",
+    "input_rev_s": 0.5,
+    "resisting_torque_Nm": 0.2,
+    "added_inertia_kg_m2": 0.0005,
+    "total_output_inertia_kg_m2": 0.0006987768569490344,
+    "cycle_s": 2.0,
+    "index_s": 0.5,
+    "dwell_s": 1.5,
+    "mean_output_rad_s": -0.7853981633974483,
+    "peak_speed_abs_rad_s": 7.584475591748159,
+    "sampled_peak_acceleration_abs_rad_s2": 53.3647252600244,
+    "sampled_max_input_torque_Nm": 0.509801666976032,
+    "sampled_min_input_torque_Nm": 0,
+    "sampled_peak_slot_force_abs_N": 13.244434429017769,
+    "sampled_peak_handle_force_abs_N": 14.994166675765646,
+    "net_work_per_index_J": 0.3141592653589793,
+    "mean_power_W": 0.15707963267948966,
+    "midpoint_input_torque_Nm": 0.482842712474619,
+    "midpoint_slot_force_abs_N": 12.071067811865474,
+    "integrated_work_J": 0.31415927805136823
+  },
+  "driver_arc_index_rad": 1.5707963267948966,
+  "driver_arc_dwell_rad": 4.71238898038469,
+  "peak_speed_ratio_magnitude": 2.414213562373095,
+  "inertia_grid_midpoints": 1800,
+  "derivative_check_excludes_switches": {
+    "max_first_error": 2.687571054593718e-09,
+    "max_second_error": 7.76053088458184e-09
+  },
+  "trajectory": "20 rpm illustration. Acceleration at switching instants is undefined and left blank. Scenario grid is independent."
+}

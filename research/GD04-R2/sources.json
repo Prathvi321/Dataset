@@ -1,0 +1,100 @@
+[
+  {
+    "source_id": "S01",
+    "publisher": "Sclater · Mechanisms and Mechanical Devices Sourcebook",
+    "title": "Kinematics of external Geneva wheels, pp. 190–191",
+    "scope": "Tangent entry, centre spacing, position and peak velocity ratio.",
+    "url": "https://www.rexresearch1.com/Books/SclaterMechanismsMechanicalDevicesSourcebook.pdf#page=199"
+  },
+  {
+    "source_id": "S02",
+    "publisher": "Rothbart · Mechanical Design Handbook",
+    "title": "Mechanical design fundamentals, page 3.62 · Eqs. 3.116–3.118",
+    "scope": "Finite pin correction, dwell fraction and displacement derivatives.",
+    "url": "https://nibmehub.com/opac-service/pdf/read/Mechanical%20Design%20Handbook%20Measurement-Rothbart.pdf#page=182"
+  },
+  {
+    "source_id": "S03",
+    "publisher": "Mechanism and Machine Theory",
+    "title": "Design of Geneva mechanisms with curved slots for non-undercutting manufacturing",
+    "scope": "Why conventional straight slots have acceleration jumps at entry and exit.",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0094114X08001845"
+  },
+  {
+    "source_id": "S04",
+    "publisher": "Lee & Huang · Proceedings of the IMechE, Part C",
+    "title": "Geometry analysis and optimal design of Geneva mechanisms with curved slots",
+    "scope": "Contact stress, roller radius and wear as design objectives for alternative profiles.",
+    "url": "https://doi.org/10.1177/095440620421800409"
+  },
+  {
+    "source_id": "S05",
+    "publisher": "Zhao et al. · Journal of Mechanical Transmission",
+    "title": "Study on the effect of clearance on eliminating flexible impact of series Geneva mechanism",
+    "scope": "Real pin and slot clearance can change dynamics. Series-drive results are context only.",
+    "url": "https://qikan.cmes.org/jxcd/EN/10.16578/j.issn.1004.2539.2017.01.022"
+  },
+  {
+    "source_id": "S06",
+    "publisher": "MIT OpenCourseWare · 8.01SC",
+    "title": "10.4 Review of rotational kinematics",
+    "scope": "Definitions of angular velocity and angular acceleration.",
+    "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-3-circular-motion/10-4-review-of-rotational-kinematics/"
+  },
+  {
+    "source_id": "S07",
+    "publisher": "MIT OpenCourseWare · 2.003SC",
+    "title": "Angular momentum and rotating masses",
+    "scope": "Moment of inertia, rotation about an axis and torque.",
+    "url": "https://ocw.mit.edu/courses/2-003sc-engineering-dynamics-fall-2011/pages/angular-momentum-and-rotating-masses/"
+  },
+  {
+    "source_id": "S08",
+    "publisher": "ASM / MatWeb",
+    "title": "Aluminum 6061-T6 and 6061-T651",
+    "scope": "Typical density and tensile yield strength for the base and handle model.",
+    "url": "https://asm.matweb.com/search/SpecificMaterial.asp?bassnum=MA6061T6"
+  },
+  {
+    "source_id": "S09",
+    "publisher": "True Precision Machining",
+    "title": "AISI 4140 Cr-Mo alloy steel",
+    "scope": "Example heat treatment and indicative steel properties. Actual lots vary.",
+    "url": "https://www.trueprecisionmachining.com/engineering/datasheets/steel-4140/"
+  },
+  {
+    "source_id": "S10",
+    "publisher": "Copper Development Association",
+    "title": "UNS C95400 · Cast aluminium bronze",
+    "scope": "Alloy identity and mechanical property conventions.",
+    "url": "https://alloys.copper.org/alloy/C95400"
+  },
+  {
+    "source_id": "S11",
+    "publisher": "Thyssenkrupp Materials",
+    "title": "Copper and alloys guide · C95400 aluminium bronze",
+    "scope": "Specific gravity and 0.5% extension strength for centrifugal cast material.",
+    "url": "https://ucpcdn.thyssenkrupp.com/_legacy/UCPthyssenkruppBAMXNA/assets.files/tkmna_com/products/collateral/copper-and-alloys-guide.pdf#page=70"
+  },
+  {
+    "source_id": "S12",
+    "publisher": "SKF",
+    "title": "Bronze bushing lubrication",
+    "scope": "Sliding interfaces, lubricant selection, corrosion and wear.",
+    "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680090e01/pdf_preview_medium/0901d19680090e01_pdf_preview_medium.pdf#page=5"
+  },
+  {
+    "source_id": "S13",
+    "publisher": "SKF",
+    "title": "Bushing data · solid bronze product family",
+    "scope": "Illustrates why a friction value requires a specified material pair and lubrication condition.",
+    "url": "https://www.skf.com/caribbean/products/plain-bearings/bushings-thrust-washers-strips/bushings/bushing-data"
+  },
+  {
+    "source_id": "S14",
+    "publisher": "Khronos Group",
+    "title": "glTF 2.0 specification",
+    "scope": "Coordinate system, scene transforms, units and quaternion animation.",
+    "url": "https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html"
+  }
+]

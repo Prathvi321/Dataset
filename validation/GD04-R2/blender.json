@@ -1,0 +1,77 @@
+{
+  "blender": "4.3.2",
+  "object_count": 21,
+  "all_transforms_checked": true,
+  "parts": [
+    {
+      "part_ref": "p01_base_plate",
+      "triangle_count": 12356,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p02_flanged_bushing",
+      "triangle_count": 3360,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p03_input_shaft",
+      "triangle_count": 3362,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p04_output_shaft",
+      "triangle_count": 4320,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p05_drive_crank",
+      "triangle_count": 10644,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p06_index_pin",
+      "triangle_count": 2260,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p07_geneva_wheel",
+      "triangle_count": 5824,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p08_upper_collar",
+      "triangle_count": 2240,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p09_hand_crank",
+      "triangle_count": 10152,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p10_mount_screw",
+      "triangle_count": 2260,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p11_input_thrust_washer",
+      "triangle_count": 2240,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p12_output_spacer",
+      "triangle_count": 2240,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p13_cap_washer",
+      "triangle_count": 2240,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p14_retaining_screw",
+      "triangle_count": 2260,
+      "nonadjacent_intersections": 0
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "part_ref": "p01_port_housing",
+  "part_number": 1,
+  "name": "Port housing",
+  "category": "fluid enclosure",
+  "material_ref": "aluminium_alloy",
+  "role": "Separates the ports and bounds both tooth-tip paths.",
+  "dimensions_mm_unless_labelled": {
+    "body": [
+      116,
+      80,
+      22.08
+    ],
+    "corner_r": 12,
+    "bore_d": 44.16,
+    "bore_centres_x": [
+      -20,
+      20
+    ],
+    "port_axis": "Y",
+    "port_boss_d": 18,
+    "inlet_d": 12,
+    "outlet_d": 10,
+    "inlet_socket_d": 14,
+    "outlet_socket_d": 12,
+    "socket_depth": 8,
+    "seal_recess_depth": 1
+  },
+  "geometry_frame": "millimetres, Z up, CAD bounding box midpoint",
+  "cad_size_xyz_mm": [
+    116.0,
+    96.0,
+    22.0800002
+  ],
+  "render_finish": "Marine enamel",
+  "srgb_hex": "#146979",
+  "assets": {
+    "glb": "model.glb",
+    "step": "model.step",
+    "image": "iso.png"
+  },
+  "mesh_statistics": {
+    "vertices": 13425,
+    "triangles": 26898,
+    "volume_mm3": 126681.6559442,
+    "surface_area_mm2": 32067.92089,
+    "bounds_size_mm": [
+      116.0,
+      96.0,
+      22.08
+    ],
+    "min_triangle_area_mm2": 0.001692014495268533,
+    "connected_shells": 1,
+    "watertight": true,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "winding_consistent": true,
+    "outward": true,
+    "unused_vertices": 0,
+    "duplicate_faces": 0,
+    "degenerate_faces": 0,
+    "cad_volume_mm3": 126677.8078657,
+    "volume_error_percent": 0.0030377,
+    "max_size_error_mm": 2e-07
+  },
+  "camera": {
+    "image": "iso.png",
+    "width_px": 1024,
+    "height_px": 1024,
+    "projection": "orthographic",
+    "frame_width_mm": 150.81237256526947,
+    "camera_position_mm": [
+      145.6347198486328,
+      -376.2230224609375,
+      509.7215270996094
+    ],
+    "target_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "camera_right": [
+      0.9325680732727051,
+      0.3609941303730011,
+      -0.0
+    ],
+    "camera_up": [
+      -0.283063679933548,
+      0.7312477231025696,
+      0.6206057667732239
+    ],
+    "towards_camera": [
+      0.22403505444526672,
+      -0.5787571668624878,
+      0.78412264585495
+    ],
+    "part_ref": "p01_port_housing"
+  }
+}

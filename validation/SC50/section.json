@@ -1,0 +1,25 @@
+{
+  "section_display": {
+    "vertices": 8649,
+    "triangles": 17314,
+    "volume_mm3": 99095.6694826,
+    "surface_area_mm2": 38845.174601,
+    "bounds_size_mm": [
+      112.0,
+      68.498508,
+      88.0
+    ],
+    "min_triangle_area_mm2": 0.06880758510669693,
+    "connected_shells": 1,
+    "watertight": true,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "winding_consistent": true,
+    "outward": true,
+    "unused_vertices": 0,
+    "duplicate_faces": 0,
+    "degenerate_faces": 0
+  },
+  "pose_meshes_checked": 8,
+  "scope": "Eight static cutaway models reuse all 16 other part meshes. Only the cylinder has a new display mesh, checked for topology after coordinate recentering."
+}

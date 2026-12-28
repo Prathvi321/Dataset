@@ -1,0 +1,435 @@
+{
+  "views": [
+    {
+      "image": "renders/assembled_iso.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 151.89717710018158,
+      "camera_position_mm": [
+        275.9409484863281,
+        -493.4473571777344,
+        391.3904724121094
+      ],
+      "target_mm": [
+        -0.2959476113319397,
+        0.5292266607284546,
+        1.4089726209640503
+      ],
+      "camera_right": [
+        0.8727996349334717,
+        0.4880787432193756,
+        -0.0
+      ],
+      "camera_up": [
+        -0.2769341468811035,
+        0.49522343277931213,
+        0.8234447240829468
+      ],
+      "towards_camera": [
+        0.4019058346748352,
+        -0.7187021970748901,
+        0.5673964619636536
+      ],
+      "source": "assembly_full.glb",
+      "instance_mask": "masks/assembled_iso.png",
+      "depth": "depth/assembled_iso.png",
+      "silhouette_iou": 0.9999319034280182,
+      "visible_pixels": {
+        "p01_port_housing_01": 98813,
+        "p02_front_flange_01": 309094,
+        "p03_rear_cover_01": 86668,
+        "p04_drive_rotor_01": 12646,
+        "p05_idler_rotor_01": 0,
+        "p06_wear_plate_01": 0,
+        "p06_wear_plate_02": 0,
+        "p07_journal_bushing_01": 0,
+        "p07_journal_bushing_02": 0,
+        "p07_journal_bushing_03": 0,
+        "p07_journal_bushing_04": 0,
+        "p08_face_seal_01": 0,
+        "p08_face_seal_02": 0,
+        "p09_shaft_seal_01": 5908,
+        "p10_cover_screw_01": 4258,
+        "p10_cover_screw_02": 4257,
+        "p10_cover_screw_03": 4253,
+        "p10_cover_screw_04": 4254,
+        "p10_cover_screw_05": 4257,
+        "p10_cover_screw_06": 3620,
+        "p11_locating_pin_01": 0,
+        "p11_locating_pin_02": 0,
+        "p12_parallel_key_01": 5291
+      }
+    },
+    {
+      "image": "renders/front.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 170.17000913619995,
+      "camera_position_mm": [
+        0.0,
+        -770.0001220703125,
+        13.479999542236328
+      ],
+      "target_mm": [
+        0.0,
+        0.0,
+        13.479999542236328
+      ],
+      "camera_right": [
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "camera_up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "towards_camera": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "source": "assembly_full.glb",
+      "instance_mask": "masks/front.png",
+      "depth": "depth/front.png",
+      "silhouette_iou": 0.9999898193269896,
+      "visible_pixels": {
+        "p01_port_housing_01": 89990,
+        "p02_front_flange_01": 107882,
+        "p03_rear_cover_01": 75384,
+        "p04_drive_rotor_01": 8617,
+        "p05_idler_rotor_01": 409,
+        "p06_wear_plate_01": 0,
+        "p06_wear_plate_02": 0,
+        "p07_journal_bushing_01": 0,
+        "p07_journal_bushing_02": 0,
+        "p07_journal_bushing_03": 0,
+        "p07_journal_bushing_04": 0,
+        "p08_face_seal_01": 0,
+        "p08_face_seal_02": 0,
+        "p09_shaft_seal_01": 0,
+        "p10_cover_screw_01": 2160,
+        "p10_cover_screw_02": 4186,
+        "p10_cover_screw_03": 2160,
+        "p10_cover_screw_04": 0,
+        "p10_cover_screw_05": 0,
+        "p10_cover_screw_06": 0,
+        "p11_locating_pin_01": 0,
+        "p11_locating_pin_02": 0,
+        "p12_parallel_key_01": 3888
+      }
+    },
+    {
+      "image": "renders/top.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 170.17000913619995,
+      "camera_position_mm": [
+        0.0,
+        0.0,
+        783.4801025390625
+      ],
+      "target_mm": [
+        0.0,
+        0.0,
+        13.479999542236328
+      ],
+      "camera_right": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "camera_up": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "towards_camera": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "source": "assembly_full.glb",
+      "instance_mask": "masks/top.png",
+      "depth": "depth/top.png",
+      "silhouette_iou": 0.9998408848994282,
+      "visible_pixels": {
+        "p01_port_housing_01": 10368,
+        "p02_front_flange_01": 317858,
+        "p03_rear_cover_01": 0,
+        "p04_drive_rotor_01": 7278,
+        "p05_idler_rotor_01": 0,
+        "p06_wear_plate_01": 0,
+        "p06_wear_plate_02": 0,
+        "p07_journal_bushing_01": 0,
+        "p07_journal_bushing_02": 0,
+        "p07_journal_bushing_03": 0,
+        "p07_journal_bushing_04": 0,
+        "p08_face_seal_01": 0,
+        "p08_face_seal_02": 0,
+        "p09_shaft_seal_01": 11263,
+        "p10_cover_screw_01": 2845,
+        "p10_cover_screw_02": 2840,
+        "p10_cover_screw_03": 2845,
+        "p10_cover_screw_04": 2845,
+        "p10_cover_screw_05": 2840,
+        "p10_cover_screw_06": 2845,
+        "p11_locating_pin_01": 0,
+        "p11_locating_pin_02": 0,
+        "p12_parallel_key_01": 685
+      }
+    },
+    {
+      "image": "renders/end.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 106.08001798391342,
+      "camera_position_mm": [
+        770.0001220703125,
+        0.0,
+        13.479999542236328
+      ],
+      "target_mm": [
+        0.0,
+        0.0,
+        13.479999542236328
+      ],
+      "camera_right": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "camera_up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "towards_camera": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "source": "assembly_full.glb",
+      "instance_mask": "masks/end.png",
+      "depth": "depth/end.png",
+      "silhouette_iou": 1.0,
+      "visible_pixels": {
+        "p01_port_housing_01": 191232,
+        "p02_front_flange_01": 153352,
+        "p03_rear_cover_01": 133556,
+        "p04_drive_rotor_01": 30238,
+        "p05_idler_rotor_01": 0,
+        "p06_wear_plate_01": 0,
+        "p06_wear_plate_02": 0,
+        "p07_journal_bushing_01": 0,
+        "p07_journal_bushing_02": 0,
+        "p07_journal_bushing_03": 0,
+        "p07_journal_bushing_04": 0,
+        "p08_face_seal_01": 0,
+        "p08_face_seal_02": 0,
+        "p09_shaft_seal_01": 0,
+        "p10_cover_screw_01": 0,
+        "p10_cover_screw_02": 1102,
+        "p10_cover_screw_03": 5626,
+        "p10_cover_screw_04": 5626,
+        "p10_cover_screw_05": 1102,
+        "p10_cover_screw_06": 0,
+        "p11_locating_pin_01": 0,
+        "p11_locating_pin_02": 0,
+        "p12_parallel_key_01": 5916
+      }
+    },
+    {
+      "image": "renders/exploded_view.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 416.62612557411194,
+      "camera_position_mm": [
+        396.5252380371094,
+        -1450.11767578125,
+        1183.7440185546875
+      ],
+      "target_mm": [
+        3.033688545227051,
+        -0.41214606165885925,
+        44.68962478637695
+      ],
+      "camera_right": [
+        0.9650812745094299,
+        0.26195064187049866,
+        -0.0
+      ],
+      "camera_up": [
+        -0.15827403962612152,
+        0.5831148624420166,
+        0.7968226671218872
+      ],
+      "towards_camera": [
+        0.20872820913791656,
+        -0.7689986228942871,
+        0.6042132377624512
+      ],
+      "source": "assembly_exploded.glb",
+      "instance_mask": "masks/exploded_view.png",
+      "depth": "depth/exploded_view.png",
+      "silhouette_iou": 0.9991163640953953,
+      "visible_pixels": {
+        "p01_port_housing_01": 44820,
+        "p02_front_flange_01": 49536,
+        "p03_rear_cover_01": 44454,
+        "p04_drive_rotor_01": 11500,
+        "p05_idler_rotor_01": 9012,
+        "p06_wear_plate_01": 10672,
+        "p06_wear_plate_02": 10682,
+        "p07_journal_bushing_01": 2657,
+        "p07_journal_bushing_02": 2656,
+        "p07_journal_bushing_03": 2651,
+        "p07_journal_bushing_04": 2655,
+        "p08_face_seal_01": 2974,
+        "p08_face_seal_02": 2977,
+        "p09_shaft_seal_01": 2401,
+        "p10_cover_screw_01": 1995,
+        "p10_cover_screw_02": 1892,
+        "p10_cover_screw_03": 1891,
+        "p10_cover_screw_04": 1890,
+        "p10_cover_screw_05": 1998,
+        "p10_cover_screw_06": 1996,
+        "p11_locating_pin_01": 824,
+        "p11_locating_pin_02": 822,
+        "p12_parallel_key_01": 767
+      }
+    },
+    {
+      "image": "renders/open_top.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 128.18001210689545,
+      "camera_position_mm": [
+        0.0,
+        0.0,
+        593.4800415039062
+      ],
+      "target_mm": [
+        0.0,
+        0.0,
+        13.479999542236328
+      ],
+      "camera_right": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "camera_up": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "towards_camera": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "source": "assembly_open.glb",
+      "instance_mask": "masks/open_top.png",
+      "depth": "depth/open_top.png",
+      "silhouette_iou": 0.999973459621302,
+      "visible_pixels": {
+        "p01_port_housing_01": 395100,
+        "p02_front_flange_01": 0,
+        "p03_rear_cover_01": 17588,
+        "p04_drive_rotor_01": 76894,
+        "p05_idler_rotor_01": 78126,
+        "p06_wear_plate_01": 0,
+        "p06_wear_plate_02": 31404,
+        "p07_journal_bushing_01": 0,
+        "p07_journal_bushing_02": 0,
+        "p07_journal_bushing_03": 0,
+        "p07_journal_bushing_04": 0,
+        "p08_face_seal_01": 0,
+        "p08_face_seal_02": 0,
+        "p09_shaft_seal_01": 0,
+        "p10_cover_screw_01": 0,
+        "p10_cover_screw_02": 0,
+        "p10_cover_screw_03": 0,
+        "p10_cover_screw_04": 0,
+        "p10_cover_screw_05": 0,
+        "p10_cover_screw_06": 0,
+        "p11_locating_pin_01": 1250,
+        "p11_locating_pin_02": 1250,
+        "p12_parallel_key_01": 1228
+      }
+    },
+    {
+      "image": "renders/open_iso.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 142.00806617736816,
+      "camera_position_mm": [
+        118.37635040283203,
+        -378.8042907714844,
+        500.018310546875
+      ],
+      "target_mm": [
+        0.5280718803405762,
+        -1.6898316144943237,
+        -6.729292869567871
+      ],
+      "camera_right": [
+        0.9544800519943237,
+        0.2982749938964844,
+        -0.0
+      ],
+      "camera_up": [
+        -0.23522736132144928,
+        0.7527276277542114,
+        0.6148734092712402
+      ],
+      "towards_camera": [
+        0.18340134620666504,
+        -0.5868843197822571,
+        0.7886258363723755
+      ],
+      "source": "assembly_open.glb",
+      "instance_mask": "masks/open_iso.png",
+      "depth": "depth/open_iso.png",
+      "silhouette_iou": 0.9998989267862394,
+      "visible_pixels": {
+        "p01_port_housing_01": 346979,
+        "p02_front_flange_01": 0,
+        "p03_rear_cover_01": 70176,
+        "p04_drive_rotor_01": 65107,
+        "p05_idler_rotor_01": 53953,
+        "p06_wear_plate_01": 0,
+        "p06_wear_plate_02": 0,
+        "p07_journal_bushing_01": 0,
+        "p07_journal_bushing_02": 0,
+        "p07_journal_bushing_03": 0,
+        "p07_journal_bushing_04": 0,
+        "p08_face_seal_01": 0,
+        "p08_face_seal_02": 0,
+        "p09_shaft_seal_01": 0,
+        "p10_cover_screw_01": 0,
+        "p10_cover_screw_02": 0,
+        "p10_cover_screw_03": 0,
+        "p10_cover_screw_04": 0,
+        "p10_cover_screw_05": 0,
+        "p10_cover_screw_06": 0,
+        "p11_locating_pin_01": 1602,
+        "p11_locating_pin_02": 1602,
+        "p12_parallel_key_01": 4694
+      }
+    }
+  ],
+  "depth_mm_per_unit": 0.1,
+  "mask_background": 0,
+  "depth_background": 0,
+  "pixel_origin": "upper left, pixel centres at half-integers"
+}

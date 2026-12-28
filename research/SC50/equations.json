@@ -1,0 +1,153 @@
+{
+  "convention": "SC50-specific derivations. Sources are background, not the origin of the numeric design. a is positive about +Y from top. Suffix 1 or 2 denotes first or second derivative with respect to a in radians. SI. Constant speed, centred, lossless.",
+  "parameters": {
+    "r_m": 0.02,
+    "L_m": 0.08,
+    "bore_m": 0.05,
+    "stroke_m": 0.04,
+    "bore_area_m2": 0.001963495408493621,
+    "swept_volume_m3": 7.853981633974484e-05,
+    "rod_crank_ratio": 4.0,
+    "max_rod_tilt_rad": 0.25268025514207865,
+    "rod_com_fraction_from_big_end": 0.4282881922921469
+  },
+  "symbols": {
+    "B": "bore",
+    "r": "throw",
+    "L": "rod length",
+    "Ms": "slider mass",
+    "Mextra": "added translating mass",
+    "Mr": "rod group mass",
+    "Jr": "rod group centroidal inertia about Y",
+    "p": "uniform equivalent pressure, a force parameter only",
+    "lambda": "rod mass-centre fraction from big end"
+  },
+  "equations": [
+    {
+      "name": "crank pin",
+      "formula": "x = r sin(a), z = r cos(a)",
+      "units": "m",
+      "background": "S03"
+    },
+    {
+      "name": "axial projection",
+      "formula": "h = sqrt(L^2 - x^2)",
+      "units": "m",
+      "background": "S03"
+    },
+    {
+      "name": "wrist height",
+      "formula": "u = z + h",
+      "units": "m",
+      "background": "S03"
+    },
+    {
+      "name": "drop from top",
+      "formula": "s = L + r - u",
+      "units": "m",
+      "background": "S03"
+    },
+    {
+      "name": "rod tilt",
+      "formula": "b = -asin(x / L)",
+      "units": "rad",
+      "background": "S03"
+    },
+    {
+      "name": "wrist derivative",
+      "formula": "u1 = -x - x*z/h",
+      "units": "m/rad",
+      "background": "S03"
+    },
+    {
+      "name": "wrist second derivative",
+      "formula": "u2 = -z - (z^2-x^2)/h - (x*z)^2/h^3",
+      "units": "m/rad^2",
+      "background": "S03"
+    },
+    {
+      "name": "rod derivatives",
+      "formula": "b1 = -z/h, b2 = x/h - x*z^2/h^3",
+      "units": "rad/rad, rad/rad^2",
+      "background": "S03"
+    },
+    {
+      "name": "constant input rate",
+      "formula": "w = pi * rpm / 30",
+      "units": "rad/s",
+      "background": "S06"
+    },
+    {
+      "name": "slider velocity and acceleration",
+      "formula": "v = w*u1, az = w^2*u2",
+      "units": "m/s, m/s^2",
+      "background": "S03"
+    },
+    {
+      "name": "stroke and swept volume",
+      "formula": "S = 2*r, A = pi*B^2/4, V = S*A",
+      "units": "m, m^2, m^3",
+      "background": "S01"
+    },
+    {
+      "name": "mean absolute speed",
+      "formula": "v_mean = 2*S*rpm/60",
+      "units": "m/s",
+      "background": "S01"
+    },
+    {
+      "name": "downward force magnitude",
+      "formula": "F = p*A",
+      "units": "N",
+      "background": "S04"
+    },
+    {
+      "name": "quasi-static rod and guide",
+      "formula": "C = F/cos(b), H = abs(F*tan(b))",
+      "units": "N",
+      "background": "S04"
+    },
+    {
+      "name": "rod centre in XZ",
+      "formula": "X = (1-lambda)*x, Z = (1-lambda)*z + lambda*u",
+      "units": "m",
+      "background": "S17"
+    },
+    {
+      "name": "rotor polar inertia",
+      "formula": "Jc = sum(Iyy_cm + m*(x_cm^2 + z_cm^2))",
+      "units": "kg m^2",
+      "background": "S07"
+    },
+    {
+      "name": "kinetic energy",
+      "formula": "K = w^2/2 * (Jc + (Ms+Mextra)*u1^2 + Mr*(X1^2+Z1^2) + Jr*b1^2)",
+      "units": "J",
+      "background": "S17"
+    },
+    {
+      "name": "inertia torque",
+      "formula": "Ti = dK/da = w^2*((Ms+Mextra)*u1*u2 + Mr*(X1*X2+Z1*Z2) + Jr*b1*b2)",
+      "units": "N m",
+      "background": "S17"
+    },
+    {
+      "name": "load torque on crank",
+      "formula": "Ta = -F*u1",
+      "units": "N m",
+      "background": "S04"
+    },
+    {
+      "name": "required external torque",
+      "formula": "Td = Ti - Ta",
+      "units": "N m",
+      "background": "S04"
+    },
+    {
+      "name": "work of axial force over downstroke",
+      "formula": "Wdown = F*S",
+      "units": "J",
+      "background": "S04"
+    }
+  ]
+}

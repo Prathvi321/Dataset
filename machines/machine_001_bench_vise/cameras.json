@@ -1,0 +1,313 @@
+{
+  "views": [
+    {
+      "image": "renders/assembled_iso.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 303.89606952667236,
+      "camera_position_mm": [
+        700.3767700195312,
+        -1018.5028076171875,
+        700.1635131835938
+      ],
+      "target_mm": [
+        40.48352813720703,
+        6.272707462310791,
+        63.56061935424805
+      ],
+      "camera_right": [
+        0.8407643437385559,
+        0.5414012670516968,
+        -0.0
+      ],
+      "camera_up": [
+        -0.25064271688461304,
+        0.38923341035842896,
+        0.8863834738731384
+      ],
+      "towards_camera": [
+        0.4798891246318817,
+        -0.7452396154403687,
+        0.4629518389701843
+      ],
+      "source": "assembly_full.glb",
+      "instance_mask": "masks/assembled_iso.png",
+      "depth": "depth/assembled_iso.png",
+      "silhouette_iou": 0.9998337572523399,
+      "visible_pixels": {
+        "p01_fixed_body_01": 198658,
+        "p02_nut_anchor_bolt_01": 0,
+        "p03_split_washer_01": 0,
+        "p04_spindle_nut_01": 0,
+        "p05_jaw_screw_01": 422,
+        "p05_jaw_screw_02": 424,
+        "p05_jaw_screw_03": 0,
+        "p05_jaw_screw_04": 0,
+        "p06_serrated_jaw_plate_01": 18619,
+        "p06_serrated_jaw_plate_02": 5802,
+        "p07_swivel_lock_nut_01": 7594,
+        "p07_swivel_lock_nut_02": 0,
+        "p08_swivel_base_01": 49726,
+        "p09_square_head_bolt_01": 0,
+        "p09_square_head_bolt_02": 0,
+        "p10_lock_bar_01": 2190,
+        "p10_lock_bar_02": 0,
+        "p11_moving_jaw_and_slide_01": 112844,
+        "p12_retaining_clip_01": 0,
+        "p13_spring_seat_01": 0,
+        "p14_compression_spring_01": 0,
+        "p15_lead_screw_01": 14780,
+        "p16_operating_handle_01": 9996
+      }
+    },
+    {
+      "image": "renders/front.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 316.02904200553894,
+      "camera_position_mm": [
+        27.00044059753418,
+        -1429.9957275390625,
+        75.00000762939453
+      ],
+      "target_mm": [
+        27.00044059753418,
+        1.2092297083654557e-06,
+        75.00000762939453
+      ],
+      "camera_right": [
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "camera_up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "towards_camera": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "source": "assembly_full.glb",
+      "instance_mask": "masks/front.png",
+      "depth": "depth/front.png",
+      "silhouette_iou": 0.9999680177394938,
+      "visible_pixels": {
+        "p01_fixed_body_01": 142379,
+        "p02_nut_anchor_bolt_01": 0,
+        "p03_split_washer_01": 0,
+        "p04_spindle_nut_01": 0,
+        "p05_jaw_screw_01": 0,
+        "p05_jaw_screw_02": 0,
+        "p05_jaw_screw_03": 0,
+        "p05_jaw_screw_04": 0,
+        "p06_serrated_jaw_plate_01": 2106,
+        "p06_serrated_jaw_plate_02": 2106,
+        "p07_swivel_lock_nut_01": 5932,
+        "p07_swivel_lock_nut_02": 0,
+        "p08_swivel_base_01": 38686,
+        "p09_square_head_bolt_01": 0,
+        "p09_square_head_bolt_02": 0,
+        "p10_lock_bar_01": 1888,
+        "p10_lock_bar_02": 0,
+        "p11_moving_jaw_and_slide_01": 76960,
+        "p12_retaining_clip_01": 0,
+        "p13_spring_seat_01": 0,
+        "p14_compression_spring_01": 0,
+        "p15_lead_screw_01": 9234,
+        "p16_operating_handle_01": 2115
+      }
+    },
+    {
+      "image": "renders/top.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 316.02904200553894,
+      "camera_position_mm": [
+        27.00044059753418,
+        1.2092297083654557e-06,
+        1504.995849609375
+      ],
+      "target_mm": [
+        27.00044059753418,
+        1.2092297083654557e-06,
+        75.00000762939453
+      ],
+      "camera_right": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "camera_up": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "towards_camera": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "source": "assembly_full.glb",
+      "instance_mask": "masks/top.png",
+      "depth": "depth/top.png",
+      "silhouette_iou": 0.9997257230998178,
+      "visible_pixels": {
+        "p01_fixed_body_01": 191834,
+        "p02_nut_anchor_bolt_01": 0,
+        "p03_split_washer_01": 0,
+        "p04_spindle_nut_01": 0,
+        "p05_jaw_screw_01": 0,
+        "p05_jaw_screw_02": 0,
+        "p05_jaw_screw_03": 0,
+        "p05_jaw_screw_04": 0,
+        "p06_serrated_jaw_plate_01": 8210,
+        "p06_serrated_jaw_plate_02": 8278,
+        "p07_swivel_lock_nut_01": 3990,
+        "p07_swivel_lock_nut_02": 3990,
+        "p08_swivel_base_01": 50046,
+        "p09_square_head_bolt_01": 0,
+        "p09_square_head_bolt_02": 0,
+        "p10_lock_bar_01": 1926,
+        "p10_lock_bar_02": 1926,
+        "p11_moving_jaw_and_slide_01": 74848,
+        "p12_retaining_clip_01": 0,
+        "p13_spring_seat_01": 0,
+        "p14_compression_spring_01": 0,
+        "p15_lead_screw_01": 11164,
+        "p16_operating_handle_01": 11944
+      }
+    },
+    {
+      "image": "renders/end.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 226.75006091594696,
+      "camera_position_mm": [
+        1456.9962158203125,
+        1.2092297083654557e-06,
+        75.00000762939453
+      ],
+      "target_mm": [
+        27.00044059753418,
+        1.2092297083654557e-06,
+        75.00000762939453
+      ],
+      "camera_right": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "camera_up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "towards_camera": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "source": "assembly_full.glb",
+      "instance_mask": "masks/end.png",
+      "depth": "depth/end.png",
+      "silhouette_iou": 0.999772753096239,
+      "visible_pixels": {
+        "p01_fixed_body_01": 94120,
+        "p02_nut_anchor_bolt_01": 0,
+        "p03_split_washer_01": 0,
+        "p04_spindle_nut_01": 154,
+        "p05_jaw_screw_01": 0,
+        "p05_jaw_screw_02": 0,
+        "p05_jaw_screw_03": 0,
+        "p05_jaw_screw_04": 0,
+        "p06_serrated_jaw_plate_01": 0,
+        "p06_serrated_jaw_plate_02": 0,
+        "p07_swivel_lock_nut_01": 10402,
+        "p07_swivel_lock_nut_02": 10402,
+        "p08_swivel_base_01": 75932,
+        "p09_square_head_bolt_01": 0,
+        "p09_square_head_bolt_02": 0,
+        "p10_lock_bar_01": 1298,
+        "p10_lock_bar_02": 1298,
+        "p11_moving_jaw_and_slide_01": 131948,
+        "p12_retaining_clip_01": 0,
+        "p13_spring_seat_01": 0,
+        "p14_compression_spring_01": 0,
+        "p15_lead_screw_01": 20766,
+        "p16_operating_handle_01": 23238
+      }
+    },
+    {
+      "image": "renders/exploded_view.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 772.0689177513123,
+      "camera_position_mm": [
+        1655.000244140625,
+        -2684.8310546875,
+        1639.819091796875
+      ],
+      "target_mm": [
+        169.61383056640625,
+        45.65839385986328,
+        45.21311569213867
+      ],
+      "camera_right": [
+        0.8784320950508118,
+        0.47786709666252136,
+        -0.0
+      ],
+      "camera_up": [
+        -0.21812061965465546,
+        0.40095698833465576,
+        0.8897510170936584
+      ],
+      "towards_camera": [
+        0.4251827597618103,
+        -0.7815859317779541,
+        0.45644620060920715
+      ],
+      "source": "assembly_exploded.glb",
+      "instance_mask": "masks/exploded_view.png",
+      "depth": "depth/exploded_view.png",
+      "silhouette_iou": 0.9989499210552161,
+      "visible_pixels": {
+        "p01_fixed_body_01": 40554,
+        "p02_nut_anchor_bolt_01": 507,
+        "p03_split_washer_01": 168,
+        "p04_spindle_nut_01": 3692,
+        "p05_jaw_screw_01": 267,
+        "p05_jaw_screw_02": 265,
+        "p05_jaw_screw_03": 267,
+        "p05_jaw_screw_04": 265,
+        "p06_serrated_jaw_plate_01": 2789,
+        "p06_serrated_jaw_plate_02": 2759,
+        "p07_swivel_lock_nut_01": 1198,
+        "p07_swivel_lock_nut_02": 1224,
+        "p08_swivel_base_01": 28062,
+        "p09_square_head_bolt_01": 844,
+        "p09_square_head_bolt_02": 891,
+        "p10_lock_bar_01": 554,
+        "p10_lock_bar_02": 557,
+        "p11_moving_jaw_and_slide_01": 34338,
+        "p12_retaining_clip_01": 384,
+        "p13_spring_seat_01": 442,
+        "p14_compression_spring_01": 761,
+        "p15_lead_screw_01": 9528,
+        "p16_operating_handle_01": 1991
+      }
+    }
+  ],
+  "depth_mm_per_unit": 0.1,
+  "mask_background": 0,
+  "depth_background": 0,
+  "pixel_origin": "upper left, pixel centres at half-integers"
+}

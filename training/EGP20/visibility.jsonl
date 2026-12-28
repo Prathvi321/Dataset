@@ -1,0 +1,161 @@
+{"image_id": 1, "instance_id": "p01_port_housing_01", "mask_id": 1, "part_number": 1, "state": "visible", "visible_pixels": 98813, "bbox_xywh": [68, 472, 850, 337]}
+{"image_id": 1, "instance_id": "p02_front_flange_01", "mask_id": 2, "part_number": 2, "state": "visible", "visible_pixels": 309094, "bbox_xywh": [49, 139, 926, 547]}
+{"image_id": 1, "instance_id": "p03_rear_cover_01", "mask_id": 3, "part_number": 3, "state": "visible", "visible_pixels": 86668, "bbox_xywh": [68, 594, 888, 315]}
+{"image_id": 1, "instance_id": "p04_drive_rotor_01", "mask_id": 4, "part_number": 4, "state": "visible", "visible_pixels": 12646, "bbox_xywh": [340, 143, 108, 178]}
+{"image_id": 1, "instance_id": "p05_idler_rotor_01", "mask_id": 5, "part_number": 5, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 1, "instance_id": "p06_wear_plate_01", "mask_id": 6, "part_number": 6, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 1, "instance_id": "p06_wear_plate_02", "mask_id": 7, "part_number": 6, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 1, "instance_id": "p07_journal_bushing_01", "mask_id": 8, "part_number": 7, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 1, "instance_id": "p07_journal_bushing_02", "mask_id": 9, "part_number": 7, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 1, "instance_id": "p07_journal_bushing_03", "mask_id": 10, "part_number": 7, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 1, "instance_id": "p07_journal_bushing_04", "mask_id": 11, "part_number": 7, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 1, "instance_id": "p08_face_seal_01", "mask_id": 12, "part_number": 8, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 1, "instance_id": "p08_face_seal_02", "mask_id": 13, "part_number": 8, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 1, "instance_id": "p09_shaft_seal_01", "mask_id": 14, "part_number": 9, "state": "visible", "visible_pixels": 5908, "bbox_xywh": [307, 251, 175, 89]}
+{"image_id": 1, "instance_id": "p10_cover_screw_01", "mask_id": 15, "part_number": 10, "state": "visible", "visible_pixels": 4258, "bbox_xywh": [94, 322, 67, 72]}
+{"image_id": 1, "instance_id": "p10_cover_screw_02", "mask_id": 16, "part_number": 10, "state": "visible", "visible_pixels": 4257, "bbox_xywh": [370, 419, 67, 71]}
+{"image_id": 1, "instance_id": "p10_cover_screw_03", "mask_id": 17, "part_number": 10, "state": "visible", "visible_pixels": 4253, "bbox_xywh": [659, 502, 67, 71]}
+{"image_id": 1, "instance_id": "p10_cover_screw_04", "mask_id": 18, "part_number": 10, "state": "visible", "visible_pixels": 4254, "bbox_xywh": [863, 295, 67, 71]}
+{"image_id": 1, "instance_id": "p10_cover_screw_05", "mask_id": 19, "part_number": 10, "state": "visible", "visible_pixels": 4257, "bbox_xywh": [587, 198, 67, 72]}
+{"image_id": 1, "instance_id": "p10_cover_screw_06", "mask_id": 20, "part_number": 10, "state": "visible", "visible_pixels": 3620, "bbox_xywh": [298, 115, 67, 72]}
+{"image_id": 1, "instance_id": "p11_locating_pin_01", "mask_id": 21, "part_number": 11, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 1, "instance_id": "p11_locating_pin_02", "mask_id": 22, "part_number": 11, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 1, "instance_id": "p12_parallel_key_01", "mask_id": 23, "part_number": 12, "state": "visible", "visible_pixels": 5291, "bbox_xywh": [340, 199, 48, 123]}
+{"image_id": 2, "instance_id": "p01_port_housing_01", "mask_id": 1, "part_number": 1, "state": "visible", "visible_pixels": 89990, "bbox_xywh": [163, 527, 698, 133]}
+{"image_id": 2, "instance_id": "p02_front_flange_01", "mask_id": 2, "part_number": 2, "state": "visible", "visible_pixels": 107882, "bbox_xywh": [49, 382, 926, 145]}
+{"image_id": 2, "instance_id": "p03_rear_cover_01", "mask_id": 3, "part_number": 3, "state": "visible", "visible_pixels": 75384, "bbox_xywh": [163, 660, 698, 108]}
+{"image_id": 2, "instance_id": "p04_drive_rotor_01", "mask_id": 4, "part_number": 4, "state": "visible", "visible_pixels": 8617, "bbox_xywh": [344, 256, 150, 361]}
+{"image_id": 2, "instance_id": "p05_idler_rotor_01", "mask_id": 5, "part_number": 5, "state": "visible", "visible_pixels": 409, "bbox_xywh": [530, 569, 12, 48]}
+{"image_id": 2, "instance_id": "p06_wear_plate_01", "mask_id": 6, "part_number": 6, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 2, "instance_id": "p06_wear_plate_02", "mask_id": 7, "part_number": 6, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 2, "instance_id": "p07_journal_bushing_01", "mask_id": 8, "part_number": 7, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 2, "instance_id": "p07_journal_bushing_02", "mask_id": 9, "part_number": 7, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 2, "instance_id": "p07_journal_bushing_03", "mask_id": 10, "part_number": 7, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 2, "instance_id": "p07_journal_bushing_04", "mask_id": 11, "part_number": 7, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 2, "instance_id": "p08_face_seal_01", "mask_id": 12, "part_number": 8, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 2, "instance_id": "p08_face_seal_02", "mask_id": 13, "part_number": 8, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 2, "instance_id": "p09_shaft_seal_01", "mask_id": 14, "part_number": 9, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 2, "instance_id": "p10_cover_screw_01", "mask_id": 15, "part_number": 10, "state": "visible", "visible_pixels": 2160, "bbox_xywh": [193, 382, 60, 36]}
+{"image_id": 2, "instance_id": "p10_cover_screw_02", "mask_id": 16, "part_number": 10, "state": "visible", "visible_pixels": 4186, "bbox_xywh": [482, 382, 60, 241]}
+{"image_id": 2, "instance_id": "p10_cover_screw_03", "mask_id": 17, "part_number": 10, "state": "visible", "visible_pixels": 2160, "bbox_xywh": [771, 382, 60, 36]}
+{"image_id": 2, "instance_id": "p10_cover_screw_04", "mask_id": 18, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 2, "instance_id": "p10_cover_screw_05", "mask_id": 19, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 2, "instance_id": "p10_cover_screw_06", "mask_id": 20, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 2, "instance_id": "p11_locating_pin_01", "mask_id": 21, "part_number": 11, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 2, "instance_id": "p11_locating_pin_02", "mask_id": 22, "part_number": 11, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 2, "instance_id": "p12_parallel_key_01", "mask_id": 23, "part_number": 12, "state": "visible", "visible_pixels": 3888, "bbox_xywh": [374, 262, 36, 108]}
+{"image_id": 3, "instance_id": "p01_port_housing_01", "mask_id": 1, "part_number": 1, "state": "visible", "visible_pixels": 10368, "bbox_xywh": [458, 223, 108, 578]}
+{"image_id": 3, "instance_id": "p02_front_flange_01", "mask_id": 2, "part_number": 2, "state": "visible", "visible_pixels": 317858, "bbox_xywh": [49, 271, 926, 482]}
+{"image_id": 3, "instance_id": "p03_rear_cover_01", "mask_id": 3, "part_number": 3, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 3, "instance_id": "p04_drive_rotor_01", "mask_id": 4, "part_number": 4, "state": "visible", "visible_pixels": 7278, "bbox_xywh": [344, 464, 96, 96]}
+{"image_id": 3, "instance_id": "p05_idler_rotor_01", "mask_id": 5, "part_number": 5, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 3, "instance_id": "p06_wear_plate_01", "mask_id": 6, "part_number": 6, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 3, "instance_id": "p06_wear_plate_02", "mask_id": 7, "part_number": 6, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 3, "instance_id": "p07_journal_bushing_01", "mask_id": 8, "part_number": 7, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 3, "instance_id": "p07_journal_bushing_02", "mask_id": 9, "part_number": 7, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 3, "instance_id": "p07_journal_bushing_03", "mask_id": 10, "part_number": 7, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 3, "instance_id": "p07_journal_bushing_04", "mask_id": 11, "part_number": 7, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 3, "instance_id": "p08_face_seal_01", "mask_id": 12, "part_number": 8, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 3, "instance_id": "p08_face_seal_02", "mask_id": 13, "part_number": 8, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 3, "instance_id": "p09_shaft_seal_01", "mask_id": 14, "part_number": 9, "state": "visible", "visible_pixels": 11263, "bbox_xywh": [313, 434, 157, 156]}
+{"image_id": 3, "instance_id": "p10_cover_screw_01", "mask_id": 15, "part_number": 10, "state": "visible", "visible_pixels": 2845, "bbox_xywh": [193, 668, 60, 61]}
+{"image_id": 3, "instance_id": "p10_cover_screw_02", "mask_id": 16, "part_number": 10, "state": "visible", "visible_pixels": 2840, "bbox_xywh": [482, 680, 60, 61]}
+{"image_id": 3, "instance_id": "p10_cover_screw_03", "mask_id": 17, "part_number": 10, "state": "visible", "visible_pixels": 2845, "bbox_xywh": [771, 668, 60, 61]}
+{"image_id": 3, "instance_id": "p10_cover_screw_04", "mask_id": 18, "part_number": 10, "state": "visible", "visible_pixels": 2845, "bbox_xywh": [771, 295, 60, 61]}
+{"image_id": 3, "instance_id": "p10_cover_screw_05", "mask_id": 19, "part_number": 10, "state": "visible", "visible_pixels": 2840, "bbox_xywh": [482, 283, 60, 61]}
+{"image_id": 3, "instance_id": "p10_cover_screw_06", "mask_id": 20, "part_number": 10, "state": "visible", "visible_pixels": 2845, "bbox_xywh": [193, 295, 60, 61]}
+{"image_id": 3, "instance_id": "p11_locating_pin_01", "mask_id": 21, "part_number": 11, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 3, "instance_id": "p11_locating_pin_02", "mask_id": 22, "part_number": 11, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 3, "instance_id": "p12_parallel_key_01", "mask_id": 23, "part_number": 12, "state": "visible", "visible_pixels": 685, "bbox_xywh": [374, 557, 36, 21]}
+{"image_id": 4, "instance_id": "p01_port_housing_01", "mask_id": 1, "part_number": 1, "state": "visible", "visible_pixels": 191232, "bbox_xywh": [49, 536, 926, 213]}
+{"image_id": 4, "instance_id": "p02_front_flange_01", "mask_id": 2, "part_number": 2, "state": "visible", "visible_pixels": 153352, "bbox_xywh": [126, 304, 772, 232]}
+{"image_id": 4, "instance_id": "p03_rear_cover_01", "mask_id": 3, "part_number": 3, "state": "visible", "visible_pixels": 133556, "bbox_xywh": [126, 749, 772, 173]}
+{"image_id": 4, "instance_id": "p04_drive_rotor_01", "mask_id": 4, "part_number": 4, "state": "visible", "visible_pixels": 30238, "bbox_xywh": [435, 102, 154, 202]}
+{"image_id": 4, "instance_id": "p05_idler_rotor_01", "mask_id": 5, "part_number": 5, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 4, "instance_id": "p06_wear_plate_01", "mask_id": 6, "part_number": 6, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 4, "instance_id": "p06_wear_plate_02", "mask_id": 7, "part_number": 6, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 4, "instance_id": "p07_journal_bushing_01", "mask_id": 8, "part_number": 7, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 4, "instance_id": "p07_journal_bushing_02", "mask_id": 9, "part_number": 7, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 4, "instance_id": "p07_journal_bushing_03", "mask_id": 10, "part_number": 7, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 4, "instance_id": "p07_journal_bushing_04", "mask_id": 11, "part_number": 7, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 4, "instance_id": "p08_face_seal_01", "mask_id": 12, "part_number": 8, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 4, "instance_id": "p08_face_seal_02", "mask_id": 13, "part_number": 8, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 4, "instance_id": "p09_shaft_seal_01", "mask_id": 14, "part_number": 9, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 4, "instance_id": "p10_cover_screw_01", "mask_id": 15, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 4, "instance_id": "p10_cover_screw_02", "mask_id": 16, "part_number": 10, "state": "visible", "visible_pixels": 1102, "bbox_xywh": [145, 304, 19, 58]}
+{"image_id": 4, "instance_id": "p10_cover_screw_03", "mask_id": 17, "part_number": 10, "state": "visible", "visible_pixels": 5626, "bbox_xywh": [164, 304, 97, 58]}
+{"image_id": 4, "instance_id": "p10_cover_screw_04", "mask_id": 18, "part_number": 10, "state": "visible", "visible_pixels": 5626, "bbox_xywh": [763, 304, 97, 58]}
+{"image_id": 4, "instance_id": "p10_cover_screw_05", "mask_id": 19, "part_number": 10, "state": "visible", "visible_pixels": 1102, "bbox_xywh": [860, 304, 19, 58]}
+{"image_id": 4, "instance_id": "p10_cover_screw_06", "mask_id": 20, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 4, "instance_id": "p11_locating_pin_01", "mask_id": 21, "part_number": 11, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 4, "instance_id": "p11_locating_pin_02", "mask_id": 22, "part_number": 11, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 4, "instance_id": "p12_parallel_key_01", "mask_id": 23, "part_number": 12, "state": "visible", "visible_pixels": 5916, "bbox_xywh": [406, 111, 34, 174]}
+{"image_id": 5, "instance_id": "p01_port_housing_01", "mask_id": 1, "part_number": 1, "state": "visible", "visible_pixels": 44820, "bbox_xywh": [560, 535, 313, 195]}
+{"image_id": 5, "instance_id": "p02_front_flange_01", "mask_id": 2, "part_number": 2, "state": "visible", "visible_pixels": 49536, "bbox_xywh": [533, 319, 367, 187]}
+{"image_id": 5, "instance_id": "p03_rear_cover_01", "mask_id": 3, "part_number": 3, "state": "visible", "visible_pixels": 44454, "bbox_xywh": [560, 758, 313, 187]}
+{"image_id": 5, "instance_id": "p04_drive_rotor_01", "mask_id": 4, "part_number": 4, "state": "visible", "visible_pixels": 11500, "bbox_xywh": [162, 435, 108, 178]}
+{"image_id": 5, "instance_id": "p05_idler_rotor_01", "mask_id": 5, "part_number": 5, "state": "visible", "visible_pixels": 9012, "bbox_xywh": [309, 524, 108, 113]}
+{"image_id": 5, "instance_id": "p06_wear_plate_01", "mask_id": 6, "part_number": 6, "state": "visible", "visible_pixels": 10672, "bbox_xywh": [188, 353, 203, 87]}
+{"image_id": 5, "instance_id": "p06_wear_plate_02", "mask_id": 7, "part_number": 6, "state": "visible", "visible_pixels": 10682, "bbox_xywh": [188, 684, 203, 87]}
+{"image_id": 5, "instance_id": "p07_journal_bushing_01", "mask_id": 8, "part_number": 7, "state": "visible", "visible_pixels": 2657, "bbox_xywh": [215, 278, 54, 56]}
+{"image_id": 5, "instance_id": "p07_journal_bushing_02", "mask_id": 9, "part_number": 7, "state": "visible", "visible_pixels": 2656, "bbox_xywh": [310, 293, 54, 56]}
+{"image_id": 5, "instance_id": "p07_journal_bushing_03", "mask_id": 10, "part_number": 7, "state": "visible", "visible_pixels": 2651, "bbox_xywh": [215, 775, 54, 56]}
+{"image_id": 5, "instance_id": "p07_journal_bushing_04", "mask_id": 11, "part_number": 7, "state": "visible", "visible_pixels": 2655, "bbox_xywh": [310, 791, 54, 56]}
+{"image_id": 5, "instance_id": "p08_face_seal_01", "mask_id": 12, "part_number": 8, "state": "visible", "visible_pixels": 2974, "bbox_xywh": [164, 149, 250, 111]}
+{"image_id": 5, "instance_id": "p08_face_seal_02", "mask_id": 13, "part_number": 8, "state": "visible", "visible_pixels": 2977, "bbox_xywh": [164, 864, 250, 111]}
+{"image_id": 5, "instance_id": "p09_shaft_seal_01", "mask_id": 14, "part_number": 9, "state": "visible", "visible_pixels": 2401, "bbox_xywh": [158, 74, 64, 51]}
+{"image_id": 5, "instance_id": "p10_cover_screw_01", "mask_id": 15, "part_number": 10, "state": "visible", "visible_pixels": 1995, "bbox_xywh": [570, 138, 25, 121]}
+{"image_id": 5, "instance_id": "p10_cover_screw_02", "mask_id": 16, "part_number": 10, "state": "visible", "visible_pixels": 1892, "bbox_xywh": [683, 159, 24, 122]}
+{"image_id": 5, "instance_id": "p10_cover_screw_03", "mask_id": 17, "part_number": 10, "state": "visible", "visible_pixels": 1891, "bbox_xywh": [798, 175, 24, 121]}
+{"image_id": 5, "instance_id": "p10_cover_screw_04", "mask_id": 18, "part_number": 10, "state": "visible", "visible_pixels": 1890, "bbox_xywh": [838, 86, 24, 122]}
+{"image_id": 5, "instance_id": "p10_cover_screw_05", "mask_id": 19, "part_number": 10, "state": "visible", "visible_pixels": 1998, "bbox_xywh": [725, 64, 25, 122]}
+{"image_id": 5, "instance_id": "p10_cover_screw_06", "mask_id": 20, "part_number": 10, "state": "visible", "visible_pixels": 1996, "bbox_xywh": [610, 49, 25, 121]}
+{"image_id": 5, "instance_id": "p11_locating_pin_01", "mask_id": 21, "part_number": 11, "state": "visible", "visible_pixels": 824, "bbox_xywh": [124, 501, 12, 70]}
+{"image_id": 5, "instance_id": "p11_locating_pin_02", "mask_id": 22, "part_number": 11, "state": "visible", "visible_pixels": 822, "bbox_xywh": [442, 553, 12, 70]}
+{"image_id": 5, "instance_id": "p12_parallel_key_01", "mask_id": 23, "part_number": 12, "state": "visible", "visible_pixels": 767, "bbox_xywh": [313, 118, 18, 46]}
+{"image_id": 6, "instance_id": "p01_port_housing_01", "mask_id": 1, "part_number": 1, "state": "visible", "visible_pixels": 395100, "bbox_xywh": [49, 129, 926, 766]}
+{"image_id": 6, "instance_id": "p02_front_flange_01", "mask_id": 2, "part_number": 2, "state": "removed", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 6, "instance_id": "p03_rear_cover_01", "mask_id": 3, "part_number": 3, "state": "visible", "visible_pixels": 17588, "bbox_xywh": [102, 222, 820, 580]}
+{"image_id": 6, "instance_id": "p04_drive_rotor_01", "mask_id": 4, "part_number": 4, "state": "visible", "visible_pixels": 76894, "bbox_xywh": [176, 336, 352, 352]}
+{"image_id": 6, "instance_id": "p05_idler_rotor_01", "mask_id": 5, "part_number": 5, "state": "visible", "visible_pixels": 78126, "bbox_xywh": [497, 338, 349, 348]}
+{"image_id": 6, "instance_id": "p06_wear_plate_01", "mask_id": 6, "part_number": 6, "state": "removed", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 6, "instance_id": "p06_wear_plate_02", "mask_id": 7, "part_number": 6, "state": "visible", "visible_pixels": 31404, "bbox_xywh": [176, 336, 672, 352]}
+{"image_id": 6, "instance_id": "p07_journal_bushing_01", "mask_id": 8, "part_number": 7, "state": "removed", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 6, "instance_id": "p07_journal_bushing_02", "mask_id": 9, "part_number": 7, "state": "removed", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 6, "instance_id": "p07_journal_bushing_03", "mask_id": 10, "part_number": 7, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 6, "instance_id": "p07_journal_bushing_04", "mask_id": 11, "part_number": 7, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 6, "instance_id": "p08_face_seal_01", "mask_id": 12, "part_number": 8, "state": "removed", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 6, "instance_id": "p08_face_seal_02", "mask_id": 13, "part_number": 8, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 6, "instance_id": "p09_shaft_seal_01", "mask_id": 14, "part_number": 9, "state": "removed", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 6, "instance_id": "p10_cover_screw_01", "mask_id": 15, "part_number": 10, "state": "removed", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 6, "instance_id": "p10_cover_screw_02", "mask_id": 16, "part_number": 10, "state": "removed", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 6, "instance_id": "p10_cover_screw_03", "mask_id": 17, "part_number": 10, "state": "removed", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 6, "instance_id": "p10_cover_screw_04", "mask_id": 18, "part_number": 10, "state": "removed", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 6, "instance_id": "p10_cover_screw_05", "mask_id": 19, "part_number": 10, "state": "removed", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 6, "instance_id": "p10_cover_screw_06", "mask_id": 20, "part_number": 10, "state": "removed", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 6, "instance_id": "p11_locating_pin_01", "mask_id": 21, "part_number": 11, "state": "visible", "visible_pixels": 1250, "bbox_xywh": [85, 492, 40, 40]}
+{"image_id": 6, "instance_id": "p11_locating_pin_02", "mask_id": 22, "part_number": 11, "state": "visible", "visible_pixels": 1250, "bbox_xywh": [899, 492, 40, 40]}
+{"image_id": 6, "instance_id": "p12_parallel_key_01", "mask_id": 23, "part_number": 12, "state": "visible", "visible_pixels": 1228, "bbox_xywh": [328, 571, 48, 29]}
+{"image_id": 7, "instance_id": "p01_port_housing_01", "mask_id": 1, "part_number": 1, "state": "visible", "visible_pixels": 346979, "bbox_xywh": [49, 125, 926, 694]}
+{"image_id": 7, "instance_id": "p02_front_flange_01", "mask_id": 2, "part_number": 2, "state": "removed", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 7, "instance_id": "p03_rear_cover_01", "mask_id": 3, "part_number": 3, "state": "visible", "visible_pixels": 70176, "bbox_xywh": [49, 457, 926, 442]}
+{"image_id": 7, "instance_id": "p04_drive_rotor_01", "mask_id": 4, "part_number": 4, "state": "visible", "visible_pixels": 65107, "bbox_xywh": [216, 144, 317, 371]}
+{"image_id": 7, "instance_id": "p05_idler_rotor_01", "mask_id": 5, "part_number": 5, "state": "visible", "visible_pixels": 53953, "bbox_xywh": [492, 346, 315, 237]}
+{"image_id": 7, "instance_id": "p06_wear_plate_01", "mask_id": 6, "part_number": 6, "state": "removed", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 7, "instance_id": "p06_wear_plate_02", "mask_id": 7, "part_number": 6, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 7, "instance_id": "p07_journal_bushing_01", "mask_id": 8, "part_number": 7, "state": "removed", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 7, "instance_id": "p07_journal_bushing_02", "mask_id": 9, "part_number": 7, "state": "removed", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 7, "instance_id": "p07_journal_bushing_03", "mask_id": 10, "part_number": 7, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 7, "instance_id": "p07_journal_bushing_04", "mask_id": 11, "part_number": 7, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 7, "instance_id": "p08_face_seal_01", "mask_id": 12, "part_number": 8, "state": "removed", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 7, "instance_id": "p08_face_seal_02", "mask_id": 13, "part_number": 8, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 7, "instance_id": "p09_shaft_seal_01", "mask_id": 14, "part_number": 9, "state": "removed", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 7, "instance_id": "p10_cover_screw_01", "mask_id": 15, "part_number": 10, "state": "removed", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 7, "instance_id": "p10_cover_screw_02", "mask_id": 16, "part_number": 10, "state": "removed", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 7, "instance_id": "p10_cover_screw_03", "mask_id": 17, "part_number": 10, "state": "removed", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 7, "instance_id": "p10_cover_screw_04", "mask_id": 18, "part_number": 10, "state": "removed", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 7, "instance_id": "p10_cover_screw_05", "mask_id": 19, "part_number": 10, "state": "removed", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 7, "instance_id": "p10_cover_screw_06", "mask_id": 20, "part_number": 10, "state": "removed", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 7, "instance_id": "p11_locating_pin_01", "mask_id": 21, "part_number": 11, "state": "visible", "visible_pixels": 1602, "bbox_xywh": [143, 300, 36, 51]}
+{"image_id": 7, "instance_id": "p11_locating_pin_02", "mask_id": 22, "part_number": 11, "state": "visible", "visible_pixels": 1602, "bbox_xywh": [845, 473, 36, 51]}
+{"image_id": 7, "instance_id": "p12_parallel_key_01", "mask_id": 23, "part_number": 12, "state": "visible", "visible_pixels": 4694, "bbox_xywh": [330, 230, 49, 109]}

@@ -1,0 +1,95 @@
+{
+  "part_ref": "p02_front_flange",
+  "part_number": 2,
+  "name": "Front mounting flange",
+  "category": "support",
+  "material_ref": "cast_iron",
+  "role": "Carries the two front bushings and locates the drive seal.",
+  "dimensions_mm_unless_labelled": {
+    "body": [
+      116,
+      80,
+      18
+    ],
+    "mounting_holes_x": [
+      -65,
+      65
+    ],
+    "mounting_d": 10.5,
+    "bearing_pocket_d": 22,
+    "bearing_pocket_depth": 12,
+    "pilot_d": 34,
+    "pilot_height": 6,
+    "seal_pocket_d": 26
+  },
+  "geometry_frame": "millimetres, Z up, CAD bounding box midpoint",
+  "cad_size_xyz_mm": [
+    154.0,
+    80.0,
+    24.0
+  ],
+  "render_finish": "Graphite enamel",
+  "srgb_hex": "#294863",
+  "assets": {
+    "glb": "model.glb",
+    "step": "model.step",
+    "image": "iso.png"
+  },
+  "mesh_statistics": {
+    "vertices": 9540,
+    "triangles": 19112,
+    "volume_mm3": 163754.6903126,
+    "surface_area_mm2": 33070.594857,
+    "bounds_size_mm": [
+      154.0,
+      80.0,
+      24.0
+    ],
+    "min_triangle_area_mm2": 3.5180833720005467e-05,
+    "connected_shells": 1,
+    "watertight": true,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "winding_consistent": true,
+    "outward": true,
+    "unused_vertices": 0,
+    "duplicate_faces": 0,
+    "degenerate_faces": 0,
+    "cad_volume_mm3": 163754.7777882,
+    "volume_error_percent": 5.34e-05,
+    "max_size_error_mm": 0.0
+  },
+  "camera": {
+    "image": "iso.png",
+    "width_px": 1024,
+    "height_px": 1024,
+    "projection": "orthographic",
+    "frame_width_mm": 160.76713800430298,
+    "camera_position_mm": [
+      237.9017333984375,
+      -444.083251953125,
+      472.803466796875
+    ],
+    "target_mm": [
+      5.7575107348384336e-08,
+      -4.4795737608183117e-07,
+      -3.0000007152557373
+    ],
+    "camera_right": [
+      0.8814799785614014,
+      0.4722214341163635,
+      -0.0
+    ],
+    "camera_up": [
+      -0.3242380619049072,
+      0.6052443385124207,
+      0.7270137667655945
+    ],
+    "towards_camera": [
+      0.34331145882606506,
+      -0.6408480405807495,
+      0.6866229176521301
+    ],
+    "part_ref": "p02_front_flange"
+  }
+}

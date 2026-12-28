@@ -1,0 +1,86 @@
+{
+  "part_ref": "p10_small_end_bush",
+  "part_number": 10,
+  "name": "Small-end bush",
+  "category": "bearing",
+  "role": "Carries the wrist pin through the small rod eye.",
+  "material_ref": "bronze954",
+  "dimensions_mm_unless_labelled": {
+    "OD": 14,
+    "ID": 10.06,
+    "length": 12
+  },
+  "inspection": "Check bore alignment with the piston bosses.",
+  "appearance_srgb": "#CA904B",
+  "cad_size_xyz_mm": [
+    14.0,
+    12.0,
+    14.0
+  ],
+  "geometry_frame": "CAD bounding box midpoint, +Z up, mm. Coordinate dimensions refer to the functional axes in the assembled reference pose.",
+  "assets": {
+    "glb": "model.glb",
+    "step": "model.step",
+    "image": "iso.png",
+    "front": "front.svg",
+    "top": "top.svg",
+    "right": "right.svg"
+  },
+  "mesh_statistics": {
+    "vertices": 1120,
+    "triangles": 2240,
+    "volume_mm3": 893.3600311,
+    "surface_area_mm2": 1055.91494,
+    "bounds_size_mm": [
+      14.0,
+      12.0,
+      14.0
+    ],
+    "min_triangle_area_mm2": 0.11117032263524607,
+    "connected_shells": 1,
+    "watertight": true,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "winding_consistent": true,
+    "outward": true,
+    "unused_vertices": 0,
+    "duplicate_faces": 0,
+    "degenerate_faces": 0,
+    "cad_volume_mm3": 893.4350214802977,
+    "volume_error_percent": 0.0083935,
+    "max_size_error_mm": 0.0
+  },
+  "camera": {
+    "image": "iso.png",
+    "width_px": 1024,
+    "height_px": 1024,
+    "projection": "orthographic",
+    "frame_width_mm": 21.035654470324516,
+    "camera_position_mm": [
+      40.487735748291016,
+      -69.65632629394531,
+      42.229148864746094
+    ],
+    "target_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "camera_right": [
+      0.8645617961883545,
+      0.5025265216827393,
+      -0.0
+    ],
+    "camera_up": [
+      -0.23329144716262817,
+      0.4013616442680359,
+      0.8857109546661377
+    ],
+    "towards_camera": [
+      0.4450932741165161,
+      -0.7657518982887268,
+      0.4642370939254761
+    ],
+    "part_ref": "p10_small_end_bush"
+  }
+}

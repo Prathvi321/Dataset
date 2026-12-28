@@ -1,0 +1,90 @@
+{
+  "part_ref": "p05_jaw_screw",
+  "part_number": 5,
+  "name": "Jaw plate screw",
+  "category": "fastener",
+  "role": "Locates a jaw plate against its support through a recessed head.",
+  "units": "mm",
+  "dimensions": {
+    "thread": "M6 × 1",
+    "under_head_length": 16,
+    "head_diameter": 10,
+    "head_height": 4,
+    "socket_across_flats": 4,
+    "socket_depth": 2.5
+  },
+  "geometry_frame": "local XYZ, +Z up, CAD bounding box midpoint at origin",
+  "cad_size_xyz_mm": [
+    20.0,
+    10.0,
+    10.0
+  ],
+  "appearance": {
+    "finish": "Black oxide",
+    "srgb": "#4D5E70",
+    "metallic_factor": 0.64,
+    "roughness_factor": 0.35
+  },
+  "assets": {
+    "glb": "model.glb",
+    "step": "model.step",
+    "image": "iso.png"
+  },
+  "mesh_statistics": {
+    "vertices": 1212,
+    "triangles": 2420,
+    "volume_mm3": 731.8515536,
+    "surface_area_mm2": 618.957958,
+    "bounds_size_mm": [
+      20.0,
+      10.0,
+      10.0
+    ],
+    "min_triangle_area_mm2": 4.1326726263335445e-05,
+    "connected_shells": 1,
+    "watertight": true,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "winding_consistent": true,
+    "outward": true,
+    "unused_vertices": 0,
+    "duplicate_faces": 0,
+    "degenerate_faces": 0,
+    "cad_volume_mm3": 731.907591,
+    "volume_error_percent": 0.0076563,
+    "max_size_error_mm": 0.0
+  },
+  "camera": {
+    "image": "iso.png",
+    "width_px": 1024,
+    "height_px": 1024,
+    "projection": "orthographic",
+    "frame_width_mm": 23.913327604532242,
+    "camera_position_mm": [
+      60.84775924682617,
+      -75.05970001220703,
+      38.1849365234375
+    ],
+    "target_mm": [
+      1.1882308721542358,
+      -0.48528844118118286,
+      -0.5937604904174805
+    ],
+    "camera_right": [
+      0.7808687686920166,
+      0.6246950030326843,
+      -0.0
+    ],
+    "camera_up": [
+      -0.2350223809480667,
+      0.2937779724597931,
+      0.9265304803848267
+    ],
+    "towards_camera": [
+      0.5787990689277649,
+      -0.7234988212585449,
+      0.37621939182281494
+    ],
+    "part_ref": "p05_jaw_screw"
+  }
+}

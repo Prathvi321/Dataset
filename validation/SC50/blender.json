@@ -1,0 +1,92 @@
+{
+  "blender": "4.3.2",
+  "object_count": 28,
+  "all_transforms_checked": true,
+  "parts": [
+    {
+      "part_ref": "p01_bearing_frame",
+      "triangle_count": 16316,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p02_support_column",
+      "triangle_count": 3356,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p03_finned_cylinder",
+      "triangle_count": 27644,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p04_main_bushing",
+      "triangle_count": 4320,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p05_crankshaft",
+      "triangle_count": 9102,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p06_flywheel",
+      "triangle_count": 15624,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p07_connecting_rod",
+      "triangle_count": 6132,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p08_crankpin",
+      "triangle_count": 3380,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p09_big_end_bush",
+      "triangle_count": 2240,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p10_small_end_bush",
+      "triangle_count": 2240,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p11_piston",
+      "triangle_count": 16952,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p12_wrist_pin",
+      "triangle_count": 2240,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p13_pin_clip",
+      "triangle_count": 2120,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p14_upper_ring",
+      "triangle_count": 2264,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p15_lower_ring",
+      "triangle_count": 2268,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p16_column_screw",
+      "triangle_count": 2260,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p17_flywheel_retainer",
+      "triangle_count": 3380,
+      "nonadjacent_intersections": 0
+    }
+  ]
+}

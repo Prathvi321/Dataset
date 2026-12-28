@@ -1,0 +1,5 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+All synthetic CAD assemblies, parts, renders, annotations, research documents,
+and validation artifacts in this dataset are released under CC BY 4.0.
+https://creativecommons.org/licenses/by/4.0/

@@ -1,0 +1,99 @@
+{
+  "independent_dof": 1,
+  "source": "research/equations.json",
+  "convention": "B relative to A along a world unit axis. Rotations in radians. Pivot is a reference point at zero input. Ideal centred joints.",
+  "joints": [
+    {
+      "joint": "J01",
+      "type": "revolute",
+      "between": [
+        "fixed",
+        "crank"
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "pivot_at_TDC_mm": [
+        0,
+        0,
+        0
+      ],
+      "features": [
+        "p04_main_bushing_01",
+        "p05_crankshaft_01"
+      ],
+      "variable": "a"
+    },
+    {
+      "joint": "J02",
+      "type": "revolute",
+      "between": [
+        "crank",
+        "rod"
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "pivot_at_TDC_mm": [
+        0,
+        0,
+        20
+      ],
+      "features": [
+        "p08_crankpin_01",
+        "p09_big_end_bush_01"
+      ],
+      "variable": "b-a"
+    },
+    {
+      "joint": "J03",
+      "type": "revolute",
+      "between": [
+        "rod",
+        "slider"
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "pivot_at_TDC_mm": [
+        0,
+        0,
+        100
+      ],
+      "features": [
+        "p10_small_end_bush_01",
+        "p12_wrist_pin_01"
+      ],
+      "variable": "-b"
+    },
+    {
+      "joint": "J04",
+      "type": "prismatic",
+      "between": [
+        "fixed",
+        "slider"
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "pivot_at_TDC_mm": [
+        0,
+        0,
+        100
+      ],
+      "features": [
+        "p03_finned_cylinder_01",
+        "p11_piston_01"
+      ],
+      "variable": "1000*u-100 mm"
+    }
+  ]
+}

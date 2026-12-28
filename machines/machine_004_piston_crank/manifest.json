@@ -1,0 +1,64 @@
+{
+  "family_id": "SC50",
+  "design_id": "SC50",
+  "version": "1.0",
+  "date": "2026-12-28",
+  "title": "Single-cylinder piston crank",
+  "language": "en",
+  "description": "An open in-line slider-crank with a fixed-axis flywheel and centred piston. Synthetic CAD, vision, kinematics and dynamics data.",
+  "entry_points": {
+    "readme": "README.md",
+    "report": "research/SC50-Research.pdf",
+    "sheets": "research/SC50-Part-Sheets.pdf",
+    "preview": "research/SC50-Preview.mp4",
+    "part_index": "parts.jsonl",
+    "machine": "machines/machine_004_piston_crank/machine_metadata.json",
+    "questions": "training/questions.jsonl",
+    "research": "research/sources.json",
+    "assembly": "machines/machine_004_piston_crank/assembly_full.step",
+    "cutaway": "machines/machine_004_piston_crank/SC50-Cutaway.glb"
+  },
+  "provenance": {
+    "geometry": "Original nominal design and CadQuery construction created for this dataset. Part dimensions are design choices. All images, labels and sample values are synthetic.",
+    "script": "tools/build_cad.py",
+    "sources": "Links and scope notes only. No external CAD, images or third-party papers in this package."
+  },
+  "counts": {
+    "part_types": 17,
+    "instances": 28,
+    "relationships": 44,
+    "ideal_joints": 4,
+    "step": 47,
+    "glb": 29,
+    "svg": 51,
+    "part_portraits": 17,
+    "assembly_views": 16,
+    "visible_annotations": 245,
+    "paired_points": 114688,
+    "pose_targets": 448,
+    "example_cases": 45,
+    "trajectory_samples": 1441,
+    "qa": 98,
+    "qa_with_images": 28,
+    "additional_analytic_linkages": 52,
+    "analytic_rows": 9360,
+    "source_links": 17
+  },
+  "units": {
+    "CAD_length": "mm",
+    "glTF_world_length": "m",
+    "physics": "SI except rpm and explicitly marked deg fields",
+    "phase_filenames": "deg",
+    "mask_id": "uint8",
+    "depth": "0.1 mm per uint16 unit"
+  },
+  "evaluation_group": "Keep all SC50 assets together. Separate auxiliary split in linkage_variants.csv by rod ratio. No real-device evaluation set.",
+  "limitations": [
+    "No physical tests or qualified operating limits",
+    "Nominal cylindrical threads and rigid rings",
+    "Ideal imposed angular motion",
+    "Sampled clearance checks",
+    "Unverified material selection and tolerances",
+    "Open mechanism without a gas cycle"
+  ]
+}

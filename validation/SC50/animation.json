@@ -1,0 +1,22 @@
+[
+  {
+    "file": "SC50-Motion.glb",
+    "blender": "4.3.2",
+    "frames_checked": 145,
+    "instances_per_frame": 28,
+    "max_position_error_mm": 2.4397364114747688e-05,
+    "max_rotation_matrix_entry_error": 2.980232238769531e-07,
+    "input_total_deg": 720.0,
+    "duration_s": 6
+  },
+  {
+    "file": "SC50-Cutaway.glb",
+    "blender": "4.3.2",
+    "frames_checked": 145,
+    "instances_per_frame": 28,
+    "max_position_error_mm": 2.4397364114747688e-05,
+    "max_rotation_matrix_entry_error": 2.980232238769531e-07,
+    "input_total_deg": 720.0,
+    "duration_s": 6
+  }
+]

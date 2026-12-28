@@ -1,0 +1,91 @@
+{
+  "part_ref": "p09_hand_crank",
+  "part_number": 9,
+  "name": "Hand crank",
+  "category": "control",
+  "role": "The grip and arm form one solid. The D-shaped bore transmits input torque.",
+  "material_ref": "al6061",
+  "dimensions_mm_unless_labelled": {
+    "throw": 34,
+    "arm": [
+      54,
+      20,
+      6
+    ],
+    "corner_radius": 9.5,
+    "D_bore_d": 10.1,
+    "flat_y": -4.06,
+    "grip_max_d": 13,
+    "grip_height": 27.5
+  },
+  "inspection": "Check grip runout and clearance over the output retainer.",
+  "appearance_srgb": "#9BAFBD",
+  "cad_size_xyz_mm": [
+    54.0,
+    20.0,
+    33.5
+  ],
+  "geometry_frame": "CAD bounding box midpoint, +Z up, mm. Coordinate dimensions refer to the functional axes in the assembled reference pose.",
+  "assets": {
+    "glb": "model.glb",
+    "step": "model.step",
+    "image": "iso.png"
+  },
+  "mesh_statistics": {
+    "vertices": 5076,
+    "triangles": 10152,
+    "volume_mm3": 8906.0977268,
+    "surface_area_mm2": 4057.417955,
+    "bounds_size_mm": [
+      54.0,
+      20.0,
+      33.5
+    ],
+    "min_triangle_area_mm2": 0.00014110437837189238,
+    "connected_shells": 1,
+    "watertight": true,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "winding_consistent": true,
+    "outward": true,
+    "unused_vertices": 0,
+    "duplicate_faces": 0,
+    "degenerate_faces": 0,
+    "cad_volume_mm3": 8906.515430439245,
+    "volume_error_percent": 0.0046899,
+    "max_size_error_mm": 0.0
+  },
+  "camera": {
+    "image": "iso.png",
+    "width_px": 1024,
+    "height_px": 1024,
+    "projection": "orthographic",
+    "frame_width_mm": 58.464039117097855,
+    "camera_position_mm": [
+      91.50194549560547,
+      -172.8370361328125,
+      145.46902465820312
+    ],
+    "target_mm": [
+      -2.6513912677764893,
+      5.008182048797607,
+      -6.222468852996826
+    ],
+    "camera_right": [
+      0.8837879300117493,
+      0.4678876996040344,
+      -0.0
+    ],
+    "camera_up": [
+      -0.2816449999809265,
+      0.5319961309432983,
+      0.7985337972640991
+    ],
+    "towards_camera": [
+      0.37362411618232727,
+      -0.7057344913482666,
+      0.6019499897956848
+    ],
+    "part_ref": "p09_hand_crank"
+  }
+}

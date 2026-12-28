@@ -1,0 +1,393 @@
+[
+  {
+    "instance_id": "p01_port_housing_01",
+    "valid_solid": true,
+    "volume_mm3": 126677.8078657,
+    "bbox_mm": [
+      [
+        -58.0,
+        -48.0,
+        -11.0400001
+      ],
+      [
+        58.0,
+        48.0,
+        11.0400001
+      ]
+    ]
+  },
+  {
+    "instance_id": "p02_front_flange_01",
+    "valid_solid": true,
+    "volume_mm3": 163754.7777882,
+    "bbox_mm": [
+      [
+        -77.0,
+        -40.0,
+        11.04
+      ],
+      [
+        77.0,
+        40.0,
+        35.04
+      ]
+    ]
+  },
+  {
+    "instance_id": "p03_rear_cover_01",
+    "valid_solid": true,
+    "volume_mm3": 153440.0865576,
+    "bbox_mm": [
+      [
+        -58.0,
+        -40.0,
+        -29.04
+      ],
+      [
+        58.0,
+        40.0,
+        -11.04
+      ]
+    ]
+  },
+  {
+    "instance_id": "p04_drive_rotor_01",
+    "valid_solid": true,
+    "volume_mm3": 31899.7163981,
+    "bbox_mm": [
+      [
+        -42.0000001,
+        -22.0000001,
+        -22.75
+      ],
+      [
+        2.0000001,
+        22.0000001,
+        56.0
+      ]
+    ]
+  },
+  {
+    "instance_id": "p05_idler_rotor_01",
+    "valid_solid": true,
+    "volume_mm3": 25517.7070337,
+    "bbox_mm": [
+      [
+        -1.8235316,
+        -21.8235316,
+        -22.75
+      ],
+      [
+        41.8235316,
+        21.8235316,
+        22.75
+      ]
+    ]
+  },
+  {
+    "instance_id": "p06_wear_plate_01",
+    "valid_solid": true,
+    "volume_mm3": 7349.706072,
+    "bbox_mm": [
+      [
+        -42.03,
+        -22.03,
+        8.04
+      ],
+      [
+        42.03,
+        22.03,
+        11.04
+      ]
+    ]
+  },
+  {
+    "instance_id": "p06_wear_plate_02",
+    "valid_solid": true,
+    "volume_mm3": 7349.706072,
+    "bbox_mm": [
+      [
+        -42.03,
+        -22.03,
+        -11.04
+      ],
+      [
+        42.03,
+        22.03,
+        -8.04
+      ]
+    ]
+  },
+  {
+    "instance_id": "p07_journal_bushing_01",
+    "valid_solid": true,
+    "volume_mm3": 2136.7705796,
+    "bbox_mm": [
+      [
+        -31.0,
+        -11.0,
+        11.04
+      ],
+      [
+        -9.0,
+        11.0,
+        23.04
+      ]
+    ]
+  },
+  {
+    "instance_id": "p07_journal_bushing_02",
+    "valid_solid": true,
+    "volume_mm3": 2136.7705796,
+    "bbox_mm": [
+      [
+        9.0,
+        -11.0,
+        11.04
+      ],
+      [
+        31.0,
+        11.0,
+        23.04
+      ]
+    ]
+  },
+  {
+    "instance_id": "p07_journal_bushing_03",
+    "valid_solid": true,
+    "volume_mm3": 2136.7705796,
+    "bbox_mm": [
+      [
+        -31.0,
+        -11.0,
+        -23.04
+      ],
+      [
+        -9.0,
+        11.0,
+        -11.04
+      ]
+    ]
+  },
+  {
+    "instance_id": "p07_journal_bushing_04",
+    "valid_solid": true,
+    "volume_mm3": 2136.7705796,
+    "bbox_mm": [
+      [
+        9.0,
+        -11.0,
+        -23.04
+      ],
+      [
+        31.0,
+        11.0,
+        -11.04
+      ]
+    ]
+  },
+  {
+    "instance_id": "p08_face_seal_01",
+    "valid_solid": true,
+    "volume_mm3": 553.0973355,
+    "bbox_mm": [
+      [
+        -47.5,
+        -27.5,
+        10.04
+      ],
+      [
+        47.5,
+        27.5,
+        11.04
+      ]
+    ]
+  },
+  {
+    "instance_id": "p08_face_seal_02",
+    "valid_solid": true,
+    "volume_mm3": 553.0973355,
+    "bbox_mm": [
+      [
+        -47.5,
+        -27.5,
+        -11.04
+      ],
+      [
+        47.5,
+        27.5,
+        -10.04
+      ]
+    ]
+  },
+  {
+    "instance_id": "p09_shaft_seal_01",
+    "valid_solid": true,
+    "volume_mm3": 1820.867102,
+    "bbox_mm": [
+      [
+        -33.0,
+        -13.0,
+        29.04
+      ],
+      [
+        -7.0,
+        13.0,
+        35.04
+      ]
+    ]
+  },
+  {
+    "instance_id": "p10_cover_screw_01",
+    "valid_solid": true,
+    "volume_mm3": 1809.1783693,
+    "bbox_mm": [
+      [
+        -53.0,
+        -36.0,
+        -20.96
+      ],
+      [
+        -43.0,
+        -26.0,
+        35.04
+      ]
+    ]
+  },
+  {
+    "instance_id": "p10_cover_screw_02",
+    "valid_solid": true,
+    "volume_mm3": 1809.1783693,
+    "bbox_mm": [
+      [
+        -5.0,
+        -38.0,
+        -20.96
+      ],
+      [
+        5.0,
+        -28.0,
+        35.04
+      ]
+    ]
+  },
+  {
+    "instance_id": "p10_cover_screw_03",
+    "valid_solid": true,
+    "volume_mm3": 1809.1783693,
+    "bbox_mm": [
+      [
+        43.0,
+        -36.0,
+        -20.96
+      ],
+      [
+        53.0,
+        -26.0,
+        35.04
+      ]
+    ]
+  },
+  {
+    "instance_id": "p10_cover_screw_04",
+    "valid_solid": true,
+    "volume_mm3": 1809.1783693,
+    "bbox_mm": [
+      [
+        43.0,
+        26.0,
+        -20.96
+      ],
+      [
+        53.0,
+        36.0,
+        35.04
+      ]
+    ]
+  },
+  {
+    "instance_id": "p10_cover_screw_05",
+    "valid_solid": true,
+    "volume_mm3": 1809.1783693,
+    "bbox_mm": [
+      [
+        -5.0,
+        28.0,
+        -20.96
+      ],
+      [
+        5.0,
+        38.0,
+        35.04
+      ]
+    ]
+  },
+  {
+    "instance_id": "p10_cover_screw_06",
+    "valid_solid": true,
+    "volume_mm3": 1809.1783693,
+    "bbox_mm": [
+      [
+        -53.0,
+        26.0,
+        -20.96
+      ],
+      [
+        -43.0,
+        36.0,
+        35.04
+      ]
+    ]
+  },
+  {
+    "instance_id": "p11_locating_pin_01",
+    "valid_solid": true,
+    "volume_mm3": 628.3185307,
+    "bbox_mm": [
+      [
+        -53.5,
+        -2.5,
+        -16.0
+      ],
+      [
+        -48.5,
+        2.5,
+        16.0
+      ]
+    ]
+  },
+  {
+    "instance_id": "p11_locating_pin_02",
+    "valid_solid": true,
+    "volume_mm3": 628.3185307,
+    "bbox_mm": [
+      [
+        48.5,
+        -2.5,
+        -16.0
+      ],
+      [
+        53.5,
+        2.5,
+        16.0
+      ]
+    ]
+  },
+  {
+    "instance_id": "p12_parallel_key_01",
+    "valid_solid": true,
+    "volume_mm3": 648.0,
+    "bbox_mm": [
+      [
+        -23.0,
+        -11.0,
+        37.0
+      ],
+      [
+        -17.0,
+        -5.0,
+        55.0
+      ]
+    ]
+  }
+]

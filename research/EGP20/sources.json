@@ -1,0 +1,86 @@
+[
+  {
+    "source_id": "S01",
+    "publication": "Liquiflo",
+    "title": "Gear Pump Basics",
+    "scope": "External gear pump operation and viscosity-dependent slip, p. 1.",
+    "url": "https://liquiflo.com/v2/files/pdf/Gear_Pump_Basics.pdf"
+  },
+  {
+    "source_id": "S02",
+    "publication": "KRACHT",
+    "title": "KP 1–5 high pressure gear pumps",
+    "scope": "Gear set construction, cast iron and aluminium housings, bearings and compensation.",
+    "url": "https://www.kracht-media.eu/wp-content/uploads/KP1-5-US-03-2026.pdf"
+  },
+  {
+    "source_id": "S03",
+    "publication": "SDP/SI",
+    "title": "Elements of Metric Gear Technology",
+    "scope": "Standard full-depth tooth proportions, pitch, base pitch and contact ratio.",
+    "url": "https://www.sdp-si.com/D815/D815-Technical-Section.pdf#page=18"
+  },
+  {
+    "source_id": "S04",
+    "publication": "Energies 15, 3451 (2022)",
+    "title": "New Method to Determine the Dynamic Fluid Flow Rate at the Gear Pump Outlet",
+    "scope": "Equation 1 motivates the radius and base-pitch terms. The coefficient is assumed here.",
+    "url": "https://doi.org/10.3390/en15093451"
+  },
+  {
+    "source_id": "S05",
+    "publication": "NPTEL",
+    "title": "Module 1, Lecture 7 · Gear pumps",
+    "scope": "Outside and inside diameter annulus approximation, p. 7.",
+    "url": "https://archive.nptel.ac.in/content/storage2/courses/112106175/Module%201/Lecture%207.pdf#page=7"
+  },
+  {
+    "source_id": "S06",
+    "publication": "Danfoss",
+    "title": "Gear Pumps Group 2 · Technical Information",
+    "scope": "Pump components and nominal flow, input torque and power relations, p. 17.",
+    "url": "https://hydraulicsonline.com/wp-content/uploads/2020/03/Danfoss-Group-2-Gear-Pumps.pdf#page=17"
+  },
+  {
+    "source_id": "S07",
+    "publication": "Applied Sciences 14, 4299 (2024)",
+    "title": "Advanced 2D Computational Fluid Dynamics Model of an External Gear Pump Considering Relief Grooves",
+    "scope": "Trapped fluid, pressure communication and sensitivity to relief geometry.",
+    "url": "https://doi.org/10.3390/app14104299"
+  },
+  {
+    "source_id": "S08",
+    "publication": "Fluids 8, 251 (2023)",
+    "title": "Simulation and Experimental Activity for the Evaluation of the Filling Capability in External Gear Pumps",
+    "scope": "Inlet conditions, rotational speed and incomplete filling.",
+    "url": "https://doi.org/10.3390/fluids8090251"
+  },
+  {
+    "source_id": "S09",
+    "publication": "Energies 14, 342 (2021)",
+    "title": "Evaluation of Tooth Space Pressure and Incomplete Filling in External Gear Pumps by Means of Three-Dimensional CFD Simulations",
+    "scope": "Integral rotors, journal supports, thrust plates and internal passages.",
+    "url": "https://doi.org/10.3390/en14020342"
+  },
+  {
+    "source_id": "S10",
+    "publication": "SKF",
+    "title": "Wrapped bronze bushing PRM 10010550",
+    "scope": "Rotating motion and radial support. Reference for bearing material selection only.",
+    "url": "https://www.skf.com/group/products/plain-bearings/bushings-thrust-washers-strips/bushings/productid-PRM%2010010550"
+  },
+  {
+    "source_id": "S11",
+    "publication": "Parker Prädifa",
+    "title": "Sealing washers · Materials and selection aids",
+    "scope": "Nitrile rubber behaviour in mineral oil. Check each formulation and fluid separately.",
+    "url": "https://www.parker.com/content/dam/Parker-com/Literature/Praedifa/Catalogs/Catalog_CompSealingWashers_PTD3358-EN.pdf#page=8"
+  },
+  {
+    "source_id": "S12",
+    "publication": "Michael Smith Engineers",
+    "title": "Useful information on external gear pumps",
+    "scope": "Abrasive wear, close clearances and the four-bearing arrangement.",
+    "url": "https://www.michael-smith-engineers.co.uk/resources/useful-info/external-gear-pumps"
+  }
+]

@@ -1,0 +1,58 @@
+{
+  "family_id": "GD04",
+  "design_id": "GD04-R2",
+  "version": "2.0",
+  "date": "2026-12-28",
+  "title": "Four-slot external Geneva drive",
+  "language": "en",
+  "description": "Synthetic single-machine CAD, vision and kinematic reasoning sample.",
+  "entry_points": {
+    "readme": "README.md",
+    "report": "research/GD04-Research.pdf",
+    "part_index": "parts.jsonl",
+    "machine": "machines/machine_003_geneva_drive/machine_metadata.json",
+    "questions": "training/questions.jsonl",
+    "research": "research/sources.json"
+  },
+  "provenance": {
+    "reference": "GD04-Training.zip",
+    "reference_source": "User-provided design context, indexing geometry and original dimensions",
+    "reference_sha256": "939d02d4f76f8dd4df27573583c1192d291982aa9c1361cd4ce1ec4a7aff9ace",
+    "geometry": "New CadQuery solids. Four slots, 40 mm pin orbit and nominal shaft spacing retained. All renders and labels regenerated.",
+    "script": "tools/build_cad.py",
+    "sources": "Bibliographic links and scopes only. No external CAD, images or third-party papers in this package."
+  },
+  "counts": {
+    "part_types": 14,
+    "instances": 21,
+    "relationships": 36,
+    "step": 36,
+    "glb": 23,
+    "part_portraits": 14,
+    "assembly_views": 12,
+    "visible_annotations": 180,
+    "paired_points": 86016,
+    "pose_targets": 252,
+    "example_cases": 45,
+    "trajectory_samples": 2881,
+    "qa": 67,
+    "qa_with_images": 22
+  },
+  "units": {
+    "CAD_length": "mm",
+    "glTF_world_length": "m",
+    "physics": "SI",
+    "trajectory_angles": "rad",
+    "phase_filenames": "deg",
+    "mask_id": "uint8",
+    "depth": "0.1 mm per uint16 unit"
+  },
+  "evaluation_group": "All GD04 versions together. No independent real-device test set.",
+  "limitations": [
+    "No physical tests or qualified operating limits",
+    "Nominal cylindrical threads",
+    "Ideal imposed angular law",
+    "Selected pair and pose clearance sampling",
+    "Unverified material selection and tolerances"
+  ]
+}

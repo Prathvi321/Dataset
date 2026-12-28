@@ -1,0 +1,10 @@
+{
+  "cases": 45,
+  "samples_per_cycle": 1441,
+  "reference": "C23",
+  "max_abs_dK_dtheta_error_Nm": 1.0913929482381235e-11,
+  "max_abs_velocity_error_m_s": 7.363021303774531e-11,
+  "max_abs_acceleration_error_m_s2": 1.6039933825595654e-09,
+  "max_abs_work_error_J": 1.8691096716594302e-05,
+  "check": "Central differences with step 1e-5 rad in C23. Trapezoid check over all 45 runs for full-cycle drive work and downstroke axial work."
+}

@@ -1,0 +1,91 @@
+{
+  "part_ref": "p11_moving_jaw_and_slide",
+  "part_number": 11,
+  "name": "Moving jaw and slide",
+  "category": "slider",
+  "role": "Translates along the guide and supports the moving jaw plate.",
+  "units": "mm",
+  "dimensions": {
+    "slide_length": 240,
+    "slide_width": 56,
+    "slide_height": 48,
+    "slot_width": 36,
+    "wall": 6,
+    "nose_bore_diameter": 20.4,
+    "nose_wall": 16
+  },
+  "geometry_frame": "local XYZ, +Z up, CAD bounding box midpoint at origin",
+  "cad_size_xyz_mm": [
+    240.0,
+    100.0,
+    98.0
+  ],
+  "appearance": {
+    "finish": "Teal enamel",
+    "srgb": "#1F8386",
+    "metallic_factor": 0.25,
+    "roughness_factor": 0.36
+  },
+  "assets": {
+    "glb": "model.glb",
+    "step": "model.step",
+    "image": "iso.png"
+  },
+  "mesh_statistics": {
+    "vertices": 1838,
+    "triangles": 3676,
+    "volume_mm3": 427611.1381076,
+    "surface_area_mm2": 97013.513065,
+    "bounds_size_mm": [
+      240.0,
+      100.0,
+      98.0
+    ],
+    "min_triangle_area_mm2": 4.1156745282933116e-05,
+    "connected_shells": 1,
+    "watertight": true,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "winding_consistent": true,
+    "outward": true,
+    "unused_vertices": 0,
+    "duplicate_faces": 0,
+    "degenerate_faces": 0,
+    "cad_volume_mm3": 427610.697856,
+    "volume_error_percent": 0.000103,
+    "max_size_error_mm": 0.0
+  },
+  "camera": {
+    "image": "iso.png",
+    "width_px": 1024,
+    "height_px": 1024,
+    "projection": "orthographic",
+    "frame_width_mm": 277.566522359848,
+    "camera_position_mm": [
+      -641.9427490234375,
+      -877.6226806640625,
+      474.7478942871094
+    ],
+    "target_mm": [
+      11.19826602935791,
+      4.117659568786621,
+      -2.045062780380249
+    ],
+    "camera_right": [
+      0.8035571575164795,
+      -0.5952274799346924,
+      0.0
+    ],
+    "camera_up": [
+      0.23721040785312653,
+      0.3202340602874756,
+      0.9171594381332397
+    ],
+    "towards_camera": [
+      -0.5459185838699341,
+      -0.7369900941848755,
+      0.3985205888748169
+    ],
+    "part_ref": "p11_moving_jaw_and_slide"
+  }
+}

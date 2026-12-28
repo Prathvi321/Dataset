@@ -1,0 +1,86 @@
+{
+  "part_ref": "p02_flanged_bushing",
+  "part_number": 2,
+  "name": "Flanged bushing",
+  "category": "journal",
+  "role": "Locates the shaft radially and provides a replaceable thrust face.",
+  "material_ref": "bronze954",
+  "dimensions_mm_unless_labelled": {
+    "length": 14,
+    "barrel_d": 16,
+    "barrel_height": 12,
+    "bore_d": 10.08,
+    "flange_d": 22,
+    "flange_thickness": 2
+  },
+  "inspection": "Verify bore diameter after installation and the lubricated fit.",
+  "appearance_srgb": "#D6A26B",
+  "cad_size_xyz_mm": [
+    22.0,
+    22.0,
+    14.0
+  ],
+  "geometry_frame": "CAD bounding box midpoint, +Z up, mm. Coordinate dimensions refer to the functional axes in the assembled reference pose.",
+  "assets": {
+    "glb": "model.glb",
+    "step": "model.step",
+    "image": "iso.png"
+  },
+  "mesh_statistics": {
+    "vertices": 1680,
+    "triangles": 3360,
+    "volume_mm3": 2055.6153463,
+    "surface_area_mm2": 1785.344619,
+    "bounds_size_mm": [
+      22.0,
+      22.0,
+      14.0
+    ],
+    "min_triangle_area_mm2": 0.16736971921386612,
+    "connected_shells": 1,
+    "watertight": true,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "winding_consistent": true,
+    "outward": true,
+    "unused_vertices": 0,
+    "duplicate_faces": 0,
+    "degenerate_faces": 0,
+    "cad_volume_mm3": 2055.787860833758,
+    "volume_error_percent": 0.0083917,
+    "max_size_error_mm": 0.0
+  },
+  "camera": {
+    "image": "iso.png",
+    "width_px": 1024,
+    "height_px": 1024,
+    "projection": "orthographic",
+    "frame_width_mm": 25.977572426199913,
+    "camera_position_mm": [
+      45.594146728515625,
+      -85.48902893066406,
+      69.45004272460938
+    ],
+    "target_mm": [
+      0.23637977242469788,
+      -0.44321122765541077,
+      1.4133855104446411
+    ],
+    "camera_right": [
+      0.8823529481887817,
+      0.47058823704719543,
+      -0.0
+    ],
+    "camera_up": [
+      -0.27138033509254456,
+      0.5088381171226501,
+      0.8169679045677185
+    ],
+    "towards_camera": [
+      0.38445547223091125,
+      -0.7208539843559265,
+      0.5766832232475281
+    ],
+    "part_ref": "p02_flanged_bushing"
+  }
+}

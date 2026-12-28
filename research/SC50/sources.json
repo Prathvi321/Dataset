@@ -1,0 +1,121 @@
+[
+  {
+    "source_id": "S01",
+    "publisher": "NASA · Nancy Hall",
+    "title": "Bore and Stroke",
+    "scope": "Geometric stroke, bore, swept volume and rotation per reciprocation.",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/bore-and-stroke/"
+  },
+  {
+    "source_id": "S02",
+    "publisher": "NASA · Aeronautics",
+    "title": "Power Train",
+    "scope": "Piston, connecting rod, crankshaft and energy transfer in a historical example.",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/power-train/"
+  },
+  {
+    "source_id": "S03",
+    "publisher": "P. Bighal · Chalmers University of Technology",
+    "title": "High Efficiency Heavy Duty Truck Engine, 2012 · slider-crank kinematics",
+    "scope": "In-line geometry and the position derivatives. SC50 uses its own axes and dimensions.",
+    "url": "https://publications.lib.chalmers.se/records/fulltext/163245.pdf#page=14"
+  },
+  {
+    "source_id": "S04",
+    "publisher": "MIT OpenCourseWare · 2.003J",
+    "title": "Dynamics and Control I · problem set 6, slider-crank",
+    "scope": "Virtual displacement and generalized force for a slider-crank coordinate.",
+    "url": "https://ocw.mit.edu/courses/2-003j-dynamics-and-control-i-spring-2007/bfbe630c6300560f1a37fc89da120515_problemset6.pdf#page=2"
+  },
+  {
+    "source_id": "S05",
+    "publisher": "MS Motorservice",
+    "title": "Seizure in the piston pin bosses",
+    "scope": "Damage mechanisms that motivate inspection of the pin, boss, alignment and oil film.",
+    "url": "https://www.ms-motorservice.com/sg/en/technipedia/seizure-in-the-piston-pin-bosses-1450"
+  },
+  {
+    "source_id": "S06",
+    "publisher": "MIT OpenCourseWare · 8.01SC",
+    "title": "10.4 Review of rotational kinematics",
+    "scope": "Definitions of angular velocity and angular acceleration.",
+    "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-3-circular-motion/10-4-review-of-rotational-kinematics/"
+  },
+  {
+    "source_id": "S07",
+    "publisher": "MIT OpenCourseWare · 2.003SC",
+    "title": "Angular momentum and rotating masses",
+    "scope": "Moment of inertia, rotation about an axis and torque.",
+    "url": "https://ocw.mit.edu/courses/2-003sc-engineering-dynamics-fall-2011/pages/angular-momentum-and-rotating-masses/"
+  },
+  {
+    "source_id": "S08",
+    "publisher": "Clinton Aluminum",
+    "title": "Aluminum 6061-T6 and 6061-T651",
+    "scope": "Typical density and tensile yield strength for the frame, barrel and piston.",
+    "url": "https://www.clintonaluminum.com/wp-content/uploads/2014/08/Grade-6061-T6-T651-Text-Data1.pdf"
+  },
+  {
+    "source_id": "S09",
+    "publisher": "True Precision Machining",
+    "title": "AISI 4140 Cr-Mo alloy steel",
+    "scope": "Example heat treatment and indicative steel properties. Actual lots vary.",
+    "url": "https://www.trueprecisionmachining.com/engineering/datasheets/steel-4140/"
+  },
+  {
+    "source_id": "S10",
+    "publisher": "Bronze Bearings Inc.",
+    "title": "UNS C95400 · Cast aluminium bronze",
+    "scope": "Alloy identity and density at room temperature.",
+    "url": "https://www.bronzebearingsinc.com/alloy-c95400/"
+  },
+  {
+    "source_id": "S11",
+    "publisher": "Thyssenkrupp Materials",
+    "title": "Copper and alloys guide · C95400 aluminium bronze",
+    "scope": "Specific gravity and 0.5% extension strength for centrifugal cast material.",
+    "url": "https://ucpcdn.thyssenkrupp.com/_legacy/UCPthyssenkruppBAMXNA/assets.files/tkmna_com/products/collateral/copper-and-alloys-guide.pdf#page=70"
+  },
+  {
+    "source_id": "S12",
+    "publisher": "SKF",
+    "title": "Bronze bushing lubrication",
+    "scope": "Sliding interfaces, lubricant selection, corrosion and wear.",
+    "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680090e01/pdf_preview_medium/0901d19680090e01_pdf_preview_medium.pdf#page=5"
+  },
+  {
+    "source_id": "S13",
+    "publisher": "SKF",
+    "title": "Bushing data · solid bronze product family",
+    "scope": "Illustrates why a friction value requires a specified material pair and lubrication condition.",
+    "url": "https://www.skf.com/caribbean/products/plain-bearings/bushings-thrust-washers-strips/bushings/bushing-data"
+  },
+  {
+    "source_id": "S14",
+    "publisher": "Khronos Group",
+    "title": "glTF 2.0 specification",
+    "scope": "Coordinate system, scene transforms, units and quaternion animation.",
+    "url": "https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html"
+  },
+  {
+    "source_id": "S15",
+    "publisher": "MS Motorservice",
+    "title": "Piston Rings for Combustion Engines",
+    "scope": "Production ring functions and installation considerations beyond the two rigid markers.",
+    "url": "https://www.ms-motorservice.com/MediaAssets/piston-rings-for-combustion-engines_53094.pdf"
+  },
+  {
+    "source_id": "S16",
+    "publisher": "MS Motorservice",
+    "title": "Piston damage and causes",
+    "scope": "General failure categories for inspection hypotheses. No SC50 failure history exists.",
+    "url": "https://www.ms-motorservice.com/int/en/technipedia/piston-damage-and-causes-233"
+  },
+  {
+    "source_id": "S17",
+    "publisher": "MIT OpenCourseWare · 2.003SC",
+    "title": "Engineering Dynamics",
+    "scope": "Planar rigid-body dynamics, kinetic energy and virtual work principles.",
+    "url": "https://ocw.mit.edu/courses/2-003sc-engineering-dynamics-fall-2011/"
+  }
+]

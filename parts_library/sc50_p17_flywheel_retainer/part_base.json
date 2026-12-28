@@ -1,0 +1,91 @@
+{
+  "part_ref": "p17_flywheel_retainer",
+  "part_number": 17,
+  "name": "Flywheel retainer",
+  "category": "fastener",
+  "role": "Captures the wheel from the rear with a broad integral flange.",
+  "material_ref": "steel4140",
+  "dimensions_mm_unless_labelled": {
+    "stem": "M6 nominal",
+    "length_under_flange": 16,
+    "flange_d": 22,
+    "flange_t": 3,
+    "head_d": 12,
+    "head_height_above_flange": 4,
+    "socket_AF": 5,
+    "socket_depth": 4.3
+  },
+  "inspection": "Verify overlap and axial stack. No bolt preload is assumed.",
+  "appearance_srgb": "#B3BFC7",
+  "cad_size_xyz_mm": [
+    22.0,
+    23.0,
+    22.0
+  ],
+  "geometry_frame": "CAD bounding box midpoint, +Z up, mm. Coordinate dimensions refer to the functional axes in the assembled reference pose.",
+  "assets": {
+    "glb": "model.glb",
+    "step": "model.step",
+    "image": "iso.png",
+    "front": "front.svg",
+    "top": "top.svg",
+    "right": "right.svg"
+  },
+  "mesh_statistics": {
+    "vertices": 1692,
+    "triangles": 3380,
+    "volume_mm3": 1951.9074405,
+    "surface_area_mm2": 1494.400423,
+    "bounds_size_mm": [
+      22.0,
+      23.0,
+      22.0
+    ],
+    "min_triangle_area_mm2": 5.083380498760448e-05,
+    "connected_shells": 1,
+    "watertight": true,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "winding_consistent": true,
+    "outward": true,
+    "unused_vertices": 0,
+    "duplicate_faces": 0,
+    "degenerate_faces": 0,
+    "cad_volume_mm3": 1952.0790865801848,
+    "volume_error_percent": 0.008793,
+    "max_size_error_mm": 0.0
+  },
+  "camera": {
+    "image": "iso.png",
+    "width_px": 1024,
+    "height_px": 1024,
+    "projection": "orthographic",
+    "frame_width_mm": 25.116169825196266,
+    "camera_position_mm": [
+      53.512596130371094,
+      -87.18296813964844,
+      56.32097244262695
+    ],
+    "target_mm": [
+      1.0957735776901245,
+      2.996518850326538,
+      1.649653673171997
+    ],
+    "camera_right": [
+      0.8645617961883545,
+      0.5025265216827393,
+      -0.0
+    ],
+    "camera_up": [
+      -0.23329144716262817,
+      0.4013616442680359,
+      0.8857109546661377
+    ],
+    "towards_camera": [
+      0.4450932741165161,
+      -0.7657518982887268,
+      0.4642370939254761
+    ],
+    "part_ref": "p17_flywheel_retainer"
+  }
+}

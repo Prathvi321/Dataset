@@ -1,0 +1,1096 @@
+{
+  "views": [
+    {
+      "image": "renders/assembled_iso.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 237.87295818328857,
+      "camera_position_mm": [
+        434.6550598144531,
+        -877.0512084960938,
+        417.0250244140625
+      ],
+      "target_mm": [
+        -5.140213489532471,
+        20.490224838256836,
+        17.619121551513672
+      ],
+      "camera_right": [
+        0.897990345954895,
+        0.4400152862071991,
+        -0.0
+      ],
+      "camera_up": [
+        -0.16327865421772003,
+        0.3332217335700989,
+        0.928602933883667
+      ],
+      "towards_camera": [
+        0.4085994362831116,
+        -0.833876371383667,
+        0.37107497453689575
+      ],
+      "source": "assembly_full.glb",
+      "driver_deg": 0,
+      "cylinder_geometry": "complete",
+      "instance_mask": "masks/assembled_iso.png",
+      "depth": "depth/assembled_iso.png",
+      "silhouette_iou": 0.9998153422744772,
+      "visible_pixels": {
+        "p01_bearing_frame_01": 115463,
+        "p02_support_column_01": 19316,
+        "p02_support_column_02": 19616,
+        "p02_support_column_03": 14927,
+        "p02_support_column_04": 18744,
+        "p03_finned_cylinder_01": 146993,
+        "p04_main_bushing_01": 56,
+        "p05_crankshaft_01": 37225,
+        "p06_flywheel_01": 1949,
+        "p07_connecting_rod_01": 2174,
+        "p08_crankpin_01": 5148,
+        "p09_big_end_bush_01": 0,
+        "p10_small_end_bush_01": 0,
+        "p11_piston_01": 8391,
+        "p12_wrist_pin_01": 0,
+        "p13_pin_clip_01": 0,
+        "p13_pin_clip_02": 0,
+        "p14_upper_ring_01": 0,
+        "p15_lower_ring_01": 0,
+        "p16_column_screw_01": 1565,
+        "p16_column_screw_02": 1572,
+        "p16_column_screw_03": 564,
+        "p16_column_screw_04": 1572,
+        "p16_column_screw_05": 0,
+        "p16_column_screw_06": 0,
+        "p16_column_screw_07": 0,
+        "p16_column_screw_08": 0,
+        "p17_flywheel_retainer_01": 0
+      }
+    },
+    {
+      "image": "renders/top.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 137.0200216770172,
+      "camera_position_mm": [
+        0.0,
+        9.999994277954102,
+        983.000244140625
+      ],
+      "target_mm": [
+        0.0,
+        9.999994277954102,
+        33.000003814697266
+      ],
+      "camera_right": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "camera_up": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "towards_camera": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "source": "assembly_full.glb",
+      "driver_deg": 0,
+      "cylinder_geometry": "complete",
+      "instance_mask": "masks/top.png",
+      "depth": "depth/top.png",
+      "silhouette_iou": 0.9999576067945407,
+      "visible_pixels": {
+        "p01_bearing_frame_01": 336982,
+        "p02_support_column_01": 0,
+        "p02_support_column_02": 0,
+        "p02_support_column_03": 0,
+        "p02_support_column_04": 0,
+        "p03_finned_cylinder_01": 294954,
+        "p04_main_bushing_01": 2,
+        "p05_crankshaft_01": 172,
+        "p06_flywheel_01": 60210,
+        "p07_connecting_rod_01": 0,
+        "p08_crankpin_01": 0,
+        "p09_big_end_bush_01": 0,
+        "p10_small_end_bush_01": 0,
+        "p11_piston_01": 108956,
+        "p12_wrist_pin_01": 0,
+        "p13_pin_clip_01": 0,
+        "p13_pin_clip_02": 0,
+        "p14_upper_ring_01": 439,
+        "p15_lower_ring_01": 11,
+        "p16_column_screw_01": 4388,
+        "p16_column_screw_02": 4388,
+        "p16_column_screw_03": 4387,
+        "p16_column_screw_04": 4387,
+        "p16_column_screw_05": 0,
+        "p16_column_screw_06": 0,
+        "p16_column_screw_07": 0,
+        "p16_column_screw_08": 0,
+        "p17_flywheel_retainer_01": 6308
+      }
+    },
+    {
+      "image": "renders/front.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 209.9500447511673,
+      "camera_position_mm": [
+        0.0,
+        -940.000244140625,
+        33.000003814697266
+      ],
+      "target_mm": [
+        0.0,
+        9.999994277954102,
+        33.000003814697266
+      ],
+      "camera_right": [
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "camera_up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "towards_camera": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "source": "assembly_full.glb",
+      "driver_deg": 0,
+      "cylinder_geometry": "complete",
+      "instance_mask": "masks/front.png",
+      "depth": "depth/front.png",
+      "silhouette_iou": 0.9986118149374104,
+      "visible_pixels": {
+        "p01_bearing_frame_01": 71288,
+        "p02_support_column_01": 28152,
+        "p02_support_column_02": 28152,
+        "p02_support_column_03": 0,
+        "p02_support_column_04": 0,
+        "p03_finned_cylinder_01": 142862,
+        "p04_main_bushing_01": 0,
+        "p05_crankshaft_01": 68386,
+        "p06_flywheel_01": 15218,
+        "p07_connecting_rod_01": 6894,
+        "p08_crankpin_01": 6738,
+        "p09_big_end_bush_01": 0,
+        "p10_small_end_bush_01": 0,
+        "p11_piston_01": 0,
+        "p12_wrist_pin_01": 0,
+        "p13_pin_clip_01": 0,
+        "p13_pin_clip_02": 0,
+        "p14_upper_ring_01": 0,
+        "p15_lower_ring_01": 0,
+        "p16_column_screw_01": 1421,
+        "p16_column_screw_02": 1421,
+        "p16_column_screw_03": 0,
+        "p16_column_screw_04": 0,
+        "p16_column_screw_05": 0,
+        "p16_column_screw_06": 0,
+        "p16_column_screw_07": 0,
+        "p16_column_screw_08": 0,
+        "p17_flywheel_retainer_01": 0
+      }
+    },
+    {
+      "image": "renders/end.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 209.9500447511673,
+      "camera_position_mm": [
+        950.000244140625,
+        9.999994277954102,
+        33.000003814697266
+      ],
+      "target_mm": [
+        0.0,
+        9.999994277954102,
+        33.000003814697266
+      ],
+      "camera_right": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "camera_up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "towards_camera": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "source": "assembly_full.glb",
+      "driver_deg": 0,
+      "cylinder_geometry": "complete",
+      "instance_mask": "masks/end.png",
+      "depth": "depth/end.png",
+      "silhouette_iou": 0.999404090223276,
+      "visible_pixels": {
+        "p01_bearing_frame_01": 78435,
+        "p02_support_column_01": 0,
+        "p02_support_column_02": 28566,
+        "p02_support_column_03": 0,
+        "p02_support_column_04": 28152,
+        "p03_finned_cylinder_01": 129826,
+        "p04_main_bushing_01": 0,
+        "p05_crankshaft_01": 8368,
+        "p06_flywheel_01": 25420,
+        "p07_connecting_rod_01": 8307,
+        "p08_crankpin_01": 2738,
+        "p09_big_end_bush_01": 0,
+        "p10_small_end_bush_01": 0,
+        "p11_piston_01": 0,
+        "p12_wrist_pin_01": 0,
+        "p13_pin_clip_01": 0,
+        "p13_pin_clip_02": 0,
+        "p14_upper_ring_01": 0,
+        "p15_lower_ring_01": 0,
+        "p16_column_screw_01": 0,
+        "p16_column_screw_02": 1421,
+        "p16_column_screw_03": 0,
+        "p16_column_screw_04": 1392,
+        "p16_column_screw_05": 0,
+        "p16_column_screw_06": 0,
+        "p16_column_screw_07": 0,
+        "p16_column_screw_08": 0,
+        "p17_flywheel_retainer_01": 2672
+      }
+    },
+    {
+      "image": "renders/rear.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 235.929474234581,
+      "camera_position_mm": [
+        -335.5513916015625,
+        968.7182006835938,
+        284.63232421875
+      ],
+      "target_mm": [
+        6.448988914489746,
+        -8.425688743591309,
+        24.06060028076172
+      ],
+      "camera_right": [
+        -0.9438583850860596,
+        -0.33035042881965637,
+        0.0
+      ],
+      "camera_up": [
+        0.08063288033008575,
+        -0.23037965595722198,
+        0.9697544574737549
+      ],
+      "towards_camera": [
+        -0.3203587830066681,
+        0.915310800075531,
+        0.24408286809921265
+      ],
+      "source": "assembly_full.glb",
+      "driver_deg": 0,
+      "cylinder_geometry": "complete",
+      "instance_mask": "masks/rear.png",
+      "depth": "depth/rear.png",
+      "silhouette_iou": 0.9996380644092421,
+      "visible_pixels": {
+        "p01_bearing_frame_01": 94692,
+        "p02_support_column_01": 18038,
+        "p02_support_column_02": 3359,
+        "p02_support_column_03": 21282,
+        "p02_support_column_04": 12208,
+        "p03_finned_cylinder_01": 142808,
+        "p04_main_bushing_01": 0,
+        "p05_crankshaft_01": 13681,
+        "p06_flywheel_01": 69643,
+        "p07_connecting_rod_01": 42,
+        "p08_crankpin_01": 0,
+        "p09_big_end_bush_01": 0,
+        "p10_small_end_bush_01": 0,
+        "p11_piston_01": 3750,
+        "p12_wrist_pin_01": 0,
+        "p13_pin_clip_01": 0,
+        "p13_pin_clip_02": 0,
+        "p14_upper_ring_01": 0,
+        "p15_lower_ring_01": 0,
+        "p16_column_screw_01": 1474,
+        "p16_column_screw_02": 1271,
+        "p16_column_screw_03": 1452,
+        "p16_column_screw_04": 1448,
+        "p16_column_screw_05": 0,
+        "p16_column_screw_06": 0,
+        "p16_column_screw_07": 0,
+        "p16_column_screw_08": 0,
+        "p17_flywheel_retainer_01": 7052
+      }
+    },
+    {
+      "image": "renders/underside.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 239.67832326889038,
+      "camera_position_mm": [
+        337.7038879394531,
+        -604.0071411132812,
+        -817.7215576171875
+      ],
+      "target_mm": [
+        0.28128841519355774,
+        9.488560676574707,
+        10.497637748718262
+      ],
+      "camera_right": [
+        0.8762158751487732,
+        0.4819187521934509,
+        -0.0
+      ],
+      "camera_up": [
+        0.36802950501441956,
+        -0.6691445112228394,
+        0.6456004977226257
+      ],
+      "towards_camera": [
+        0.3111270070075989,
+        -0.5656854510307312,
+        -0.7636753916740417
+      ],
+      "source": "assembly_full.glb",
+      "driver_deg": 0,
+      "cylinder_geometry": "complete",
+      "instance_mask": "masks/underside.png",
+      "depth": "depth/underside.png",
+      "silhouette_iou": 0.9998583605230543,
+      "visible_pixels": {
+        "p01_bearing_frame_01": 237211,
+        "p02_support_column_01": 7772,
+        "p02_support_column_02": 9462,
+        "p02_support_column_03": 0,
+        "p02_support_column_04": 9071,
+        "p03_finned_cylinder_01": 116459,
+        "p04_main_bushing_01": 0,
+        "p05_crankshaft_01": 0,
+        "p06_flywheel_01": 0,
+        "p07_connecting_rod_01": 5808,
+        "p08_crankpin_01": 3580,
+        "p09_big_end_bush_01": 0,
+        "p10_small_end_bush_01": 0,
+        "p11_piston_01": 1529,
+        "p12_wrist_pin_01": 0,
+        "p13_pin_clip_01": 0,
+        "p13_pin_clip_02": 0,
+        "p14_upper_ring_01": 0,
+        "p15_lower_ring_01": 0,
+        "p16_column_screw_01": 0,
+        "p16_column_screw_02": 0,
+        "p16_column_screw_03": 0,
+        "p16_column_screw_04": 0,
+        "p16_column_screw_05": 1106,
+        "p16_column_screw_06": 1117,
+        "p16_column_screw_07": 1116,
+        "p16_column_screw_08": 1115,
+        "p17_flywheel_retainer_01": 0
+      }
+    },
+    {
+      "image": "renders/exploded_view.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 439.694344997406,
+      "camera_position_mm": [
+        219.25408935546875,
+        -1866.00048828125,
+        637.7415771484375
+      ],
+      "target_mm": [
+        -6.66456937789917,
+        16.65492057800293,
+        35.29182052612305
+      ],
+      "camera_right": [
+        0.9928768873214722,
+        0.1191452294588089,
+        -0.0
+      ],
+      "camera_up": [
+        -0.03607770428061485,
+        0.3006475269794464,
+        0.9530526995658875
+      ],
+      "towards_camera": [
+        0.11355166882276535,
+        -0.9462639093399048,
+        0.30280444025993347
+      ],
+      "source": "assembly_exploded.glb",
+      "driver_deg": null,
+      "cylinder_geometry": "complete",
+      "instance_mask": "masks/exploded_view.png",
+      "depth": "depth/exploded_view.png",
+      "silhouette_iou": 0.9985508314297644,
+      "visible_pixels": {
+        "p01_bearing_frame_01": 49677,
+        "p02_support_column_01": 6290,
+        "p02_support_column_02": 6481,
+        "p02_support_column_03": 6485,
+        "p02_support_column_04": 6287,
+        "p03_finned_cylinder_01": 45198,
+        "p04_main_bushing_01": 3810,
+        "p05_crankshaft_01": 19218,
+        "p06_flywheel_01": 21672,
+        "p07_connecting_rod_01": 6922,
+        "p08_crankpin_01": 1701,
+        "p09_big_end_bush_01": 1033,
+        "p10_small_end_bush_01": 883,
+        "p11_piston_01": 12995,
+        "p12_wrist_pin_01": 1179,
+        "p13_pin_clip_01": 262,
+        "p13_pin_clip_02": 260,
+        "p14_upper_ring_01": 1176,
+        "p15_lower_ring_01": 1408,
+        "p16_column_screw_01": 1052,
+        "p16_column_screw_02": 1033,
+        "p16_column_screw_03": 1045,
+        "p16_column_screw_04": 1035,
+        "p16_column_screw_05": 1034,
+        "p16_column_screw_06": 1031,
+        "p16_column_screw_07": 1036,
+        "p16_column_screw_08": 1048,
+        "p17_flywheel_retainer_01": 2054
+      }
+    },
+    {
+      "image": "renders/section_000.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 222.00000286102295,
+      "camera_position_mm": [
+        0.0,
+        -1000.0,
+        33.0
+      ],
+      "target_mm": [
+        0.0,
+        0.0,
+        33.0
+      ],
+      "camera_right": [
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "camera_up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "towards_camera": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "source": "section_000.glb",
+      "driver_deg": 0,
+      "cylinder_geometry": "section_display",
+      "instance_mask": "masks/section_000.png",
+      "depth": "depth/section_000.png",
+      "silhouette_iou": 0.9995317941948522,
+      "visible_pixels": {
+        "p01_bearing_frame_01": 63418,
+        "p02_support_column_01": 25088,
+        "p02_support_column_02": 25088,
+        "p02_support_column_03": 0,
+        "p02_support_column_04": 0,
+        "p03_finned_cylinder_01": 81768,
+        "p04_main_bushing_01": 0,
+        "p05_crankshaft_01": 61156,
+        "p06_flywheel_01": 13662,
+        "p07_connecting_rod_01": 12288,
+        "p08_crankpin_01": 6038,
+        "p09_big_end_bush_01": 0,
+        "p10_small_end_bush_01": 0,
+        "p11_piston_01": 35076,
+        "p12_wrist_pin_01": 600,
+        "p13_pin_clip_01": 484,
+        "p13_pin_clip_02": 0,
+        "p14_upper_ring_01": 1610,
+        "p15_lower_ring_01": 2070,
+        "p16_column_screw_01": 1288,
+        "p16_column_screw_02": 1288,
+        "p16_column_screw_03": 0,
+        "p16_column_screw_04": 0,
+        "p16_column_screw_05": 0,
+        "p16_column_screw_06": 0,
+        "p16_column_screw_07": 0,
+        "p16_column_screw_08": 0,
+        "p17_flywheel_retainer_01": 0
+      }
+    },
+    {
+      "image": "renders/section_045.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 222.00000286102295,
+      "camera_position_mm": [
+        0.0,
+        -1000.0,
+        33.0
+      ],
+      "target_mm": [
+        0.0,
+        0.0,
+        33.0
+      ],
+      "camera_right": [
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "camera_up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "towards_camera": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "source": "section_045.glb",
+      "driver_deg": 45,
+      "cylinder_geometry": "section_display",
+      "instance_mask": "masks/section_045.png",
+      "depth": "depth/section_045.png",
+      "silhouette_iou": 0.9995505794207602,
+      "visible_pixels": {
+        "p01_bearing_frame_01": 63644,
+        "p02_support_column_01": 25088,
+        "p02_support_column_02": 25088,
+        "p02_support_column_03": 0,
+        "p02_support_column_04": 0,
+        "p03_finned_cylinder_01": 82928,
+        "p04_main_bushing_01": 0,
+        "p05_crankshaft_01": 59944,
+        "p06_flywheel_01": 13826,
+        "p07_connecting_rod_01": 12403,
+        "p08_crankpin_01": 6035,
+        "p09_big_end_bush_01": 0,
+        "p10_small_end_bush_01": 0,
+        "p11_piston_01": 35114,
+        "p12_wrist_pin_01": 608,
+        "p13_pin_clip_01": 476,
+        "p13_pin_clip_02": 0,
+        "p14_upper_ring_01": 1610,
+        "p15_lower_ring_01": 2070,
+        "p16_column_screw_01": 1288,
+        "p16_column_screw_02": 1288,
+        "p16_column_screw_03": 0,
+        "p16_column_screw_04": 0,
+        "p16_column_screw_05": 0,
+        "p16_column_screw_06": 0,
+        "p16_column_screw_07": 0,
+        "p16_column_screw_08": 0,
+        "p17_flywheel_retainer_01": 0
+      }
+    },
+    {
+      "image": "renders/section_090.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 222.00000286102295,
+      "camera_position_mm": [
+        0.0,
+        -1000.0,
+        33.0
+      ],
+      "target_mm": [
+        0.0,
+        0.0,
+        33.0
+      ],
+      "camera_right": [
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "camera_up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "towards_camera": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "source": "section_090.glb",
+      "driver_deg": 90,
+      "cylinder_geometry": "section_display",
+      "instance_mask": "masks/section_090.png",
+      "depth": "depth/section_090.png",
+      "silhouette_iou": 0.999536120825464,
+      "visible_pixels": {
+        "p01_bearing_frame_01": 62821,
+        "p02_support_column_01": 25088,
+        "p02_support_column_02": 25088,
+        "p02_support_column_03": 0,
+        "p02_support_column_04": 0,
+        "p03_finned_cylinder_01": 85856,
+        "p04_main_bushing_01": 0,
+        "p05_crankshaft_01": 58374,
+        "p06_flywheel_01": 13687,
+        "p07_connecting_rod_01": 12491,
+        "p08_crankpin_01": 6034,
+        "p09_big_end_bush_01": 0,
+        "p10_small_end_bush_01": 0,
+        "p11_piston_01": 35078,
+        "p12_wrist_pin_01": 599,
+        "p13_pin_clip_01": 483,
+        "p13_pin_clip_02": 0,
+        "p14_upper_ring_01": 1610,
+        "p15_lower_ring_01": 2070,
+        "p16_column_screw_01": 1288,
+        "p16_column_screw_02": 1288,
+        "p16_column_screw_03": 0,
+        "p16_column_screw_04": 0,
+        "p16_column_screw_05": 0,
+        "p16_column_screw_06": 0,
+        "p16_column_screw_07": 0,
+        "p16_column_screw_08": 0,
+        "p17_flywheel_retainer_01": 0
+      }
+    },
+    {
+      "image": "renders/section_135.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 222.00000286102295,
+      "camera_position_mm": [
+        0.0,
+        -1000.0,
+        33.0
+      ],
+      "target_mm": [
+        0.0,
+        0.0,
+        33.0
+      ],
+      "camera_right": [
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "camera_up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "towards_camera": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "source": "section_135.glb",
+      "driver_deg": 135,
+      "cylinder_geometry": "section_display",
+      "instance_mask": "masks/section_135.png",
+      "depth": "depth/section_135.png",
+      "silhouette_iou": 0.9995445263224573,
+      "visible_pixels": {
+        "p01_bearing_frame_01": 63479,
+        "p02_support_column_01": 25088,
+        "p02_support_column_02": 25088,
+        "p02_support_column_03": 0,
+        "p02_support_column_04": 0,
+        "p03_finned_cylinder_01": 89506,
+        "p04_main_bushing_01": 0,
+        "p05_crankshaft_01": 54503,
+        "p06_flywheel_01": 13927,
+        "p07_connecting_rod_01": 12945,
+        "p08_crankpin_01": 6031,
+        "p09_big_end_bush_01": 0,
+        "p10_small_end_bush_01": 0,
+        "p11_piston_01": 33256,
+        "p12_wrist_pin_01": 609,
+        "p13_pin_clip_01": 477,
+        "p13_pin_clip_02": 0,
+        "p14_upper_ring_01": 1610,
+        "p15_lower_ring_01": 2300,
+        "p16_column_screw_01": 1288,
+        "p16_column_screw_02": 1288,
+        "p16_column_screw_03": 0,
+        "p16_column_screw_04": 0,
+        "p16_column_screw_05": 0,
+        "p16_column_screw_06": 0,
+        "p16_column_screw_07": 0,
+        "p16_column_screw_08": 0,
+        "p17_flywheel_retainer_01": 0
+      }
+    },
+    {
+      "image": "renders/section_180.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 222.00000286102295,
+      "camera_position_mm": [
+        0.0,
+        -1000.0,
+        33.0
+      ],
+      "target_mm": [
+        0.0,
+        0.0,
+        33.0
+      ],
+      "camera_right": [
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "camera_up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "towards_camera": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "source": "section_180.glb",
+      "driver_deg": 180,
+      "cylinder_geometry": "section_display",
+      "instance_mask": "masks/section_180.png",
+      "depth": "depth/section_180.png",
+      "silhouette_iou": 0.9995240146651684,
+      "visible_pixels": {
+        "p01_bearing_frame_01": 64684,
+        "p02_support_column_01": 25088,
+        "p02_support_column_02": 25088,
+        "p02_support_column_03": 0,
+        "p02_support_column_04": 0,
+        "p03_finned_cylinder_01": 94334,
+        "p04_main_bushing_01": 0,
+        "p05_crankshaft_01": 53002,
+        "p06_flywheel_01": 13948,
+        "p07_connecting_rod_01": 13626,
+        "p08_crankpin_01": 6036,
+        "p09_big_end_bush_01": 0,
+        "p10_small_end_bush_01": 0,
+        "p11_piston_01": 28652,
+        "p12_wrist_pin_01": 602,
+        "p13_pin_clip_01": 490,
+        "p13_pin_clip_02": 0,
+        "p14_upper_ring_01": 1610,
+        "p15_lower_ring_01": 2070,
+        "p16_column_screw_01": 1288,
+        "p16_column_screw_02": 1288,
+        "p16_column_screw_03": 0,
+        "p16_column_screw_04": 0,
+        "p16_column_screw_05": 0,
+        "p16_column_screw_06": 0,
+        "p16_column_screw_07": 0,
+        "p16_column_screw_08": 0,
+        "p17_flywheel_retainer_01": 0
+      }
+    },
+    {
+      "image": "renders/section_225.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 222.00000286102295,
+      "camera_position_mm": [
+        0.0,
+        -1000.0,
+        33.0
+      ],
+      "target_mm": [
+        0.0,
+        0.0,
+        33.0
+      ],
+      "camera_right": [
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "camera_up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "towards_camera": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "source": "section_225.glb",
+      "driver_deg": 225,
+      "cylinder_geometry": "section_display",
+      "instance_mask": "masks/section_225.png",
+      "depth": "depth/section_225.png",
+      "silhouette_iou": 0.9995384963426589,
+      "visible_pixels": {
+        "p01_bearing_frame_01": 63479,
+        "p02_support_column_01": 25088,
+        "p02_support_column_02": 25088,
+        "p02_support_column_03": 0,
+        "p02_support_column_04": 0,
+        "p03_finned_cylinder_01": 89506,
+        "p04_main_bushing_01": 0,
+        "p05_crankshaft_01": 54503,
+        "p06_flywheel_01": 13927,
+        "p07_connecting_rod_01": 12945,
+        "p08_crankpin_01": 6031,
+        "p09_big_end_bush_01": 0,
+        "p10_small_end_bush_01": 0,
+        "p11_piston_01": 33256,
+        "p12_wrist_pin_01": 609,
+        "p13_pin_clip_01": 477,
+        "p13_pin_clip_02": 0,
+        "p14_upper_ring_01": 1610,
+        "p15_lower_ring_01": 2300,
+        "p16_column_screw_01": 1288,
+        "p16_column_screw_02": 1288,
+        "p16_column_screw_03": 0,
+        "p16_column_screw_04": 0,
+        "p16_column_screw_05": 0,
+        "p16_column_screw_06": 0,
+        "p16_column_screw_07": 0,
+        "p16_column_screw_08": 0,
+        "p17_flywheel_retainer_01": 0
+      }
+    },
+    {
+      "image": "renders/section_270.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 222.00000286102295,
+      "camera_position_mm": [
+        0.0,
+        -1000.0,
+        33.0
+      ],
+      "target_mm": [
+        0.0,
+        0.0,
+        33.0
+      ],
+      "camera_right": [
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "camera_up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "towards_camera": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "source": "section_270.glb",
+      "driver_deg": 270,
+      "cylinder_geometry": "section_display",
+      "instance_mask": "masks/section_270.png",
+      "depth": "depth/section_270.png",
+      "silhouette_iou": 0.999551180485689,
+      "visible_pixels": {
+        "p01_bearing_frame_01": 62821,
+        "p02_support_column_01": 25088,
+        "p02_support_column_02": 25088,
+        "p02_support_column_03": 0,
+        "p02_support_column_04": 0,
+        "p03_finned_cylinder_01": 85856,
+        "p04_main_bushing_01": 0,
+        "p05_crankshaft_01": 58374,
+        "p06_flywheel_01": 13687,
+        "p07_connecting_rod_01": 12491,
+        "p08_crankpin_01": 6034,
+        "p09_big_end_bush_01": 0,
+        "p10_small_end_bush_01": 0,
+        "p11_piston_01": 35078,
+        "p12_wrist_pin_01": 599,
+        "p13_pin_clip_01": 483,
+        "p13_pin_clip_02": 0,
+        "p14_upper_ring_01": 1610,
+        "p15_lower_ring_01": 2070,
+        "p16_column_screw_01": 1288,
+        "p16_column_screw_02": 1288,
+        "p16_column_screw_03": 0,
+        "p16_column_screw_04": 0,
+        "p16_column_screw_05": 0,
+        "p16_column_screw_06": 0,
+        "p16_column_screw_07": 0,
+        "p16_column_screw_08": 0,
+        "p17_flywheel_retainer_01": 0
+      }
+    },
+    {
+      "image": "renders/section_315.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 222.00000286102295,
+      "camera_position_mm": [
+        0.0,
+        -1000.0,
+        33.0
+      ],
+      "target_mm": [
+        0.0,
+        0.0,
+        33.0
+      ],
+      "camera_right": [
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "camera_up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "towards_camera": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "source": "section_315.glb",
+      "driver_deg": 315,
+      "cylinder_geometry": "section_display",
+      "instance_mask": "masks/section_315.png",
+      "depth": "depth/section_315.png",
+      "silhouette_iou": 0.999538521398431,
+      "visible_pixels": {
+        "p01_bearing_frame_01": 63644,
+        "p02_support_column_01": 25088,
+        "p02_support_column_02": 25088,
+        "p02_support_column_03": 0,
+        "p02_support_column_04": 0,
+        "p03_finned_cylinder_01": 82928,
+        "p04_main_bushing_01": 0,
+        "p05_crankshaft_01": 59944,
+        "p06_flywheel_01": 13826,
+        "p07_connecting_rod_01": 12403,
+        "p08_crankpin_01": 6035,
+        "p09_big_end_bush_01": 0,
+        "p10_small_end_bush_01": 0,
+        "p11_piston_01": 35114,
+        "p12_wrist_pin_01": 608,
+        "p13_pin_clip_01": 476,
+        "p13_pin_clip_02": 0,
+        "p14_upper_ring_01": 1610,
+        "p15_lower_ring_01": 2070,
+        "p16_column_screw_01": 1288,
+        "p16_column_screw_02": 1288,
+        "p16_column_screw_03": 0,
+        "p16_column_screw_04": 0,
+        "p16_column_screw_05": 0,
+        "p16_column_screw_06": 0,
+        "p16_column_screw_07": 0,
+        "p16_column_screw_08": 0,
+        "p17_flywheel_retainer_01": 0
+      }
+    },
+    {
+      "image": "renders/section_iso.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 236.0074371099472,
+      "camera_position_mm": [
+        374.418701171875,
+        -903.2163696289062,
+        379.73382568359375
+      ],
+      "target_mm": [
+        -6.644834995269775,
+        26.2069091796875,
+        17.258743286132812
+      ],
+      "camera_right": [
+        0.9252519011497498,
+        0.37935325503349304,
+        -0.0
+      ],
+      "camera_up": [
+        -0.12876224517822266,
+        0.3140542805194855,
+        0.9406328201293945
+      ],
+      "towards_camera": [
+        0.3568321466445923,
+        -0.8703223466873169,
+        0.3394257128238678
+      ],
+      "source": "section_090.glb",
+      "driver_deg": 90,
+      "cylinder_geometry": "section_display",
+      "instance_mask": "masks/section_iso.png",
+      "depth": "depth/section_iso.png",
+      "silhouette_iou": 0.9998068737691379,
+      "visible_pixels": {
+        "p01_bearing_frame_01": 110936,
+        "p02_support_column_01": 20199,
+        "p02_support_column_02": 20085,
+        "p02_support_column_03": 16422,
+        "p02_support_column_04": 19286,
+        "p03_finned_cylinder_01": 99864,
+        "p04_main_bushing_01": 8,
+        "p05_crankshaft_01": 36960,
+        "p06_flywheel_01": 1613,
+        "p07_connecting_rod_01": 11595,
+        "p08_crankpin_01": 5528,
+        "p09_big_end_bush_01": 0,
+        "p10_small_end_bush_01": 0,
+        "p11_piston_01": 40416,
+        "p12_wrist_pin_01": 840,
+        "p13_pin_clip_01": 350,
+        "p13_pin_clip_02": 0,
+        "p14_upper_ring_01": 1365,
+        "p15_lower_ring_01": 1776,
+        "p16_column_screw_01": 1555,
+        "p16_column_screw_02": 1580,
+        "p16_column_screw_03": 1533,
+        "p16_column_screw_04": 1554,
+        "p16_column_screw_05": 0,
+        "p16_column_screw_06": 0,
+        "p16_column_screw_07": 0,
+        "p16_column_screw_08": 0,
+        "p17_flywheel_retainer_01": 0
+      }
+    }
+  ],
+  "depth_mm_per_unit": 0.1,
+  "mask_background": 0,
+  "depth_background": 0,
+  "pixel_origin": "upper left, pixel centres at half-integers"
+}

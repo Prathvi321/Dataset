@@ -1,0 +1,248 @@
+{
+  "scope": "Reference example only. Equations adapted to this equal gear case and expressed in SI. Source IDs indicate engineering background. The value of k and both efficiencies are assumptions.",
+  "symbols": {
+    "m": {
+      "field": "module_m",
+      "unit": "m",
+      "value": 0.002
+    },
+    "z": {
+      "field": "teeth_per_gear",
+      "unit": "1",
+      "value": 20
+    },
+    "alpha": {
+      "field": "pressure_angle_rad",
+      "unit": "rad",
+      "value": 0.3490658503988659
+    },
+    "b": {
+      "field": "gear_face_width_m",
+      "unit": "m",
+      "value": 0.016
+    },
+    "r": {
+      "field": "pitch_radius_m",
+      "unit": "m",
+      "value": 0.02
+    },
+    "r_a": {
+      "field": "outside_radius_m",
+      "unit": "m",
+      "value": 0.022
+    },
+    "r_f": {
+      "field": "root_radius_m",
+      "unit": "m",
+      "value": 0.0175
+    },
+    "r_b": {
+      "field": "base_radius_m",
+      "unit": "m",
+      "value": 0.018793852415718168
+    },
+    "a": {
+      "field": "centre_distance_m",
+      "unit": "m",
+      "value": 0.04
+    },
+    "p_b": {
+      "field": "base_pitch_m",
+      "unit": "m",
+      "value": 0.005904262868187099
+    },
+    "k": {
+      "field": "assumed_engagement_coefficient",
+      "unit": "1",
+      "value": 1.0
+    },
+    "D": {
+      "field": "estimated_displacement_m3_per_rev",
+      "unit": "m^3/rev",
+      "value": 8.152555918806407e-06
+    },
+    "n": {
+      "field": "speed_rev_s",
+      "unit": "rev/s",
+      "value": 25
+    },
+    "delta_p": {
+      "field": "delta_p_Pa",
+      "unit": "Pa",
+      "value": 3000000.0
+    },
+    "eta_v": {
+      "field": "assumed_eta_v",
+      "unit": "1",
+      "value": 0.9
+    },
+    "eta_hm": {
+      "field": "assumed_eta_hm",
+      "unit": "1",
+      "value": 0.88
+    },
+    "Q": {
+      "field": "delivered_flow_m3_s",
+      "unit": "m^3/s",
+      "value": 0.00018343250817314416
+    },
+    "T": {
+      "field": "drive_torque_Nm",
+      "unit": "N m",
+      "value": 4.423362181742482
+    },
+    "P_in": {
+      "field": "shaft_power_W",
+      "unit": "W",
+      "value": 694.8201067164551
+    },
+    "P_h": {
+      "field": "hydraulic_power_W",
+      "unit": "W",
+      "value": 550.2975245194325
+    }
+  },
+  "equations": [
+    {
+      "field": "pitch_radius_m",
+      "latex": "r=mz/2",
+      "unit": "m",
+      "value": 0.02,
+      "source_ids": [
+        "S03"
+      ],
+      "condition": "nominal reference geometry"
+    },
+    {
+      "field": "base_radius_m",
+      "latex": "r_b=r\\cos\\alpha",
+      "unit": "m",
+      "value": 0.018793852415718168,
+      "source_ids": [
+        "S03"
+      ],
+      "condition": "nominal reference geometry"
+    },
+    {
+      "field": "base_pitch_m",
+      "latex": "p_b=\\pi m\\cos\\alpha",
+      "unit": "m",
+      "value": 0.005904262868187099,
+      "source_ids": [
+        "S03"
+      ],
+      "condition": "nominal reference geometry"
+    },
+    {
+      "field": "nominal_transverse_contact_ratio",
+      "latex": "\\epsilon_\\alpha=(2\\sqrt{r_a^2-r_b^2}-a\\sin\\alpha)/p_b",
+      "unit": "1",
+      "value": 1.5568383033751572,
+      "source_ids": [
+        "S03"
+      ],
+      "condition": "nominal reference geometry"
+    },
+    {
+      "field": "estimated_displacement_m3_per_rev",
+      "latex": "D=2\\pi b(r_a^2-r^2-k p_b^2/12),\\quad k=1",
+      "unit": "m^3/rev",
+      "value": 8.152555918806407e-06,
+      "source_ids": [
+        "S04"
+      ],
+      "condition": "hypothetical calculation"
+    },
+    {
+      "field": "alternative_annulus_estimate_m3_per_rev",
+      "latex": "D_{ann}=\\pi b(r_a^2-r_f^2)",
+      "unit": "m^3/rev",
+      "value": 8.934689506809368e-06,
+      "source_ids": [
+        "S05"
+      ],
+      "condition": "hypothetical calculation"
+    },
+    {
+      "field": "ideal_flow_m3_s",
+      "latex": "Q_{th}=Dn",
+      "unit": "m^3/s",
+      "value": 0.00020381389797016018,
+      "source_ids": [
+        "S06"
+      ],
+      "condition": "hypothetical calculation"
+    },
+    {
+      "field": "delivered_flow_m3_s",
+      "latex": "Q=Dn\\eta_v",
+      "unit": "m^3/s",
+      "value": 0.00018343250817314416,
+      "source_ids": [
+        "S06"
+      ],
+      "condition": "hypothetical calculation"
+    },
+    {
+      "field": "drive_torque_Nm",
+      "latex": "T=\\Delta p D/(2\\pi\\eta_{hm})",
+      "unit": "N m",
+      "value": 4.423362181742482,
+      "source_ids": [
+        "S06"
+      ],
+      "condition": "hypothetical calculation"
+    },
+    {
+      "field": "shaft_power_W",
+      "latex": "P_{in}=2\\pi nT",
+      "unit": "W",
+      "value": 694.8201067164551,
+      "source_ids": [
+        "S06"
+      ],
+      "condition": "hypothetical calculation"
+    },
+    {
+      "field": "hydraulic_power_W",
+      "latex": "P_h=\\Delta p Q",
+      "unit": "W",
+      "value": 550.2975245194325,
+      "source_ids": [
+        "S06"
+      ],
+      "condition": "hypothetical calculation"
+    },
+    {
+      "field": "loss_power_W",
+      "latex": "P_{loss}=P_{in}-P_h",
+      "unit": "W",
+      "value": 144.52258219702264,
+      "source_ids": [
+        "S06"
+      ],
+      "condition": "hypothetical calculation"
+    },
+    {
+      "field": "overall_efficiency",
+      "latex": "\\eta=P_h/P_{in}=\\eta_v\\eta_{hm}",
+      "unit": "1",
+      "value": 0.792,
+      "source_ids": [
+        "S06"
+      ],
+      "condition": "hypothetical calculation"
+    },
+    {
+      "field": "mesh_frequency_Hz",
+      "latex": "f_{mesh}=zn",
+      "unit": "Hz",
+      "value": 500,
+      "source_ids": [
+        "S03"
+      ],
+      "condition": "hypothetical calculation"
+    }
+  ],
+  "calculation_script": "tools/physics.py"
+}

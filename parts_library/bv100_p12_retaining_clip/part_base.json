@@ -1,0 +1,88 @@
+{
+  "part_ref": "p12_retaining_clip",
+  "part_number": 12,
+  "name": "Retaining clip",
+  "category": "retainer",
+  "role": "Occupies the spindle groove and retains the spring seat.",
+  "units": "mm",
+  "dimensions": {
+    "bore_diameter": 18.6,
+    "outside_diameter": 29,
+    "thickness": 1.5,
+    "gap": 6
+  },
+  "geometry_frame": "local XYZ, +Z up, CAD bounding box midpoint at origin",
+  "cad_size_xyz_mm": [
+    1.5,
+    29.0,
+    28.68626096
+  ],
+  "appearance": {
+    "finish": "Black oxide",
+    "srgb": "#4D5E70",
+    "metallic_factor": 0.64,
+    "roughness_factor": 0.35
+  },
+  "assets": {
+    "glb": "model.glb",
+    "step": "model.step",
+    "image": "iso.png"
+  },
+  "mesh_statistics": {
+    "vertices": 1100,
+    "triangles": 2196,
+    "volume_mm3": 535.8263437,
+    "surface_area_mm2": 936.661963,
+    "bounds_size_mm": [
+      1.5,
+      28.999996,
+      28.68626
+    ],
+    "min_triangle_area_mm2": 0.14642707125040116,
+    "connected_shells": 1,
+    "watertight": true,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "winding_consistent": true,
+    "outward": true,
+    "unused_vertices": 0,
+    "duplicate_faces": 0,
+    "degenerate_faces": 0,
+    "cad_volume_mm3": 535.867208,
+    "volume_error_percent": 0.0076258,
+    "max_size_error_mm": 4e-06
+  },
+  "camera": {
+    "image": "iso.png",
+    "width_px": 1024,
+    "height_px": 1024,
+    "projection": "orthographic",
+    "frame_width_mm": 32.71828964352608,
+    "camera_position_mm": [
+      118.89603424072266,
+      -60.97232437133789,
+      45.26523208618164
+    ],
+    "target_mm": [
+      0.00304128578864038,
+      -0.0015596107114106417,
+      0.14686347544193268
+    ],
+    "camera_right": [
+      0.45631662011146545,
+      0.889817476272583,
+      -0.0
+    ],
+    "camera_up": [
+      -0.28467655181884766,
+      0.14598797261714935,
+      0.9474422931671143
+    ],
+    "towards_camera": [
+      0.8430506587028503,
+      -0.43233364820480347,
+      0.319926917552948
+    ],
+    "part_ref": "p12_retaining_clip"
+  }
+}

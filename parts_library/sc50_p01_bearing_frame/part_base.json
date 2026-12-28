@@ -1,0 +1,113 @@
+{
+  "part_ref": "p01_bearing_frame",
+  "part_number": 1,
+  "name": "Bearing frame",
+  "category": "support",
+  "role": "Holds the main axis and ties the four columns to the bed.",
+  "material_ref": "al6061",
+  "dimensions_mm_unless_labelled": {
+    "plate_xyz": [
+      122,
+      124,
+      17
+    ],
+    "plate_centre_y": 10,
+    "corner_R": 10,
+    "base_z": -62,
+    "axis_z": 0,
+    "boss_OD": 50,
+    "boss_y": [
+      21,
+      43
+    ],
+    "seat_d": 24,
+    "bed_holes": [
+      4,
+      9
+    ],
+    "bed_pitch": [
+      98,
+      100
+    ],
+    "post_pitch": [
+      92,
+      38
+    ],
+    "post_hole_d": 6.6,
+    "counterbore_d": 11.5,
+    "counterbore_depth": 7
+  },
+  "inspection": "Check mounting face, shaft axis and post pattern together.",
+  "appearance_srgb": "#34495D",
+  "cad_size_xyz_mm": [
+    122.0,
+    124.0,
+    87.0
+  ],
+  "geometry_frame": "CAD bounding box midpoint, +Z up, mm. Coordinate dimensions refer to the functional axes in the assembled reference pose.",
+  "assets": {
+    "glb": "model.glb",
+    "step": "model.step",
+    "image": "iso.png",
+    "front": "front.svg",
+    "top": "top.svg",
+    "right": "right.svg"
+  },
+  "mesh_statistics": {
+    "vertices": 8142,
+    "triangles": 16316,
+    "volume_mm3": 308259.2062404,
+    "surface_area_mm2": 50962.570786,
+    "bounds_size_mm": [
+      122.0,
+      124.0,
+      87.0
+    ],
+    "min_triangle_area_mm2": 0.053385847619210836,
+    "connected_shells": 1,
+    "watertight": true,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "winding_consistent": true,
+    "outward": true,
+    "unused_vertices": 0,
+    "duplicate_faces": 0,
+    "degenerate_faces": 0,
+    "cad_volume_mm3": 308259.81123499805,
+    "volume_error_percent": 0.0001963,
+    "max_size_error_mm": 0.0
+  },
+  "camera": {
+    "image": "iso.png",
+    "width_px": 1024,
+    "height_px": 1024,
+    "projection": "orthographic",
+    "frame_width_mm": 177.0905703306198,
+    "camera_position_mm": [
+      169.94097900390625,
+      -439.01416015625,
+      566.8902587890625
+    ],
+    "target_mm": [
+      -1.0697802305221558,
+      2.763594627380371,
+      -31.647377014160156
+    ],
+    "camera_right": [
+      0.9325680732727051,
+      0.3609941303730011,
+      -0.0
+    ],
+    "camera_up": [
+      -0.283063679933548,
+      0.7312477231025696,
+      0.6206057667732239
+    ],
+    "towards_camera": [
+      0.22403505444526672,
+      -0.5787571668624878,
+      0.78412264585495
+    ],
+    "part_ref": "p01_bearing_frame"
+  }
+}

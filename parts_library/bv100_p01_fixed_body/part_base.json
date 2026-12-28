@@ -1,0 +1,90 @@
+{
+  "part_ref": "p01_fixed_body",
+  "part_number": 1,
+  "name": "Fixed body",
+  "category": "frame",
+  "role": "Supports the fixed jaw plate and guides the moving slide along X.",
+  "units": "mm",
+  "dimensions": {
+    "guide_width": 56.4,
+    "guide_height": 48.4,
+    "guide_axis_z": 76,
+    "flange_diameter": 164,
+    "pilot_recess_diameter": 60.4,
+    "pilot_recess_depth": 4.2
+  },
+  "geometry_frame": "local XYZ, +Z up, CAD bounding box midpoint at origin",
+  "cad_size_xyz_mm": [
+    170.0,
+    164.0,
+    132.0
+  ],
+  "appearance": {
+    "finish": "Deep teal enamel",
+    "srgb": "#126367",
+    "metallic_factor": 0.23,
+    "roughness_factor": 0.36
+  },
+  "assets": {
+    "glb": "model.glb",
+    "step": "model.step",
+    "image": "iso.png"
+  },
+  "mesh_statistics": {
+    "vertices": 5058,
+    "triangles": 10128,
+    "volume_mm3": 909928.6969887,
+    "surface_area_mm2": 121099.652696,
+    "bounds_size_mm": [
+      170.0,
+      163.999344,
+      132.0
+    ],
+    "min_triangle_area_mm2": 4.1156745282933116e-05,
+    "connected_shells": 1,
+    "watertight": true,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "winding_consistent": true,
+    "outward": true,
+    "unused_vertices": 0,
+    "duplicate_faces": 0,
+    "degenerate_faces": 0,
+    "cad_volume_mm3": 909933.984693,
+    "volume_error_percent": 0.0005811,
+    "max_size_error_mm": 0.000656
+  },
+  "camera": {
+    "image": "iso.png",
+    "width_px": 1024,
+    "height_px": 1024,
+    "projection": "orthographic",
+    "frame_width_mm": 204.32163774967194,
+    "camera_position_mm": [
+      515.3553466796875,
+      -676.016845703125,
+      427.6649475097656
+    ],
+    "target_mm": [
+      -2.867722988128662,
+      -2.326979160308838,
+      -12.824654579162598
+    ],
+    "camera_right": [
+      0.7926239967346191,
+      0.6097108125686646,
+      -0.0
+    ],
+    "camera_up": [
+      -0.280547559261322,
+      0.36471182107925415,
+      0.8878504037857056
+    ],
+    "towards_camera": [
+      0.541331946849823,
+      -0.7037314772605896,
+      0.4601321816444397
+    ],
+    "part_ref": "p01_fixed_body"
+  }
+}
