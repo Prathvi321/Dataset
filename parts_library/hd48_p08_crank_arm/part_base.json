@@ -1,0 +1,52 @@
+{
+  "role": "Transfers tangential grip force into the wheel boss.",
+  "dimensions_mm_unless_labelled": {
+    "centres": 62,
+    "thickness": 8.2,
+    "web_width": 14,
+    "root_OD": 24,
+    "tip_OD": 18,
+    "D_bore": 16.14,
+    "flat_z": -6.08,
+    "stud_bore": 6,
+    "perforation_d": 7,
+    "perforation_x": [
+      22,
+      35,
+      48
+    ]
+  },
+  "inspection": "Check D-flat contact and stud seat.",
+  "portrait": {
+    "image": "iso.png",
+    "width_px": 640,
+    "height_px": 640,
+    "projection": "orthographic",
+    "frame_width_mm": 81.70518279075623,
+    "camera_position_mm": [
+      190.16929626464844,
+      -266.2375061035156,
+      153.2837371826172
+    ],
+    "target_mm": [
+      -0.37235450744628906,
+      0.5208099365234382,
+      0.8504045009613037
+    ],
+    "camera_right": [
+      0.8137335181236267,
+      0.5812382698059082,
+      -0.0
+    ],
+    "camera_up": [
+      -0.24507157504558563,
+      0.3431001901626587,
+      0.9067647457122803
+    ],
+    "towards_camera": [
+      0.527046263217926,
+      -0.7378647327423096,
+      0.42163702845573425
+    ]
+  }
+}

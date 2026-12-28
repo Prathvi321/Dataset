@@ -1,0 +1,46 @@
+{
+  "role": "Four fingers surround a single nominal 4 mm shank. The slits stop short of the rear face.",
+  "dimensions_mm_unless_labelled": {
+    "length": 12,
+    "bore": 4,
+    "rear_OD": 14,
+    "front_OD": 10,
+    "taper_length": 8,
+    "slits": 4,
+    "slit_width": 0.7,
+    "slit_depth": 10.5
+  },
+  "inspection": "Inspect slits and confirm the matching cone. No closure range is assumed.",
+  "portrait": {
+    "image": "iso.png",
+    "width_px": 640,
+    "height_px": 640,
+    "projection": "orthographic",
+    "frame_width_mm": 19.176600500941277,
+    "camera_position_mm": [
+      35.999755859375,
+      -47.999691009521484,
+      -58.999603271484375
+    ],
+    "target_mm": [
+      6.165016657178057e-06,
+      -2.2596419512410648e-05,
+      0.9999923706054688
+    ],
+    "camera_right": [
+      0.7999999523162842,
+      0.5999999642372131,
+      -0.0
+    ],
+    "camera_up": [
+      0.4242640733718872,
+      -0.5656854510307312,
+      0.7071067094802856
+    ],
+    "towards_camera": [
+      0.4242640733718872,
+      -0.5656854510307312,
+      -0.7071068286895752
+    ]
+  }
+}

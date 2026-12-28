@@ -1,0 +1,1377 @@
+{
+  "machine_id": "machine_005_toggle_clamp",
+  "design_id": "TC60",
+  "family_id": "TC60",
+  "version": "1.0",
+  "machine_name": "Vertical hold-down toggle clamp",
+  "unique_part_count": 17,
+  "total_parts": 30,
+  "frame": {
+    "CAD": "Right handed, Z-up mm. Origin on bed at projection of D in linkage plane.",
+    "glTF": "root maps (x,y,z) to (x,z,-y)/1000 metres"
+  },
+  "assets": {
+    "cad": "assembly_full.step",
+    "glb": "assembly_full.glb",
+    "exploded": "assembly_exploded.glb",
+    "motion": "TC60-Motion.glb",
+    "cutaway": "TC60-Cutaway.glb",
+    "cameras": "cameras.json",
+    "physics": "physics.json",
+    "scenarios": "scenarios.csv",
+    "poses": "trajectories.csv",
+    "joints": "joints.json"
+  },
+  "parts": [
+    {
+      "part_number": 1,
+      "part_ref": "p01_clevis_base",
+      "copy": 1,
+      "instance_id": "p01_clevis_base_01",
+      "mask_id": 1,
+      "finish": "2A6473",
+      "translation_mm": [
+        -30.0,
+        0.0,
+        25.0
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        -118,
+        0,
+        -56
+      ],
+      "motion_group": "fixed",
+      "in_place_step": "parts_in_place/p01_clevis_base_01.step",
+      "material_ref": "steel4140",
+      "pivot_mm": null,
+      "mask_scope": "TC60"
+    },
+    {
+      "part_number": 2,
+      "part_ref": "p02_pivot_bush",
+      "copy": 1,
+      "instance_id": "p02_pivot_bush_01",
+      "mask_id": 2,
+      "finish": "CD924C",
+      "translation_mm": [
+        -40.0,
+        0.0,
+        40.0
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        -167,
+        0,
+        29
+      ],
+      "motion_group": "handle",
+      "in_place_step": "parts_in_place/p02_pivot_bush_01.step",
+      "material_ref": "bronze954",
+      "pivot_mm": [
+        -40.0,
+        0,
+        40.0
+      ],
+      "mask_scope": "TC60"
+    },
+    {
+      "part_number": 2,
+      "part_ref": "p02_pivot_bush",
+      "copy": 2,
+      "instance_id": "p02_pivot_bush_02",
+      "mask_id": 3,
+      "finish": "CD924C",
+      "translation_mm": [
+        0.0,
+        0.0,
+        40.0
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        -139,
+        0,
+        29
+      ],
+      "motion_group": "arm",
+      "in_place_step": "parts_in_place/p02_pivot_bush_02.step",
+      "material_ref": "bronze954",
+      "pivot_mm": [
+        0.0,
+        0,
+        40.0
+      ],
+      "mask_scope": "TC60"
+    },
+    {
+      "part_number": 3,
+      "part_ref": "p03_pivot_spacer",
+      "copy": 1,
+      "instance_id": "p03_pivot_spacer_01",
+      "mask_id": 4,
+      "finish": "899FAF",
+      "translation_mm": [
+        -40.0,
+        -10.55,
+        40.0
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        -166,
+        0,
+        -3
+      ],
+      "motion_group": "fixed",
+      "in_place_step": "parts_in_place/p03_pivot_spacer_01.step",
+      "material_ref": "steel4140",
+      "pivot_mm": null,
+      "mask_scope": "TC60"
+    },
+    {
+      "part_number": 3,
+      "part_ref": "p03_pivot_spacer",
+      "copy": 2,
+      "instance_id": "p03_pivot_spacer_02",
+      "mask_id": 5,
+      "finish": "899FAF",
+      "translation_mm": [
+        -40.0,
+        10.55,
+        40.0
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        -139,
+        0,
+        -3
+      ],
+      "motion_group": "fixed",
+      "in_place_step": "parts_in_place/p03_pivot_spacer_02.step",
+      "material_ref": "steel4140",
+      "pivot_mm": null,
+      "mask_scope": "TC60"
+    },
+    {
+      "part_number": 3,
+      "part_ref": "p03_pivot_spacer",
+      "copy": 3,
+      "instance_id": "p03_pivot_spacer_03",
+      "mask_id": 6,
+      "finish": "899FAF",
+      "translation_mm": [
+        0.0,
+        -10.55,
+        40.0
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        -112,
+        0,
+        -3
+      ],
+      "motion_group": "fixed",
+      "in_place_step": "parts_in_place/p03_pivot_spacer_03.step",
+      "material_ref": "steel4140",
+      "pivot_mm": null,
+      "mask_scope": "TC60"
+    },
+    {
+      "part_number": 3,
+      "part_ref": "p03_pivot_spacer",
+      "copy": 4,
+      "instance_id": "p03_pivot_spacer_04",
+      "mask_id": 7,
+      "finish": "899FAF",
+      "translation_mm": [
+        0.0,
+        10.55,
+        40.0
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        -85,
+        0,
+        -3
+      ],
+      "motion_group": "fixed",
+      "in_place_step": "parts_in_place/p03_pivot_spacer_04.step",
+      "material_ref": "steel4140",
+      "pivot_mm": null,
+      "mask_scope": "TC60"
+    },
+    {
+      "part_number": 4,
+      "part_ref": "p04_handle_lever",
+      "copy": 1,
+      "instance_id": "p04_handle_lever_01",
+      "mask_id": 8,
+      "finish": "43586C",
+      "translation_mm": [
+        -30.921138507,
+        0.0,
+        79.5
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        -39,
+        0,
+        81
+      ],
+      "motion_group": "handle",
+      "in_place_step": "parts_in_place/p04_handle_lever_01.step",
+      "material_ref": "steel4140",
+      "pivot_mm": [
+        -40.0,
+        0,
+        40.0
+      ],
+      "mask_scope": "TC60"
+    },
+    {
+      "part_number": 5,
+      "part_ref": "p05_handle_grip",
+      "copy": 1,
+      "instance_id": "p05_handle_grip_01",
+      "mask_id": 9,
+      "finish": "D43D28",
+      "translation_mm": [
+        -40.00000005,
+        5e-08,
+        112.0
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        -105,
+        0,
+        81
+      ],
+      "motion_group": "handle",
+      "in_place_step": "parts_in_place/p05_handle_grip_01.step",
+      "material_ref": "tpu85",
+      "pivot_mm": [
+        -40.0,
+        0,
+        40.0
+      ],
+      "mask_scope": "TC60"
+    },
+    {
+      "part_number": 6,
+      "part_ref": "p06_clamp_arm",
+      "copy": 1,
+      "instance_id": "p06_clamp_arm_01",
+      "mask_id": 10,
+      "finish": "256E80",
+      "translation_mm": [
+        30.0,
+        -0.0,
+        54.499818557
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        54,
+        0,
+        100
+      ],
+      "motion_group": "arm",
+      "in_place_step": "parts_in_place/p06_clamp_arm_01.step",
+      "material_ref": "steel4140",
+      "pivot_mm": [
+        0.0,
+        0,
+        40.0
+      ],
+      "mask_scope": "TC60"
+    },
+    {
+      "part_number": 7,
+      "part_ref": "p07_toggle_link",
+      "copy": 1,
+      "instance_id": "p07_toggle_link_01",
+      "mask_id": 11,
+      "finish": "DC8E31",
+      "translation_mm": [
+        -9.994916997,
+        -8.3,
+        61.512617571
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        49,
+        0,
+        38
+      ],
+      "motion_group": "link",
+      "in_place_step": "parts_in_place/p07_toggle_link_01.step",
+      "material_ref": "steel4140",
+      "pivot_mm": [
+        -19.84227701309597,
+        0,
+        53.025598027854265
+      ],
+      "mask_scope": "TC60"
+    },
+    {
+      "part_number": 7,
+      "part_ref": "p07_toggle_link",
+      "copy": 2,
+      "instance_id": "p07_toggle_link_02",
+      "mask_id": 12,
+      "finish": "DC8E31",
+      "translation_mm": [
+        -9.994916997,
+        8.3,
+        61.512617571
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        102,
+        0,
+        38
+      ],
+      "motion_group": "link",
+      "in_place_step": "parts_in_place/p07_toggle_link_02.step",
+      "material_ref": "steel4140",
+      "pivot_mm": [
+        -19.84227701309597,
+        0,
+        53.025598027854265
+      ],
+      "mask_scope": "TC60"
+    },
+    {
+      "part_number": 8,
+      "part_ref": "p08_anchor_pin",
+      "copy": 1,
+      "instance_id": "p08_anchor_pin_01",
+      "mask_id": 13,
+      "finish": "B3C2CD",
+      "translation_mm": [
+        -40.0,
+        -1.5,
+        40.0
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        -40,
+        0,
+        -50
+      ],
+      "motion_group": "fixed",
+      "in_place_step": "parts_in_place/p08_anchor_pin_01.step",
+      "material_ref": "steel4140",
+      "pivot_mm": null,
+      "mask_scope": "TC60"
+    },
+    {
+      "part_number": 8,
+      "part_ref": "p08_anchor_pin",
+      "copy": 2,
+      "instance_id": "p08_anchor_pin_02",
+      "mask_id": 14,
+      "finish": "B3C2CD",
+      "translation_mm": [
+        0.0,
+        -1.5,
+        40.0
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        -6,
+        0,
+        -50
+      ],
+      "motion_group": "fixed",
+      "in_place_step": "parts_in_place/p08_anchor_pin_02.step",
+      "material_ref": "steel4140",
+      "pivot_mm": null,
+      "mask_scope": "TC60"
+    },
+    {
+      "part_number": 9,
+      "part_ref": "p09_knee_pin",
+      "copy": 1,
+      "instance_id": "p09_knee_pin_01",
+      "mask_id": 15,
+      "finish": "99AAB9",
+      "translation_mm": [
+        -19.842277013,
+        -1.5,
+        53.025598028
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        30,
+        0,
+        -50
+      ],
+      "motion_group": "link",
+      "in_place_step": "parts_in_place/p09_knee_pin_01.step",
+      "material_ref": "steel4140",
+      "pivot_mm": [
+        -19.84227701309597,
+        0,
+        53.025598027854265
+      ],
+      "mask_scope": "TC60"
+    },
+    {
+      "part_number": 9,
+      "part_ref": "p09_knee_pin",
+      "copy": 2,
+      "instance_id": "p09_knee_pin_02",
+      "mask_id": 16,
+      "finish": "99AAB9",
+      "translation_mm": [
+        -0.147556982,
+        -1.5,
+        69.999637113
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        61,
+        0,
+        -50
+      ],
+      "motion_group": "link",
+      "in_place_step": "parts_in_place/p09_knee_pin_02.step",
+      "material_ref": "steel4140",
+      "pivot_mm": [
+        -19.84227701309597,
+        0,
+        53.025598027854265
+      ],
+      "mask_scope": "TC60"
+    },
+    {
+      "part_number": 10,
+      "part_ref": "p10_pin_retainer",
+      "copy": 1,
+      "instance_id": "p10_pin_retainer_01",
+      "mask_id": 17,
+      "finish": "5D758A",
+      "translation_mm": [
+        -40.0,
+        17.2,
+        40.0
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        -36,
+        0,
+        -84
+      ],
+      "motion_group": "fixed",
+      "in_place_step": "parts_in_place/p10_pin_retainer_01.step",
+      "material_ref": "steel4140",
+      "pivot_mm": null,
+      "mask_scope": "TC60"
+    },
+    {
+      "part_number": 10,
+      "part_ref": "p10_pin_retainer",
+      "copy": 2,
+      "instance_id": "p10_pin_retainer_02",
+      "mask_id": 18,
+      "finish": "5D758A",
+      "translation_mm": [
+        0.0,
+        17.2,
+        40.0
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        -6,
+        0,
+        -84
+      ],
+      "motion_group": "fixed",
+      "in_place_step": "parts_in_place/p10_pin_retainer_02.step",
+      "material_ref": "steel4140",
+      "pivot_mm": null,
+      "mask_scope": "TC60"
+    },
+    {
+      "part_number": 10,
+      "part_ref": "p10_pin_retainer",
+      "copy": 3,
+      "instance_id": "p10_pin_retainer_03",
+      "mask_id": 19,
+      "finish": "5D758A",
+      "translation_mm": [
+        -19.842277013,
+        8.55,
+        53.025598028
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        24,
+        0,
+        -84
+      ],
+      "motion_group": "link",
+      "in_place_step": "parts_in_place/p10_pin_retainer_03.step",
+      "material_ref": "steel4140",
+      "pivot_mm": [
+        -19.84227701309597,
+        0,
+        53.025598027854265
+      ],
+      "mask_scope": "TC60"
+    },
+    {
+      "part_number": 10,
+      "part_ref": "p10_pin_retainer",
+      "copy": 4,
+      "instance_id": "p10_pin_retainer_04",
+      "mask_id": 20,
+      "finish": "5D758A",
+      "translation_mm": [
+        -0.147556982,
+        8.55,
+        69.999637113
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        54,
+        0,
+        -84
+      ],
+      "motion_group": "link",
+      "in_place_step": "parts_in_place/p10_pin_retainer_04.step",
+      "material_ref": "steel4140",
+      "pivot_mm": [
+        -19.84227701309597,
+        0,
+        53.025598027854265
+      ],
+      "mask_scope": "TC60"
+    },
+    {
+      "part_number": 11,
+      "part_ref": "p11_link_bush",
+      "copy": 1,
+      "instance_id": "p11_link_bush_01",
+      "mask_id": 21,
+      "finish": "D6A161",
+      "translation_mm": [
+        -19.842277013,
+        0.0,
+        53.025598028
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        -163,
+        0,
+        64
+      ],
+      "motion_group": "handle",
+      "in_place_step": "parts_in_place/p11_link_bush_01.step",
+      "material_ref": "bronze954",
+      "pivot_mm": [
+        -40.0,
+        0,
+        40.0
+      ],
+      "mask_scope": "TC60"
+    },
+    {
+      "part_number": 11,
+      "part_ref": "p11_link_bush",
+      "copy": 2,
+      "instance_id": "p11_link_bush_02",
+      "mask_id": 22,
+      "finish": "D6A161",
+      "translation_mm": [
+        -0.147556982,
+        0.0,
+        69.999637113
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        -133,
+        0,
+        64
+      ],
+      "motion_group": "arm",
+      "in_place_step": "parts_in_place/p11_link_bush_02.step",
+      "material_ref": "bronze954",
+      "pivot_mm": [
+        0.0,
+        0,
+        40.0
+      ],
+      "mask_scope": "TC60"
+    },
+    {
+      "part_number": 12,
+      "part_ref": "p12_pressure_spindle",
+      "copy": 1,
+      "instance_id": "p12_pressure_spindle_01",
+      "mask_id": 23,
+      "finish": "B2C2CC",
+      "translation_mm": [
+        60.0,
+        0.0,
+        42.0
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        144,
+        0,
+        98
+      ],
+      "motion_group": "arm",
+      "in_place_step": "parts_in_place/p12_pressure_spindle_01.step",
+      "material_ref": "steel4140",
+      "pivot_mm": [
+        0.0,
+        0,
+        40.0
+      ],
+      "mask_scope": "TC60"
+    },
+    {
+      "part_number": 13,
+      "part_ref": "p13_contact_pad",
+      "copy": 1,
+      "instance_id": "p13_contact_pad_01",
+      "mask_id": 24,
+      "finish": "263846",
+      "translation_mm": [
+        60.0,
+        -5e-08,
+        17.0
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        145,
+        0,
+        41
+      ],
+      "motion_group": "arm",
+      "in_place_step": "parts_in_place/p13_contact_pad_01.step",
+      "material_ref": "tpu85",
+      "pivot_mm": [
+        0.0,
+        0,
+        40.0
+      ],
+      "mask_scope": "TC60"
+    },
+    {
+      "part_number": 14,
+      "part_ref": "p14_adjuster_nut",
+      "copy": 1,
+      "instance_id": "p14_adjuster_nut_01",
+      "mask_id": 25,
+      "finish": "98AAB7",
+      "translation_mm": [
+        60.0,
+        -0.0,
+        28.15
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        131,
+        0,
+        -6
+      ],
+      "motion_group": "arm",
+      "in_place_step": "parts_in_place/p14_adjuster_nut_01.step",
+      "material_ref": "steel4140",
+      "pivot_mm": [
+        0.0,
+        0,
+        40.0
+      ],
+      "mask_scope": "TC60"
+    },
+    {
+      "part_number": 14,
+      "part_ref": "p14_adjuster_nut",
+      "copy": 2,
+      "instance_id": "p14_adjuster_nut_02",
+      "mask_id": 26,
+      "finish": "98AAB7",
+      "translation_mm": [
+        60.0,
+        -0.0,
+        51.85
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        167,
+        0,
+        -6
+      ],
+      "motion_group": "arm",
+      "in_place_step": "parts_in_place/p14_adjuster_nut_02.step",
+      "material_ref": "steel4140",
+      "pivot_mm": [
+        0.0,
+        0,
+        40.0
+      ],
+      "mask_scope": "TC60"
+    },
+    {
+      "part_number": 15,
+      "part_ref": "p15_spindle_washer",
+      "copy": 1,
+      "instance_id": "p15_spindle_washer_01",
+      "mask_id": 27,
+      "finish": "C9D4DE",
+      "translation_mm": [
+        60.0,
+        0.0,
+        32.2
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        130,
+        0,
+        -38
+      ],
+      "motion_group": "arm",
+      "in_place_step": "parts_in_place/p15_spindle_washer_01.step",
+      "material_ref": "steel4140",
+      "pivot_mm": [
+        0.0,
+        0,
+        40.0
+      ],
+      "mask_scope": "TC60"
+    },
+    {
+      "part_number": 15,
+      "part_ref": "p15_spindle_washer",
+      "copy": 2,
+      "instance_id": "p15_spindle_washer_02",
+      "mask_id": 28,
+      "finish": "C9D4DE",
+      "translation_mm": [
+        60.0,
+        0.0,
+        47.8
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        166,
+        0,
+        -38
+      ],
+      "motion_group": "arm",
+      "in_place_step": "parts_in_place/p15_spindle_washer_02.step",
+      "material_ref": "steel4140",
+      "pivot_mm": [
+        0.0,
+        0,
+        40.0
+      ],
+      "mask_scope": "TC60"
+    },
+    {
+      "part_number": 16,
+      "part_ref": "p16_stop_pin",
+      "copy": 1,
+      "instance_id": "p16_stop_pin_01",
+      "mask_id": 29,
+      "finish": "9DABBA",
+      "translation_mm": [
+        -53.0,
+        -1.5,
+        23.0
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        143,
+        0,
+        -79
+      ],
+      "motion_group": "fixed",
+      "in_place_step": "parts_in_place/p16_stop_pin_01.step",
+      "material_ref": "steel4140",
+      "pivot_mm": null,
+      "mask_scope": "TC60"
+    },
+    {
+      "part_number": 17,
+      "part_ref": "p17_stop_sleeve",
+      "copy": 1,
+      "instance_id": "p17_stop_sleeve_01",
+      "mask_id": 30,
+      "finish": "BB833C",
+      "translation_mm": [
+        -53.0,
+        0.0,
+        23.0
+      ],
+      "rotation_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exploded_translation_mm": [
+        -158,
+        0,
+        110
+      ],
+      "motion_group": "fixed",
+      "in_place_step": "parts_in_place/p17_stop_sleeve_01.step",
+      "material_ref": "bronze954",
+      "pivot_mm": null,
+      "mask_scope": "TC60"
+    }
+  ],
+  "relationships": [
+    {
+      "edge_id": "E01",
+      "part_a": "p01_clevis_base_01",
+      "part_b": "p08_anchor_pin_01",
+      "relation": "ground journal",
+      "description": "Axis fixed in the frame by ideal constraint.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E02",
+      "part_a": "p08_anchor_pin_01",
+      "part_b": "p02_pivot_bush_01",
+      "relation": "revolute",
+      "description": "8 mm journal inside 8.08 mm bore.",
+      "evidence": "ideal constraint"
+    },
+    {
+      "edge_id": "E03",
+      "part_a": "p04_handle_lever_01",
+      "part_b": "p02_pivot_bush_01",
+      "relation": "bush seat",
+      "description": "Line-to-line nominal housing.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E04",
+      "part_a": "p10_pin_retainer_01",
+      "part_b": "p08_anchor_pin_01",
+      "relation": "retention",
+      "description": "M4 nominal retainer.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E05",
+      "part_a": "p03_pivot_spacer_01",
+      "part_b": "p08_anchor_pin_01",
+      "relation": "sleeve",
+      "description": "Spacer concentric with pin.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E06",
+      "part_a": "p03_pivot_spacer_01",
+      "part_b": "p01_clevis_base_01",
+      "relation": "side gap",
+      "description": "0.1 mm to nearest cheek.",
+      "evidence": "geometry"
+    },
+    {
+      "edge_id": "E07",
+      "part_a": "p03_pivot_spacer_01",
+      "part_b": "p04_handle_lever_01",
+      "relation": "side gap",
+      "description": "0.2 mm to inner member.",
+      "evidence": "geometry"
+    },
+    {
+      "edge_id": "E08",
+      "part_a": "p03_pivot_spacer_02",
+      "part_b": "p08_anchor_pin_01",
+      "relation": "sleeve",
+      "description": "Spacer concentric with pin.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E09",
+      "part_a": "p03_pivot_spacer_02",
+      "part_b": "p01_clevis_base_01",
+      "relation": "side gap",
+      "description": "0.1 mm to nearest cheek.",
+      "evidence": "geometry"
+    },
+    {
+      "edge_id": "E10",
+      "part_a": "p03_pivot_spacer_02",
+      "part_b": "p04_handle_lever_01",
+      "relation": "side gap",
+      "description": "0.2 mm to inner member.",
+      "evidence": "geometry"
+    },
+    {
+      "edge_id": "E11",
+      "part_a": "p04_handle_lever_01",
+      "part_b": "p11_link_bush_01",
+      "relation": "bush seat",
+      "description": "Nominal 10 mm housing.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E12",
+      "part_a": "p09_knee_pin_01",
+      "part_b": "p11_link_bush_01",
+      "relation": "revolute",
+      "description": "6 mm pin in 6.08 mm bush.",
+      "evidence": "ideal constraint"
+    },
+    {
+      "edge_id": "E13",
+      "part_a": "p10_pin_retainer_03",
+      "part_b": "p09_knee_pin_01",
+      "relation": "retention",
+      "description": "Nominal M4 thread.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E14",
+      "part_a": "p09_knee_pin_01",
+      "part_b": "p07_toggle_link_01",
+      "relation": "link eye",
+      "description": "Ideal common pivot through the two plates.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E15",
+      "part_a": "p07_toggle_link_01",
+      "part_b": "p04_handle_lever_01",
+      "relation": "side gap",
+      "description": "0.30 mm between plate and central member.",
+      "evidence": "geometry"
+    },
+    {
+      "edge_id": "E16",
+      "part_a": "p09_knee_pin_01",
+      "part_b": "p07_toggle_link_02",
+      "relation": "link eye",
+      "description": "Ideal common pivot through the two plates.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E17",
+      "part_a": "p07_toggle_link_02",
+      "part_b": "p04_handle_lever_01",
+      "relation": "side gap",
+      "description": "0.30 mm between plate and central member.",
+      "evidence": "geometry"
+    },
+    {
+      "edge_id": "E18",
+      "part_a": "p14_adjuster_nut_01",
+      "part_b": "p12_pressure_spindle_01",
+      "relation": "thread",
+      "description": "Nut sets spindle height. Nominal M8.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E19",
+      "part_a": "p14_adjuster_nut_01",
+      "part_b": "p15_spindle_washer_01",
+      "relation": "face seat",
+      "description": "Nut bears on washer.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E20",
+      "part_a": "p15_spindle_washer_01",
+      "part_b": "p06_clamp_arm_01",
+      "relation": "face seat",
+      "description": "Washer bears on spindle eye.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E21",
+      "part_a": "p15_spindle_washer_01",
+      "part_b": "p12_pressure_spindle_01",
+      "relation": "through hole",
+      "description": "0.2 mm centred radial clearance.",
+      "evidence": "geometry"
+    },
+    {
+      "edge_id": "E22",
+      "part_a": "p01_clevis_base_01",
+      "part_b": "p08_anchor_pin_02",
+      "relation": "ground journal",
+      "description": "Axis fixed in the frame by ideal constraint.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E23",
+      "part_a": "p08_anchor_pin_02",
+      "part_b": "p02_pivot_bush_02",
+      "relation": "revolute",
+      "description": "8 mm journal inside 8.08 mm bore.",
+      "evidence": "ideal constraint"
+    },
+    {
+      "edge_id": "E24",
+      "part_a": "p06_clamp_arm_01",
+      "part_b": "p02_pivot_bush_02",
+      "relation": "bush seat",
+      "description": "Line-to-line nominal housing.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E25",
+      "part_a": "p10_pin_retainer_02",
+      "part_b": "p08_anchor_pin_02",
+      "relation": "retention",
+      "description": "M4 nominal retainer.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E26",
+      "part_a": "p03_pivot_spacer_03",
+      "part_b": "p08_anchor_pin_02",
+      "relation": "sleeve",
+      "description": "Spacer concentric with pin.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E27",
+      "part_a": "p03_pivot_spacer_03",
+      "part_b": "p01_clevis_base_01",
+      "relation": "side gap",
+      "description": "0.1 mm to nearest cheek.",
+      "evidence": "geometry"
+    },
+    {
+      "edge_id": "E28",
+      "part_a": "p03_pivot_spacer_03",
+      "part_b": "p06_clamp_arm_01",
+      "relation": "side gap",
+      "description": "0.2 mm to inner member.",
+      "evidence": "geometry"
+    },
+    {
+      "edge_id": "E29",
+      "part_a": "p03_pivot_spacer_04",
+      "part_b": "p08_anchor_pin_02",
+      "relation": "sleeve",
+      "description": "Spacer concentric with pin.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E30",
+      "part_a": "p03_pivot_spacer_04",
+      "part_b": "p01_clevis_base_01",
+      "relation": "side gap",
+      "description": "0.1 mm to nearest cheek.",
+      "evidence": "geometry"
+    },
+    {
+      "edge_id": "E31",
+      "part_a": "p03_pivot_spacer_04",
+      "part_b": "p06_clamp_arm_01",
+      "relation": "side gap",
+      "description": "0.2 mm to inner member.",
+      "evidence": "geometry"
+    },
+    {
+      "edge_id": "E32",
+      "part_a": "p06_clamp_arm_01",
+      "part_b": "p11_link_bush_02",
+      "relation": "bush seat",
+      "description": "Nominal 10 mm housing.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E33",
+      "part_a": "p09_knee_pin_02",
+      "part_b": "p11_link_bush_02",
+      "relation": "revolute",
+      "description": "6 mm pin in 6.08 mm bush.",
+      "evidence": "ideal constraint"
+    },
+    {
+      "edge_id": "E34",
+      "part_a": "p10_pin_retainer_04",
+      "part_b": "p09_knee_pin_02",
+      "relation": "retention",
+      "description": "Nominal M4 thread.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E35",
+      "part_a": "p09_knee_pin_02",
+      "part_b": "p07_toggle_link_01",
+      "relation": "link eye",
+      "description": "Ideal common pivot through the two plates.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E36",
+      "part_a": "p07_toggle_link_01",
+      "part_b": "p06_clamp_arm_01",
+      "relation": "side gap",
+      "description": "0.30 mm between plate and central member.",
+      "evidence": "geometry"
+    },
+    {
+      "edge_id": "E37",
+      "part_a": "p09_knee_pin_02",
+      "part_b": "p07_toggle_link_02",
+      "relation": "link eye",
+      "description": "Ideal common pivot through the two plates.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E38",
+      "part_a": "p07_toggle_link_02",
+      "part_b": "p06_clamp_arm_01",
+      "relation": "side gap",
+      "description": "0.30 mm between plate and central member.",
+      "evidence": "geometry"
+    },
+    {
+      "edge_id": "E39",
+      "part_a": "p14_adjuster_nut_02",
+      "part_b": "p12_pressure_spindle_01",
+      "relation": "thread",
+      "description": "Nut sets spindle height. Nominal M8.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E40",
+      "part_a": "p14_adjuster_nut_02",
+      "part_b": "p15_spindle_washer_02",
+      "relation": "face seat",
+      "description": "Nut bears on washer.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E41",
+      "part_a": "p15_spindle_washer_02",
+      "part_b": "p06_clamp_arm_01",
+      "relation": "face seat",
+      "description": "Washer bears on spindle eye.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E42",
+      "part_a": "p15_spindle_washer_02",
+      "part_b": "p12_pressure_spindle_01",
+      "relation": "through hole",
+      "description": "0.2 mm centred radial clearance.",
+      "evidence": "geometry"
+    },
+    {
+      "edge_id": "E43",
+      "part_a": "p01_clevis_base_01",
+      "part_b": "p16_stop_pin_01",
+      "relation": "location",
+      "description": "Grounded cross pin. Retention process omitted.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E44",
+      "part_a": "p16_stop_pin_01",
+      "part_b": "p17_stop_sleeve_01",
+      "relation": "sleeve",
+      "description": "Nominal line-to-line fit.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E45",
+      "part_a": "p04_handle_lever_01",
+      "part_b": "p17_stop_sleeve_01",
+      "relation": "unilateral stop",
+      "description": "Heel touches sleeve at zero travel and separates on opening.",
+      "evidence": "sampled CAD"
+    },
+    {
+      "edge_id": "E46",
+      "part_a": "p04_handle_lever_01",
+      "part_b": "p05_handle_grip_01",
+      "relation": "grip seat",
+      "description": "Grip pocket follows the tang as one group.",
+      "evidence": "design_intent"
+    },
+    {
+      "edge_id": "E47",
+      "part_a": "p06_clamp_arm_01",
+      "part_b": "p12_pressure_spindle_01",
+      "relation": "through hole",
+      "description": "0.3 mm nominal radial clearance.",
+      "evidence": "geometry"
+    },
+    {
+      "edge_id": "E48",
+      "part_a": "p12_pressure_spindle_01",
+      "part_b": "p13_contact_pad_01",
+      "relation": "cup seat",
+      "description": "Cover recess receives the spindle flange.",
+      "evidence": "design_intent"
+    }
+  ],
+  "kinematics": {
+    "independent_dof": 1,
+    "axis": "-Y",
+    "positive": "counterclockwise seen from -Y with +Z up",
+    "zero": "locked stop",
+    "ground_AD_mm": 40,
+    "handle_AB_mm": 24,
+    "link_BC_mm": 26,
+    "arm_DC_mm": 30,
+    "spindle_reach_mm": 60,
+    "dead_centre_deg": 4,
+    "command_deg": [
+      0,
+      75
+    ],
+    "clip_duration_s": 6
+  },
+  "scope": "Nominal teaching model. Four ideal pivots and an explicit closed stop. No hardware opening limiter. No qualified load rating, physical prototype, threads, fit classes or moving workpiece."
+}

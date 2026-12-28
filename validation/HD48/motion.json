@@ -1,0 +1,44 @@
+{
+  "blender": "4.3.2",
+  "frames": 73,
+  "instances_per_frame": 20,
+  "max_abs_position_error_mm": 2.0384788513183594e-05,
+  "max_rotation_matrix_element_error": 2.980232238769531e-07,
+  "wheel_about_Y_deg": 360.0,
+  "pinion_about_Z_deg": -1079.9999999999998,
+  "nonadjacent_self_intersections": {
+    "p01_frame": 0,
+    "p02_palm_handle": 0,
+    "p03_ferrule": 0,
+    "p04_side_handle": 0,
+    "p05_wheel_axle": 0,
+    "p06_wheel_bush": 0,
+    "p07_bevel_wheel": 0,
+    "p08_crank_arm": 0,
+    "p09_axle_cap": 0,
+    "p10_crank_stud": 0,
+    "p11_crank_grip": 0,
+    "p12_spindle": 0,
+    "p13_spindle_bush": 0,
+    "p14_pinion": 0,
+    "p15_spindle_cap": 0,
+    "p16_chuck_body": 0,
+    "p17_split_collet": 0,
+    "p18_chuck_sleeve": 0,
+    "p19_twist_bit": 0
+  },
+  "mesh_check": {
+    "samples": 121,
+    "increment_deg": 0.0625,
+    "first_input_deg": 0,
+    "last_input_deg": 7.5,
+    "intersections": [],
+    "scope": "Full rotating wheel and pinion triangle surfaces. One repeating tooth-pair period. No load or deformation.",
+    "negative_control": {
+      "wheel_deg": 0,
+      "extra_pinion_phase_deg": 11.25,
+      "intersecting_triangle_pairs": 555,
+      "valid_assembly": false
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "role": "Captures the upper spindle end above the top bushing.",
+  "dimensions_mm_unless_labelled": {
+    "head_d": 16,
+    "head_t": 4,
+    "stem": "M5 nominal",
+    "stem_length": 8,
+    "socket_AF": 4,
+    "socket_depth": 2.5
+  },
+  "inspection": "Check head seating and axial play.",
+  "portrait": {
+    "image": "iso.png",
+    "width_px": 640,
+    "height_px": 640,
+    "projection": "orthographic",
+    "frame_width_mm": 18.079085275530815,
+    "camera_position_mm": [
+      41.23998260498047,
+      -65.98397064208984,
+      29.888179779052734
+    ],
+    "target_mm": [
+      0.5150284171104431,
+      -0.8240476250648499,
+      1.3807106018066406
+    ],
+    "camera_right": [
+      0.847998321056366,
+      0.5299989581108093,
+      -0.0
+    ],
+    "camera_up": [
+      -0.18435102701187134,
+      0.2949616312980652,
+      0.9375566244125366
+    ],
+    "towards_camera": [
+      0.4969039857387543,
+      -0.7950463891029358,
+      0.3478327989578247
+    ]
+  }
+}

@@ -1,6 +1,6 @@
 # Mechanical Assembly CAD & Multimodal Training Dataset
 
-A unified Stage-5 relational dataset of **4 synthetic mechanical machines** (**59 unique parts**, **95 total installed part instances**) with multi-format CAD (`.step`, `.glb`), kinematic/cutaway animations, depth & instance segmentation masks, surface point clouds (`.npz`), COCO annotations, assembly sequences, physics/equation models, research PDFs, and validation reports.
+A unified Stage-5 relational dataset of **6 synthetic mechanical machines** (**95 unique parts**, **150+ total installed part instances**) with multi-format CAD (`.step`, `.glb`), kinematic/cutaway/section animations, depth & instance segmentation masks, surface point clouds (`.npz`), COCO annotations, assembly sequences, physics/equation models, research PDFs, and validation reports.
 
 ## Machines
 
@@ -10,6 +10,8 @@ A unified Stage-5 relational dataset of **4 synthetic mechanical machines** (**5
 | `machine_002_external_gear_pump` | `EGP20` | External Spur Gear Pump | 12 | 23 | External spur gear pump with port housing, wear plates, seals, and animated gear motion. |
 | `machine_003_geneva_drive` | `GD04-R2` | Four-Slot External Geneva Drive | 14 | 21 | Intermittent-motion Geneva mechanism (4 input turns per output revolution). |
 | `machine_004_piston_crank` | `SC50` | Single-Cylinder Piston Crank | 17 | 28 | Planar slider-crank mechanism (50 mm bore, 40 mm stroke, 80 mm connecting rod). |
+| `machine_005_toggle_clamp` | `TC60` | Vertical Hold-Down Toggle Clamp | 17 | 30 | 60 mm reach vertical hold-down toggle clamp with lever, toggle plates, adjustable spindle, and closed stop. |
+| `machine_006_hand_drill` | `HD48` | Manual Hand Drill | 19 | 25 | Bevel-gear manual hand drill with bearing frame, palm/side handles, two-bush spindle, and 3-jaw split-collet chuck. |
 
 ## Repository Layout
 
@@ -24,7 +26,9 @@ dataset-repo/
 │   ├── machine_001_bench_vise/
 │   ├── machine_002_external_gear_pump/
 │   ├── machine_003_geneva_drive/
-│   └── machine_004_piston_crank/
+│   ├── machine_004_piston_crank/
+│   ├── machine_005_toggle_clamp/
+│   └── machine_006_hand_drill/
 ├── parts_library/
 │   └── <machine_prefix>_<part_ref>/
 ├── research/<MACHINE>/

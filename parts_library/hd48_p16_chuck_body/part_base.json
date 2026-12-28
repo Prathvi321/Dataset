@@ -1,0 +1,45 @@
+{
+  "role": "Joins the spindle nose to the threaded collet sleeve.",
+  "dimensions_mm_unless_labelled": {
+    "length": 28,
+    "max_OD": 21.6,
+    "upper_hole": "M10 × 13 deep",
+    "lower_thread": "M16 nominal",
+    "nose_length": 15,
+    "shank_relief_d": 4.3,
+    "shank_relief_depth": 8
+  },
+  "inspection": "Check shoulder squareness and spindle fit.",
+  "portrait": {
+    "image": "iso.png",
+    "width_px": 640,
+    "height_px": 640,
+    "projection": "orthographic",
+    "frame_width_mm": 36.18861362338066,
+    "camera_position_mm": [
+      80.01038360595703,
+      -128.01663208007812,
+      56.1185417175293
+    ],
+    "target_mm": [
+      0.44283607602119446,
+      -0.7085478901863098,
+      0.42125701904296875
+    ],
+    "camera_right": [
+      0.847998321056366,
+      0.5299989581108093,
+      -0.0
+    ],
+    "camera_up": [
+      -0.18435102701187134,
+      0.2949616312980652,
+      0.9375566244125366
+    ],
+    "towards_camera": [
+      0.4969039857387543,
+      -0.7950463891029358,
+      0.3478327989578247
+    ]
+  }
+}

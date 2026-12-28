@@ -1,0 +1,44 @@
+{
+  "role": "Flanged front screw limits axial escape of the wheel and crank.",
+  "dimensions_mm_unless_labelled": {
+    "head_d": 20,
+    "head_height": 4,
+    "stem": "M5 nominal",
+    "stem_length": 8,
+    "socket_AF": 5,
+    "socket_depth": 2.5
+  },
+  "inspection": "Confirm running clearance to rotating members.",
+  "portrait": {
+    "image": "iso.png",
+    "width_px": 640,
+    "height_px": 640,
+    "projection": "orthographic",
+    "frame_width_mm": 22.927431389689445,
+    "camera_position_mm": [
+      49.96022033691406,
+      -83.93635559082031,
+      34.97216033935547
+    ],
+    "target_mm": [
+      -0.45009753108024597,
+      -3.2798538208007812,
+      -0.31506362557411194
+    ],
+    "camera_right": [
+      0.847998321056366,
+      0.5299989581108093,
+      -0.0
+    ],
+    "camera_up": [
+      -0.18435102701187134,
+      0.2949616312980652,
+      0.9375566244125366
+    ],
+    "towards_camera": [
+      0.4969039857387543,
+      -0.7950463891029358,
+      0.3478327989578247
+    ]
+  }
+}

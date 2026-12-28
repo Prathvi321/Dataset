@@ -1,0 +1,153 @@
+{
+  "units": "SI. t denotes input angle, time denotes seconds. Convert kinematics.py millimetres to metres before applying SI load equations.",
+  "convention": "XZ plane, positive counterclockwise. Cross is x1 z2 - z1 x2. Rot is a planar rotation. Equations use TC60 conventions. Source IDs indicate background only.",
+  "constants": {
+    "A_m": [
+      -0.04,
+      0.04
+    ],
+    "D_m": [
+      0,
+      0.04
+    ],
+    "a_m": 0.024,
+    "b_m": 0.026,
+    "c_m": 0.03
+  },
+  "symbols": {
+    "L": "radius to a tangential effort",
+    "H": "equivalent work height",
+    "k": "stiffness of a hypothetical total system",
+    "N": "upward normal force on sole centre",
+    "s": "centre height derivative",
+    "T": "positive for opening"
+  },
+  "equations": [
+    {
+      "name": "handle angle",
+      "formula": "alpha = atan2(30,40) + t - radians(4)",
+      "units": "rad",
+      "background": "S05"
+    },
+    {
+      "name": "handle knee",
+      "formula": "B = A + a (cos(alpha), sin(alpha))",
+      "units": "m",
+      "background": "S05"
+    },
+    {
+      "name": "distance between joint centres",
+      "formula": "d = norm(B-D)",
+      "units": "m",
+      "background": "S05"
+    },
+    {
+      "name": "closure domain",
+      "formula": "abs(c-b) <= d <= c+b",
+      "units": "boolean",
+      "background": "S05"
+    },
+    {
+      "name": "circle intersection",
+      "formula": "q = atan2(Bz-Dz,Bx-Dx) - acos((c²+d²-b²)/(2cd)) - pi/2",
+      "units": "rad",
+      "background": "S05"
+    },
+    {
+      "name": "arm pin",
+      "formula": "C = D + c (-sin(q),cos(q))",
+      "units": "m",
+      "background": "S05"
+    },
+    {
+      "name": "output angle",
+      "formula": "u = q(t)-q(0)",
+      "units": "rad",
+      "background": "S05"
+    },
+    {
+      "name": "coupler angle",
+      "formula": "beta = atan2(Cz-Bz,Cx-Bx), v = beta(t)-beta(0)",
+      "units": "rad",
+      "background": "S05"
+    },
+    {
+      "name": "pad point",
+      "formula": "P = D + Rot(u) (0.060,-0.026)",
+      "units": "m",
+      "background": "S05"
+    },
+    {
+      "name": "dead centre",
+      "formula": "cross(B-A,C-B) = 0 and dot(B-A,C-B)>0",
+      "units": "condition",
+      "background": "S01"
+    },
+    {
+      "name": "angle derivative",
+      "formula": "du/dt = cross(B-A,C-B) / cross(C-D,C-B)",
+      "units": "rad/rad",
+      "background": "S07"
+    },
+    {
+      "name": "height derivative",
+      "formula": "s = dPz/dt = (Px-Dx) du/dt",
+      "units": "m/rad",
+      "background": "S06"
+    },
+    {
+      "name": "vertical speed",
+      "formula": "dPz/dtime = s dt/dtime",
+      "units": "m/s",
+      "background": "S16"
+    },
+    {
+      "name": "ideal force ratio",
+      "formula": "R = L/abs(s), undefined when s=0",
+      "units": "dimensionless",
+      "background": "S17"
+    },
+    {
+      "name": "spring displacement",
+      "formula": "delta = max(0,H-Pz)",
+      "units": "m",
+      "background": "S08"
+    },
+    {
+      "name": "normal force",
+      "formula": "N = k delta",
+      "units": "N",
+      "background": "S08"
+    },
+    {
+      "name": "balance torque",
+      "formula": "T = -N s",
+      "units": "N m",
+      "background": "S17"
+    },
+    {
+      "name": "tangential hand force",
+      "formula": "E = T/L",
+      "units": "N",
+      "background": "S17"
+    },
+    {
+      "name": "link pair axial force",
+      "formula": "Q = abs(N (Px-Dx) b / cross(C-D,C-B))",
+      "units": "N",
+      "background": "S17"
+    },
+    {
+      "name": "stop reaction",
+      "formula": "S = T(0)/0.017",
+      "units": "N",
+      "background": "S17"
+    },
+    {
+      "name": "ideal release energy",
+      "formula": "W = k/2 (delta_at_toggle² - delta_at_lock²)",
+      "units": "J",
+      "background": "S08"
+    }
+  ]
+}

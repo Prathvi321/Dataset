@@ -1,0 +1,22 @@
+{
+  "input_deg": 0,
+  "valid_designs": 19,
+  "installed": 20,
+  "bounds_mm": [
+    [
+      -48.53021065708013,
+      -97.80000000000001,
+      -169.0000001
+    ],
+    [
+      74.0,
+      106.99999999999801,
+      167.999999999998
+    ]
+  ],
+  "pairs": 190,
+  "candidate_booleans": 36,
+  "peak_volume_mm3": 0,
+  "threshold_mm3": 1e-05,
+  "interferences": []
+}

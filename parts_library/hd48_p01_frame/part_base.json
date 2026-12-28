@@ -1,0 +1,64 @@
+{
+  "role": "Locates the wheel axle and both spindle bushes on perpendicular axes.",
+  "dimensions_mm_unless_labelled": {
+    "spine_section": [
+      18,
+      13
+    ],
+    "spine_y_range": [
+      21,
+      34
+    ],
+    "spine_z_range": [
+      -72,
+      64
+    ],
+    "axle_boss_OD": 22,
+    "axle_hole": 8,
+    "axle_boss_y": [
+      -10,
+      34
+    ],
+    "socket_d": 12,
+    "socket_depth": 11,
+    "bush_seat_d": 14,
+    "bearing_centres_z": [
+      -27.5,
+      -64.5
+    ],
+    "bearing_spacing": 37
+  },
+  "inspection": "Check bearing coaxiality and axis intersection.",
+  "portrait": {
+    "image": "iso.png",
+    "width_px": 640,
+    "height_px": 640,
+    "projection": "orthographic",
+    "frame_width_mm": 160.179004073143,
+    "camera_position_mm": [
+      396.7600402832031,
+      -517.8401184582032,
+      274.9335021972656
+    ],
+    "target_mm": [
+      -0.10801196843385696,
+      1.1412467456542963,
+      0.17871522903442383
+    ],
+    "camera_right": [
+      0.7943577766418457,
+      0.6074500679969788,
+      -0.0
+    ],
+    "camera_up": [
+      -0.23548252880573273,
+      0.30793869495391846,
+      0.9218034744262695
+    ],
+    "towards_camera": [
+      0.5599496364593506,
+      -0.7322418689727783,
+      0.38765743374824524
+    ]
+  }
+}

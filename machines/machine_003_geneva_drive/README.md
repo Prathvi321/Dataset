@@ -14,6 +14,7 @@ The machine directory is `machines/machine_003_geneva_drive/`. The GLBs are self
 | `assembly_full.glb` | Complete labelled mesh at 0° input. Each mesh node represents an installed piece. |
 | `assembly_exploded.glb` | Separated inspection pose. Only the translations change. |
 | `GD04-Motion.glb` | Play this clip in an animation-capable viewer. Four indexes in 12 seconds at 20 rpm. Start angle −90° and end angle 1,350°. |
+| `phase_*.glb` | Six additional input poses at −45°, −20°, +20°, +45°, +90° and +180°. |
 | `parts_in_place/` | One STEP export per installed piece in the assembled reference frame. |
 | `machine_metadata.json` | Component graph, 36 relationships, machine frame, kinematics and assets. |
 | `instances.jsonl` | Installed IDs, semantic IDs, material references, motion groups, pivots and transforms. |

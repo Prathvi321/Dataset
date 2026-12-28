@@ -1,0 +1,1128 @@
+{
+  "views": [
+    {
+      "image": "renders/assembled_iso.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 178.47783863544464,
+      "camera_position_mm": [
+        299.64141845703125,
+        -651.82763671875,
+        355.54949951171875
+      ],
+      "target_mm": [
+        -15.717638969421387,
+        19.149066925048828,
+        63.67461395263672
+      ],
+      "camera_right": [
+        0.9050237536430359,
+        0.42536115646362305,
+        -0.0
+      ],
+      "camera_up": [
+        -0.15581822395324707,
+        0.3315281569957733,
+        0.9304890036582947
+      ],
+      "towards_camera": [
+        0.3957938551902771,
+        -0.8421145677566528,
+        0.36631983518600464
+      ],
+      "source": "assembly_full.glb",
+      "driver_deg": 0,
+      "base_geometry": "complete",
+      "instance_mask": "masks/assembled_iso.png",
+      "depth": "depth/assembled_iso.png",
+      "silhouette_iou": 0.9997615462257341,
+      "visible_pixels": {
+        "p01_clevis_base_01": 127651,
+        "p02_pivot_bush_01": 0,
+        "p02_pivot_bush_02": 0,
+        "p03_pivot_spacer_01": 105,
+        "p03_pivot_spacer_02": 0,
+        "p03_pivot_spacer_03": 792,
+        "p03_pivot_spacer_04": 47,
+        "p04_handle_lever_01": 15452,
+        "p05_handle_grip_01": 64973,
+        "p06_clamp_arm_01": 47820,
+        "p07_toggle_link_01": 10178,
+        "p07_toggle_link_02": 482,
+        "p08_anchor_pin_01": 4373,
+        "p08_anchor_pin_02": 4369,
+        "p09_knee_pin_01": 2934,
+        "p09_knee_pin_02": 3219,
+        "p10_pin_retainer_01": 0,
+        "p10_pin_retainer_02": 0,
+        "p10_pin_retainer_03": 0,
+        "p10_pin_retainer_04": 4,
+        "p11_link_bush_01": 0,
+        "p11_link_bush_02": 0,
+        "p12_pressure_spindle_01": 7801,
+        "p13_contact_pad_01": 4325,
+        "p14_adjuster_nut_01": 2358,
+        "p14_adjuster_nut_02": 3557,
+        "p15_spindle_washer_01": 433,
+        "p15_spindle_washer_02": 1463,
+        "p16_stop_pin_01": 3772,
+        "p17_stop_sleeve_01": 0
+      }
+    },
+    {
+      "image": "renders/top.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 159.04000401496887,
+      "camera_position_mm": [
+        -1.0,
+        5.374353122533648e-07,
+        814.0001220703125
+      ],
+      "target_mm": [
+        -1.0,
+        5.374353122533648e-07,
+        74.00000762939453
+      ],
+      "camera_right": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "camera_up": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "towards_camera": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "source": "assembly_full.glb",
+      "driver_deg": 0,
+      "base_geometry": "complete",
+      "instance_mask": "masks/top.png",
+      "depth": "depth/top.png",
+      "silhouette_iou": 0.9999150969713877,
+      "visible_pixels": {
+        "p01_clevis_base_01": 131629,
+        "p02_pivot_bush_01": 0,
+        "p02_pivot_bush_02": 0,
+        "p03_pivot_spacer_01": 1080,
+        "p03_pivot_spacer_02": 1080,
+        "p03_pivot_spacer_03": 1355,
+        "p03_pivot_spacer_04": 1355,
+        "p04_handle_lever_01": 7098,
+        "p05_handle_grip_01": 28470,
+        "p06_clamp_arm_01": 34060,
+        "p07_toggle_link_01": 5456,
+        "p07_toggle_link_02": 5456,
+        "p08_anchor_pin_01": 1908,
+        "p08_anchor_pin_02": 1907,
+        "p09_knee_pin_01": 1661,
+        "p09_knee_pin_02": 1661,
+        "p10_pin_retainer_01": 1349,
+        "p10_pin_retainer_02": 1349,
+        "p10_pin_retainer_03": 1349,
+        "p10_pin_retainer_04": 1349,
+        "p11_link_bush_01": 0,
+        "p11_link_bush_02": 0,
+        "p12_pressure_spindle_01": 6082,
+        "p13_contact_pad_01": 0,
+        "p14_adjuster_nut_01": 0,
+        "p14_adjuster_nut_02": 0,
+        "p15_spindle_washer_01": 0,
+        "p15_spindle_washer_02": 3334,
+        "p16_stop_pin_01": 1696,
+        "p17_stop_sleeve_01": 6646
+      }
+    },
+    {
+      "image": "renders/front.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 165.76004028320312,
+      "camera_position_mm": [
+        -1.0,
+        -740.0001220703125,
+        74.00000762939453
+      ],
+      "target_mm": [
+        -1.0,
+        5.374353122533648e-07,
+        74.00000762939453
+      ],
+      "camera_right": [
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "camera_up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "towards_camera": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "source": "assembly_full.glb",
+      "driver_deg": 0,
+      "base_geometry": "complete",
+      "instance_mask": "masks/front.png",
+      "depth": "depth/front.png",
+      "silhouette_iou": 0.9998518713585043,
+      "visible_pixels": {
+        "p01_clevis_base_01": 125010,
+        "p02_pivot_bush_01": 0,
+        "p02_pivot_bush_02": 0,
+        "p03_pivot_spacer_01": 0,
+        "p03_pivot_spacer_02": 0,
+        "p03_pivot_spacer_03": 0,
+        "p03_pivot_spacer_04": 0,
+        "p04_handle_lever_01": 15380,
+        "p05_handle_grip_01": 66700,
+        "p06_clamp_arm_01": 41042,
+        "p07_toggle_link_01": 13251,
+        "p07_toggle_link_02": 0,
+        "p08_anchor_pin_01": 5067,
+        "p08_anchor_pin_02": 5059,
+        "p09_knee_pin_01": 2996,
+        "p09_knee_pin_02": 3630,
+        "p10_pin_retainer_01": 0,
+        "p10_pin_retainer_02": 0,
+        "p10_pin_retainer_03": 0,
+        "p10_pin_retainer_04": 0,
+        "p11_link_bush_01": 0,
+        "p11_link_bush_02": 0,
+        "p12_pressure_spindle_01": 7220,
+        "p13_contact_pad_01": 4565,
+        "p14_adjuster_nut_01": 3720,
+        "p14_adjuster_nut_02": 3720,
+        "p15_spindle_washer_01": 1050,
+        "p15_spindle_washer_02": 1050,
+        "p16_stop_pin_01": 4317,
+        "p17_stop_sleeve_01": 0
+      }
+    },
+    {
+      "image": "renders/end.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 165.76004028320312,
+      "camera_position_mm": [
+        739.0001220703125,
+        5.374353122533648e-07,
+        74.00000762939453
+      ],
+      "target_mm": [
+        -1.0,
+        5.374353122533648e-07,
+        74.00000762939453
+      ],
+      "camera_right": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "camera_up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "towards_camera": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "source": "assembly_full.glb",
+      "driver_deg": 0,
+      "base_geometry": "complete",
+      "instance_mask": "masks/end.png",
+      "depth": "depth/end.png",
+      "silhouette_iou": 0.9994204797419876,
+      "visible_pixels": {
+        "p01_clevis_base_01": 31884,
+        "p02_pivot_bush_01": 0,
+        "p02_pivot_bush_02": 0,
+        "p03_pivot_spacer_01": 0,
+        "p03_pivot_spacer_02": 0,
+        "p03_pivot_spacer_03": 2580,
+        "p03_pivot_spacer_04": 2580,
+        "p04_handle_lever_01": 432,
+        "p05_handle_grip_01": 59424,
+        "p06_clamp_arm_01": 17172,
+        "p07_toggle_link_01": 4514,
+        "p07_toggle_link_02": 4514,
+        "p08_anchor_pin_01": 0,
+        "p08_anchor_pin_02": 1740,
+        "p09_knee_pin_01": 1390,
+        "p09_knee_pin_02": 1514,
+        "p10_pin_retainer_01": 0,
+        "p10_pin_retainer_02": 1224,
+        "p10_pin_retainer_03": 1292,
+        "p10_pin_retainer_04": 1292,
+        "p11_link_bush_01": 0,
+        "p11_link_bush_02": 0,
+        "p12_pressure_spindle_01": 6804,
+        "p13_contact_pad_01": 4564,
+        "p14_adjuster_nut_01": 3200,
+        "p14_adjuster_nut_02": 3200,
+        "p15_spindle_washer_01": 1060,
+        "p15_spindle_washer_02": 1060,
+        "p16_stop_pin_01": 1554,
+        "p17_stop_sleeve_01": 5670
+      }
+    },
+    {
+      "image": "renders/rear.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 174.0460991859436,
+      "camera_position_mm": [
+        -253.0416259765625,
+        707.873779296875,
+        256.2227478027344
+      ],
+      "target_mm": [
+        -4.125552177429199,
+        -3.3149917125701904,
+        66.57241821289062
+      ],
+      "camera_right": [
+        -0.9438583850860596,
+        -0.33035042881965637,
+        0.0
+      ],
+      "camera_up": [
+        0.08063288033008575,
+        -0.23037965595722198,
+        0.9697544574737549
+      ],
+      "towards_camera": [
+        -0.3203587830066681,
+        0.915310800075531,
+        0.24408286809921265
+      ],
+      "source": "assembly_full.glb",
+      "driver_deg": 0,
+      "base_geometry": "complete",
+      "instance_mask": "masks/rear.png",
+      "depth": "depth/rear.png",
+      "silhouette_iou": 0.9991383498482945,
+      "visible_pixels": {
+        "p01_clevis_base_01": 147705,
+        "p02_pivot_bush_01": 0,
+        "p02_pivot_bush_02": 0,
+        "p03_pivot_spacer_01": 106,
+        "p03_pivot_spacer_02": 0,
+        "p03_pivot_spacer_03": 0,
+        "p03_pivot_spacer_04": 0,
+        "p04_handle_lever_01": 19755,
+        "p05_handle_grip_01": 67654,
+        "p06_clamp_arm_01": 38647,
+        "p07_toggle_link_01": 3514,
+        "p07_toggle_link_02": 12771,
+        "p08_anchor_pin_01": 0,
+        "p08_anchor_pin_02": 0,
+        "p09_knee_pin_01": 0,
+        "p09_knee_pin_02": 0,
+        "p10_pin_retainer_01": 3471,
+        "p10_pin_retainer_02": 3474,
+        "p10_pin_retainer_03": 3072,
+        "p10_pin_retainer_04": 3466,
+        "p11_link_bush_01": 0,
+        "p11_link_bush_02": 0,
+        "p12_pressure_spindle_01": 7843,
+        "p13_contact_pad_01": 4418,
+        "p14_adjuster_nut_01": 2814,
+        "p14_adjuster_nut_02": 3674,
+        "p15_spindle_washer_01": 592,
+        "p15_spindle_washer_02": 1335,
+        "p16_stop_pin_01": 893,
+        "p17_stop_sleeve_01": 1800
+      }
+    },
+    {
+      "image": "renders/underside.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 155.20377457141876,
+      "camera_position_mm": [
+        222.32913208007812,
+        -418.16766357421875,
+        -526.4951171875
+      ],
+      "target_mm": [
+        -15.36436939239502,
+        14.002388000488281,
+        56.93449020385742
+      ],
+      "camera_right": [
+        0.8762158751487732,
+        0.4819187521934509,
+        -0.0
+      ],
+      "camera_up": [
+        0.36802950501441956,
+        -0.6691445112228394,
+        0.6456004977226257
+      ],
+      "towards_camera": [
+        0.3111270070075989,
+        -0.5656854510307312,
+        -0.7636753916740417
+      ],
+      "source": "assembly_full.glb",
+      "driver_deg": 0,
+      "base_geometry": "complete",
+      "instance_mask": "masks/underside.png",
+      "depth": "depth/underside.png",
+      "silhouette_iou": 0.9997299214248033,
+      "visible_pixels": {
+        "p01_clevis_base_01": 238469,
+        "p02_pivot_bush_01": 0,
+        "p02_pivot_bush_02": 0,
+        "p03_pivot_spacer_01": 0,
+        "p03_pivot_spacer_02": 0,
+        "p03_pivot_spacer_03": 328,
+        "p03_pivot_spacer_04": 1738,
+        "p04_handle_lever_01": 3245,
+        "p05_handle_grip_01": 58185,
+        "p06_clamp_arm_01": 49750,
+        "p07_toggle_link_01": 5242,
+        "p07_toggle_link_02": 63,
+        "p08_anchor_pin_01": 4671,
+        "p08_anchor_pin_02": 4669,
+        "p09_knee_pin_01": 133,
+        "p09_knee_pin_02": 3524,
+        "p10_pin_retainer_01": 0,
+        "p10_pin_retainer_02": 0,
+        "p10_pin_retainer_03": 0,
+        "p10_pin_retainer_04": 0,
+        "p11_link_bush_01": 0,
+        "p11_link_bush_02": 0,
+        "p12_pressure_spindle_01": 4379,
+        "p13_contact_pad_01": 13425,
+        "p14_adjuster_nut_01": 2626,
+        "p14_adjuster_nut_02": 1401,
+        "p15_spindle_washer_01": 2418,
+        "p15_spindle_washer_02": 0,
+        "p16_stop_pin_01": 1870,
+        "p17_stop_sleeve_01": 0
+      }
+    },
+    {
+      "image": "renders/exploded_view.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 384.0872049331665,
+      "camera_position_mm": [
+        289.33782958984375,
+        -1562.5443115234375,
+        631.8528442382812
+      ],
+      "target_mm": [
+        -1.902642846107483,
+        11.728486061096191,
+        17.886516571044922
+      ],
+      "camera_right": [
+        0.9833145141601562,
+        0.18191319704055786,
+        -0.0
+      ],
+      "camera_up": [
+        -0.0651368796825409,
+        0.3520912230014801,
+        0.9336963295936584
+      ],
+      "towards_camera": [
+        0.16985170543193817,
+        -0.9181172847747803,
+        0.35806572437286377
+      ],
+      "source": "assembly_exploded.glb",
+      "driver_deg": null,
+      "base_geometry": "complete",
+      "instance_mask": "masks/exploded_view.png",
+      "depth": "depth/exploded_view.png",
+      "silhouette_iou": 0.9983975475510346,
+      "visible_pixels": {
+        "p01_clevis_base_01": 36006,
+        "p02_pivot_bush_01": 1059,
+        "p02_pivot_bush_02": 1060,
+        "p03_pivot_spacer_01": 1195,
+        "p03_pivot_spacer_02": 1196,
+        "p03_pivot_spacer_03": 1199,
+        "p03_pivot_spacer_04": 1196,
+        "p04_handle_lever_01": 15951,
+        "p05_handle_grip_01": 13566,
+        "p06_clamp_arm_01": 13528,
+        "p07_toggle_link_01": 3748,
+        "p07_toggle_link_02": 3745,
+        "p08_anchor_pin_01": 1695,
+        "p08_anchor_pin_02": 1691,
+        "p09_knee_pin_01": 958,
+        "p09_knee_pin_02": 959,
+        "p10_pin_retainer_01": 715,
+        "p10_pin_retainer_02": 710,
+        "p10_pin_retainer_03": 713,
+        "p10_pin_retainer_04": 714,
+        "p11_link_bush_01": 842,
+        "p11_link_bush_02": 842,
+        "p12_pressure_spindle_01": 3715,
+        "p13_contact_pad_01": 1539,
+        "p14_adjuster_nut_01": 1002,
+        "p14_adjuster_nut_02": 1020,
+        "p15_spindle_washer_01": 705,
+        "p15_spindle_washer_02": 702,
+        "p16_stop_pin_01": 1348,
+        "p17_stop_sleeve_01": 1344
+      }
+    },
+    {
+      "image": "renders/section_000.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 236.00000143051147,
+      "camera_position_mm": [
+        -40.0,
+        -1000.0,
+        74.0
+      ],
+      "target_mm": [
+        -40.0,
+        0.0,
+        74.0
+      ],
+      "camera_right": [
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "camera_up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "towards_camera": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "source": "section_000.glb",
+      "driver_deg": 0,
+      "base_geometry": "section_display",
+      "instance_mask": "masks/section_000.png",
+      "depth": "depth/section_000.png",
+      "silhouette_iou": 0.9996394808524275,
+      "visible_pixels": {
+        "p01_clevis_base_01": 47707,
+        "p02_pivot_bush_01": 0,
+        "p02_pivot_bush_02": 0,
+        "p03_pivot_spacer_01": 396,
+        "p03_pivot_spacer_02": 0,
+        "p03_pivot_spacer_03": 399,
+        "p03_pivot_spacer_04": 0,
+        "p04_handle_lever_01": 16429,
+        "p05_handle_grip_01": 32866,
+        "p06_clamp_arm_01": 23794,
+        "p07_toggle_link_01": 7085,
+        "p07_toggle_link_02": 0,
+        "p08_anchor_pin_01": 2504,
+        "p08_anchor_pin_02": 2497,
+        "p09_knee_pin_01": 1789,
+        "p09_knee_pin_02": 1793,
+        "p10_pin_retainer_01": 0,
+        "p10_pin_retainer_02": 0,
+        "p10_pin_retainer_03": 0,
+        "p10_pin_retainer_04": 0,
+        "p11_link_bush_01": 0,
+        "p11_link_bush_02": 0,
+        "p12_pressure_spindle_01": 3452,
+        "p13_contact_pad_01": 2233,
+        "p14_adjuster_nut_01": 1820,
+        "p14_adjuster_nut_02": 1820,
+        "p15_spindle_washer_01": 518,
+        "p15_spindle_washer_02": 518,
+        "p16_stop_pin_01": 2126,
+        "p17_stop_sleeve_01": 0
+      }
+    },
+    {
+      "image": "renders/section_004.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 236.00000143051147,
+      "camera_position_mm": [
+        -40.0,
+        -1000.0,
+        74.0
+      ],
+      "target_mm": [
+        -40.0,
+        0.0,
+        74.0
+      ],
+      "camera_right": [
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "camera_up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "towards_camera": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "source": "section_004.glb",
+      "driver_deg": 4,
+      "base_geometry": "section_display",
+      "instance_mask": "masks/section_004.png",
+      "depth": "depth/section_004.png",
+      "silhouette_iou": 0.9996412889683072,
+      "visible_pixels": {
+        "p01_clevis_base_01": 48123,
+        "p02_pivot_bush_01": 0,
+        "p02_pivot_bush_02": 0,
+        "p03_pivot_spacer_01": 396,
+        "p03_pivot_spacer_02": 0,
+        "p03_pivot_spacer_03": 399,
+        "p03_pivot_spacer_04": 0,
+        "p04_handle_lever_01": 16516,
+        "p05_handle_grip_01": 32935,
+        "p06_clamp_arm_01": 23901,
+        "p07_toggle_link_01": 7105,
+        "p07_toggle_link_02": 0,
+        "p08_anchor_pin_01": 2504,
+        "p08_anchor_pin_02": 2497,
+        "p09_knee_pin_01": 1796,
+        "p09_knee_pin_02": 1780,
+        "p10_pin_retainer_01": 0,
+        "p10_pin_retainer_02": 0,
+        "p10_pin_retainer_03": 0,
+        "p10_pin_retainer_04": 0,
+        "p11_link_bush_01": 0,
+        "p11_link_bush_02": 0,
+        "p12_pressure_spindle_01": 3477,
+        "p13_contact_pad_01": 2261,
+        "p14_adjuster_nut_01": 1820,
+        "p14_adjuster_nut_02": 1851,
+        "p15_spindle_washer_01": 518,
+        "p15_spindle_washer_02": 506,
+        "p16_stop_pin_01": 2126,
+        "p17_stop_sleeve_01": 0
+      }
+    },
+    {
+      "image": "renders/section_010.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 236.00000143051147,
+      "camera_position_mm": [
+        -40.0,
+        -1000.0,
+        74.0
+      ],
+      "target_mm": [
+        -40.0,
+        0.0,
+        74.0
+      ],
+      "camera_right": [
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "camera_up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "towards_camera": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "source": "section_010.glb",
+      "driver_deg": 10,
+      "base_geometry": "section_display",
+      "instance_mask": "masks/section_010.png",
+      "depth": "depth/section_010.png",
+      "silhouette_iou": 0.9996297398261099,
+      "visible_pixels": {
+        "p01_clevis_base_01": 48609,
+        "p02_pivot_bush_01": 0,
+        "p02_pivot_bush_02": 0,
+        "p03_pivot_spacer_01": 396,
+        "p03_pivot_spacer_02": 0,
+        "p03_pivot_spacer_03": 399,
+        "p03_pivot_spacer_04": 0,
+        "p04_handle_lever_01": 16510,
+        "p05_handle_grip_01": 32932,
+        "p06_clamp_arm_01": 24117,
+        "p07_toggle_link_01": 7094,
+        "p07_toggle_link_02": 0,
+        "p08_anchor_pin_01": 2504,
+        "p08_anchor_pin_02": 2497,
+        "p09_knee_pin_01": 1786,
+        "p09_knee_pin_02": 1788,
+        "p10_pin_retainer_01": 0,
+        "p10_pin_retainer_02": 0,
+        "p10_pin_retainer_03": 0,
+        "p10_pin_retainer_04": 0,
+        "p11_link_bush_01": 0,
+        "p11_link_bush_02": 0,
+        "p12_pressure_spindle_01": 3517,
+        "p13_contact_pad_01": 2254,
+        "p14_adjuster_nut_01": 1839,
+        "p14_adjuster_nut_02": 1820,
+        "p15_spindle_washer_01": 507,
+        "p15_spindle_washer_02": 518,
+        "p16_stop_pin_01": 2126,
+        "p17_stop_sleeve_01": 0
+      }
+    },
+    {
+      "image": "renders/section_020.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 236.00000143051147,
+      "camera_position_mm": [
+        -40.0,
+        -1000.0,
+        74.0
+      ],
+      "target_mm": [
+        -40.0,
+        0.0,
+        74.0
+      ],
+      "camera_right": [
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "camera_up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "towards_camera": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "source": "section_020.glb",
+      "driver_deg": 20,
+      "base_geometry": "section_display",
+      "instance_mask": "masks/section_020.png",
+      "depth": "depth/section_020.png",
+      "silhouette_iou": 0.9995262004566902,
+      "visible_pixels": {
+        "p01_clevis_base_01": 49051,
+        "p02_pivot_bush_01": 0,
+        "p02_pivot_bush_02": 0,
+        "p03_pivot_spacer_01": 396,
+        "p03_pivot_spacer_02": 0,
+        "p03_pivot_spacer_03": 399,
+        "p03_pivot_spacer_04": 0,
+        "p04_handle_lever_01": 16502,
+        "p05_handle_grip_01": 32931,
+        "p06_clamp_arm_01": 24404,
+        "p07_toggle_link_01": 7103,
+        "p07_toggle_link_02": 0,
+        "p08_anchor_pin_01": 2504,
+        "p08_anchor_pin_02": 2497,
+        "p09_knee_pin_01": 1787,
+        "p09_knee_pin_02": 1782,
+        "p10_pin_retainer_01": 0,
+        "p10_pin_retainer_02": 0,
+        "p10_pin_retainer_03": 0,
+        "p10_pin_retainer_04": 0,
+        "p11_link_bush_01": 0,
+        "p11_link_bush_02": 0,
+        "p12_pressure_spindle_01": 3500,
+        "p13_contact_pad_01": 2249,
+        "p14_adjuster_nut_01": 1838,
+        "p14_adjuster_nut_02": 1838,
+        "p15_spindle_washer_01": 510,
+        "p15_spindle_washer_02": 510,
+        "p16_stop_pin_01": 2126,
+        "p17_stop_sleeve_01": 0
+      }
+    },
+    {
+      "image": "renders/section_035.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 236.00000143051147,
+      "camera_position_mm": [
+        -40.0,
+        -1000.0,
+        74.0
+      ],
+      "target_mm": [
+        -40.0,
+        0.0,
+        74.0
+      ],
+      "camera_right": [
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "camera_up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "towards_camera": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "source": "section_035.glb",
+      "driver_deg": 35,
+      "base_geometry": "section_display",
+      "instance_mask": "masks/section_035.png",
+      "depth": "depth/section_035.png",
+      "silhouette_iou": 0.9994613944628723,
+      "visible_pixels": {
+        "p01_clevis_base_01": 49083,
+        "p02_pivot_bush_01": 0,
+        "p02_pivot_bush_02": 0,
+        "p03_pivot_spacer_01": 396,
+        "p03_pivot_spacer_02": 0,
+        "p03_pivot_spacer_03": 399,
+        "p03_pivot_spacer_04": 0,
+        "p04_handle_lever_01": 16489,
+        "p05_handle_grip_01": 32937,
+        "p06_clamp_arm_01": 24666,
+        "p07_toggle_link_01": 7075,
+        "p07_toggle_link_02": 0,
+        "p08_anchor_pin_01": 2504,
+        "p08_anchor_pin_02": 2497,
+        "p09_knee_pin_01": 1793,
+        "p09_knee_pin_02": 1794,
+        "p10_pin_retainer_01": 0,
+        "p10_pin_retainer_02": 0,
+        "p10_pin_retainer_03": 0,
+        "p10_pin_retainer_04": 0,
+        "p11_link_bush_01": 0,
+        "p11_link_bush_02": 0,
+        "p12_pressure_spindle_01": 3494,
+        "p13_contact_pad_01": 2252,
+        "p14_adjuster_nut_01": 1835,
+        "p14_adjuster_nut_02": 1835,
+        "p15_spindle_washer_01": 513,
+        "p15_spindle_washer_02": 513,
+        "p16_stop_pin_01": 2126,
+        "p17_stop_sleeve_01": 0
+      }
+    },
+    {
+      "image": "renders/section_050.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 236.00000143051147,
+      "camera_position_mm": [
+        -40.0,
+        -1000.0,
+        74.0
+      ],
+      "target_mm": [
+        -40.0,
+        0.0,
+        74.0
+      ],
+      "camera_right": [
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "camera_up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "towards_camera": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "source": "section_050.glb",
+      "driver_deg": 50,
+      "base_geometry": "section_display",
+      "instance_mask": "masks/section_050.png",
+      "depth": "depth/section_050.png",
+      "silhouette_iou": 0.9993540392322295,
+      "visible_pixels": {
+        "p01_clevis_base_01": 48472,
+        "p02_pivot_bush_01": 0,
+        "p02_pivot_bush_02": 0,
+        "p03_pivot_spacer_01": 396,
+        "p03_pivot_spacer_02": 0,
+        "p03_pivot_spacer_03": 399,
+        "p03_pivot_spacer_04": 0,
+        "p04_handle_lever_01": 16411,
+        "p05_handle_grip_01": 32932,
+        "p06_clamp_arm_01": 24806,
+        "p07_toggle_link_01": 7088,
+        "p07_toggle_link_02": 0,
+        "p08_anchor_pin_01": 2504,
+        "p08_anchor_pin_02": 2497,
+        "p09_knee_pin_01": 1792,
+        "p09_knee_pin_02": 1792,
+        "p10_pin_retainer_01": 0,
+        "p10_pin_retainer_02": 0,
+        "p10_pin_retainer_03": 0,
+        "p10_pin_retainer_04": 0,
+        "p11_link_bush_01": 0,
+        "p11_link_bush_02": 0,
+        "p12_pressure_spindle_01": 3496,
+        "p13_contact_pad_01": 2251,
+        "p14_adjuster_nut_01": 1835,
+        "p14_adjuster_nut_02": 1837,
+        "p15_spindle_washer_01": 512,
+        "p15_spindle_washer_02": 516,
+        "p16_stop_pin_01": 2126,
+        "p17_stop_sleeve_01": 0
+      }
+    },
+    {
+      "image": "renders/section_065.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 236.00000143051147,
+      "camera_position_mm": [
+        -40.0,
+        -1000.0,
+        74.0
+      ],
+      "target_mm": [
+        -40.0,
+        0.0,
+        74.0
+      ],
+      "camera_right": [
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "camera_up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "towards_camera": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "source": "section_065.glb",
+      "driver_deg": 65,
+      "base_geometry": "section_display",
+      "instance_mask": "masks/section_065.png",
+      "depth": "depth/section_065.png",
+      "silhouette_iou": 0.9992884692113313,
+      "visible_pixels": {
+        "p01_clevis_base_01": 47241,
+        "p02_pivot_bush_01": 0,
+        "p02_pivot_bush_02": 0,
+        "p03_pivot_spacer_01": 396,
+        "p03_pivot_spacer_02": 0,
+        "p03_pivot_spacer_03": 399,
+        "p03_pivot_spacer_04": 0,
+        "p04_handle_lever_01": 16245,
+        "p05_handle_grip_01": 32934,
+        "p06_clamp_arm_01": 24870,
+        "p07_toggle_link_01": 7097,
+        "p07_toggle_link_02": 0,
+        "p08_anchor_pin_01": 2504,
+        "p08_anchor_pin_02": 2497,
+        "p09_knee_pin_01": 1787,
+        "p09_knee_pin_02": 1789,
+        "p10_pin_retainer_01": 0,
+        "p10_pin_retainer_02": 0,
+        "p10_pin_retainer_03": 0,
+        "p10_pin_retainer_04": 0,
+        "p11_link_bush_01": 0,
+        "p11_link_bush_02": 0,
+        "p12_pressure_spindle_01": 3493,
+        "p13_contact_pad_01": 2250,
+        "p14_adjuster_nut_01": 1837,
+        "p14_adjuster_nut_02": 1836,
+        "p15_spindle_washer_01": 513,
+        "p15_spindle_washer_02": 511,
+        "p16_stop_pin_01": 2126,
+        "p17_stop_sleeve_01": 0
+      }
+    },
+    {
+      "image": "renders/section_075.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 236.00000143051147,
+      "camera_position_mm": [
+        -40.0,
+        -1000.0,
+        74.0
+      ],
+      "target_mm": [
+        -40.0,
+        0.0,
+        74.0
+      ],
+      "camera_right": [
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "camera_up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "towards_camera": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "source": "section_075.glb",
+      "driver_deg": 75,
+      "base_geometry": "section_display",
+      "instance_mask": "masks/section_075.png",
+      "depth": "depth/section_075.png",
+      "silhouette_iou": 0.9995296267924579,
+      "visible_pixels": {
+        "p01_clevis_base_01": 45958,
+        "p02_pivot_bush_01": 0,
+        "p02_pivot_bush_02": 0,
+        "p03_pivot_spacer_01": 396,
+        "p03_pivot_spacer_02": 0,
+        "p03_pivot_spacer_03": 399,
+        "p03_pivot_spacer_04": 0,
+        "p04_handle_lever_01": 16004,
+        "p05_handle_grip_01": 32937,
+        "p06_clamp_arm_01": 24873,
+        "p07_toggle_link_01": 7086,
+        "p07_toggle_link_02": 0,
+        "p08_anchor_pin_01": 2504,
+        "p08_anchor_pin_02": 2497,
+        "p09_knee_pin_01": 1791,
+        "p09_knee_pin_02": 1785,
+        "p10_pin_retainer_01": 0,
+        "p10_pin_retainer_02": 0,
+        "p10_pin_retainer_03": 0,
+        "p10_pin_retainer_04": 0,
+        "p11_link_bush_01": 0,
+        "p11_link_bush_02": 0,
+        "p12_pressure_spindle_01": 3488,
+        "p13_contact_pad_01": 2253,
+        "p14_adjuster_nut_01": 1829,
+        "p14_adjuster_nut_02": 1840,
+        "p15_spindle_washer_01": 503,
+        "p15_spindle_washer_02": 513,
+        "p16_stop_pin_01": 2126,
+        "p17_stop_sleeve_01": 0
+      }
+    },
+    {
+      "image": "renders/section_iso.png",
+      "width_px": 1024,
+      "height_px": 1024,
+      "projection": "orthographic",
+      "frame_width_mm": 194.01974976062775,
+      "camera_position_mm": [
+        284.5155944824219,
+        -740.8989868164062,
+        354.9567565917969
+      ],
+      "target_mm": [
+        -24.55797004699707,
+        12.939032554626465,
+        60.95994186401367
+      ],
+      "camera_right": [
+        0.9252519011497498,
+        0.37935325503349304,
+        -0.0
+      ],
+      "camera_up": [
+        -0.12876224517822266,
+        0.3140542805194855,
+        0.9406328201293945
+      ],
+      "towards_camera": [
+        0.3568321466445923,
+        -0.8703223466873169,
+        0.3394257128238678
+      ],
+      "source": "section_035.glb",
+      "driver_deg": 35,
+      "base_geometry": "section_display",
+      "instance_mask": "masks/section_iso.png",
+      "depth": "depth/section_iso.png",
+      "silhouette_iou": 0.9996808907377576,
+      "visible_pixels": {
+        "p01_clevis_base_01": 85033,
+        "p02_pivot_bush_01": 0,
+        "p02_pivot_bush_02": 0,
+        "p03_pivot_spacer_01": 2731,
+        "p03_pivot_spacer_02": 53,
+        "p03_pivot_spacer_03": 2741,
+        "p03_pivot_spacer_04": 7,
+        "p04_handle_lever_01": 26607,
+        "p05_handle_grip_01": 54999,
+        "p06_clamp_arm_01": 41211,
+        "p07_toggle_link_01": 9703,
+        "p07_toggle_link_02": 1780,
+        "p08_anchor_pin_01": 3754,
+        "p08_anchor_pin_02": 3751,
+        "p09_knee_pin_01": 2758,
+        "p09_knee_pin_02": 2757,
+        "p10_pin_retainer_01": 0,
+        "p10_pin_retainer_02": 0,
+        "p10_pin_retainer_03": 0,
+        "p10_pin_retainer_04": 0,
+        "p11_link_bush_01": 0,
+        "p11_link_bush_02": 0,
+        "p12_pressure_spindle_01": 6314,
+        "p13_contact_pad_01": 3588,
+        "p14_adjuster_nut_01": 2158,
+        "p14_adjuster_nut_02": 2881,
+        "p15_spindle_washer_01": 493,
+        "p15_spindle_washer_02": 1119,
+        "p16_stop_pin_01": 3232,
+        "p17_stop_sleeve_01": 2364
+      }
+    }
+  ],
+  "depth_mm_per_unit": 0.1,
+  "mask_background": 0,
+  "depth_background": 0,
+  "pixel_origin": "upper left, pixel centres at half-integers"
+}

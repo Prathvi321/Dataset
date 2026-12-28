@@ -1,0 +1,448 @@
+{
+  "parts": {
+    "p01_clevis_base": {
+      "vertices": 7588,
+      "triangles": 15212,
+      "volume_mm3": 64242.0164156,
+      "surface_area_mm2": 25896.82132,
+      "bounds_size_mm": [
+        84.0,
+        64.0,
+        50.0
+      ],
+      "min_triangle_area_mm2": 0.01509600511053577,
+      "connected_shells": 1,
+      "watertight": true,
+      "nonmanifold_edges": 0,
+      "nonmanifold_vertices": 0,
+      "winding_consistent": true,
+      "outward": true,
+      "unused_vertices": 0,
+      "duplicate_faces": 0,
+      "degenerate_faces": 0,
+      "cad_volume_mm3": 64242.02929190031,
+      "volume_error_percent": 2e-05,
+      "max_size_error_mm": 0.0
+    },
+    "p02_pivot_bush": {
+      "vertices": 1260,
+      "triangles": 2520,
+      "volume_mm3": 741.8090153,
+      "surface_area_mm2": 880.620453,
+      "bounds_size_mm": [
+        11.999851,
+        12.0,
+        11.999701
+      ],
+      "min_triangle_area_mm2": 0.07896722433542891,
+      "connected_shells": 1,
+      "watertight": true,
+      "nonmanifold_edges": 0,
+      "nonmanifold_vertices": 0,
+      "winding_consistent": true,
+      "outward": true,
+      "unused_vertices": 0,
+      "duplicate_faces": 0,
+      "degenerate_faces": 0,
+      "cad_volume_mm3": 741.8582024928334,
+      "volume_error_percent": 0.0066303,
+      "max_size_error_mm": 0.000299
+    },
+    "p03_pivot_spacer": {
+      "vertices": 1260,
+      "triangles": 2520,
+      "volume_mm3": 879.7540859,
+      "surface_area_mm2": 808.999456,
+      "bounds_size_mm": [
+        13.999825,
+        8.7,
+        13.999652
+      ],
+      "min_triangle_area_mm2": 0.11857444595543143,
+      "connected_shells": 1,
+      "watertight": true,
+      "nonmanifold_edges": 0,
+      "nonmanifold_vertices": 0,
+      "winding_consistent": true,
+      "outward": true,
+      "unused_vertices": 0,
+      "duplicate_faces": 0,
+      "degenerate_faces": 0,
+      "cad_volume_mm3": 879.8124474158017,
+      "volume_error_percent": 0.0066334,
+      "max_size_error_mm": 0.000348
+    },
+    "p04_handle_lever": {
+      "vertices": 1756,
+      "triangles": 3516,
+      "volume_mm3": 23070.6715233,
+      "surface_area_mm2": 8398.667966,
+      "bounds_size_mm": [
+        38.157198,
+        12.0,
+        121.0
+      ],
+      "min_triangle_area_mm2": 0.06741858472196327,
+      "connected_shells": 1,
+      "watertight": true,
+      "nonmanifold_edges": 0,
+      "nonmanifold_vertices": 0,
+      "winding_consistent": true,
+      "outward": true,
+      "unused_vertices": 0,
+      "duplicate_faces": 0,
+      "degenerate_faces": 0,
+      "cad_volume_mm3": 23070.66026637595,
+      "volume_error_percent": 4.88e-05,
+      "max_size_error_mm": 0.000525
+    },
+    "p05_handle_grip": {
+      "vertices": 15704,
+      "triangles": 31404,
+      "volume_mm3": 25355.2240558,
+      "surface_area_mm2": 10311.991609,
+      "bounds_size_mm": [
+        28.0,
+        26.0,
+        72.0
+      ],
+      "min_triangle_area_mm2": 0.0007226983402688347,
+      "connected_shells": 1,
+      "watertight": true,
+      "nonmanifold_edges": 0,
+      "nonmanifold_vertices": 0,
+      "winding_consistent": true,
+      "outward": true,
+      "unused_vertices": 0,
+      "duplicate_faces": 0,
+      "degenerate_faces": 0,
+      "cad_volume_mm3": 25359.229896825294,
+      "volume_error_percent": 0.0157964,
+      "max_size_error_mm": 2e-07
+    },
+    "p06_clamp_arm": {
+      "vertices": 2996,
+      "triangles": 6000,
+      "volume_mm3": 18198.9147787,
+      "surface_area_mm2": 7176.007234,
+      "bounds_size_mm": [
+        79.999733,
+        19.999361,
+        48.9995
+      ],
+      "min_triangle_area_mm2": 0.07964913265095674,
+      "connected_shells": 1,
+      "watertight": true,
+      "nonmanifold_edges": 0,
+      "nonmanifold_vertices": 0,
+      "winding_consistent": true,
+      "outward": true,
+      "unused_vertices": 0,
+      "duplicate_faces": 0,
+      "degenerate_faces": 0,
+      "cad_volume_mm3": 18199.15257148419,
+      "volume_error_percent": 0.0013066,
+      "max_size_error_mm": 0.000639
+    },
+    "p07_toggle_link": {
+      "vertices": 1896,
+      "triangles": 3796,
+      "volume_mm3": 2034.5604294,
+      "surface_area_mm2": 1566.577201,
+      "bounds_size_mm": [
+        34.694569,
+        4.0,
+        31.973888
+      ],
+      "min_triangle_area_mm2": 0.044817838204153304,
+      "connected_shells": 1,
+      "watertight": true,
+      "nonmanifold_edges": 0,
+      "nonmanifold_vertices": 0,
+      "winding_consistent": true,
+      "outward": true,
+      "unused_vertices": 0,
+      "duplicate_faces": 0,
+      "degenerate_faces": 0,
+      "cad_volume_mm3": 2034.5916057175361,
+      "volume_error_percent": 0.0015323,
+      "max_size_error_mm": 0.0001511
+    },
+    "p08_anchor_pin": {
+      "vertices": 1890,
+      "triangles": 3776,
+      "volume_mm3": 2227.7127656,
+      "surface_area_mm2": 1453.577671,
+      "bounds_size_mm": [
+        12.999839,
+        41.400002,
+        12.999677
+      ],
+      "min_triangle_area_mm2": 1.5866576905665397e-05,
+      "connected_shells": 1,
+      "watertight": true,
+      "nonmanifold_edges": 0,
+      "nonmanifold_vertices": 0,
+      "winding_consistent": true,
+      "outward": true,
+      "unused_vertices": 0,
+      "duplicate_faces": 0,
+      "degenerate_faces": 0,
+      "cad_volume_mm3": 2227.8604302932085,
+      "volume_error_percent": 0.0066281,
+      "max_size_error_mm": 0.000323
+    },
+    "p09_knee_pin": {
+      "vertices": 1890,
+      "triangles": 3776,
+      "volume_mm3": 781.1052296,
+      "surface_area_mm2": 791.972936,
+      "bounds_size_mm": [
+        10.999864,
+        24.1,
+        10.999726
+      ],
+      "min_triangle_area_mm2": 1.5866576905665397e-05,
+      "connected_shells": 1,
+      "watertight": true,
+      "nonmanifold_edges": 0,
+      "nonmanifold_vertices": 0,
+      "winding_consistent": true,
+      "outward": true,
+      "unused_vertices": 0,
+      "duplicate_faces": 0,
+      "degenerate_faces": 0,
+      "cad_volume_mm3": 781.1570133151057,
+      "volume_error_percent": 0.0066291,
+      "max_size_error_mm": 0.000274
+    },
+    "p10_pin_retainer": {
+      "vertices": 1272,
+      "triangles": 2540,
+      "volume_mm3": 357.4509345,
+      "surface_area_mm2": 402.472338,
+      "bounds_size_mm": [
+        10.999864,
+        10.0,
+        10.999726
+      ],
+      "min_triangle_area_mm2": 1.5866576905665397e-05,
+      "connected_shells": 1,
+      "watertight": true,
+      "nonmanifold_edges": 0,
+      "nonmanifold_vertices": 0,
+      "winding_consistent": true,
+      "outward": true,
+      "unused_vertices": 0,
+      "duplicate_faces": 0,
+      "degenerate_faces": 0,
+      "cad_volume_mm3": 357.4756703456905,
+      "volume_error_percent": 0.0069196,
+      "max_size_error_mm": 0.000274
+    },
+    "p11_link_bush": {
+      "vertices": 1260,
+      "triangles": 2520,
+      "volume_mm3": 594.0382913,
+      "surface_area_mm2": 705.198051,
+      "bounds_size_mm": [
+        9.999876,
+        12.0,
+        9.999752
+      ],
+      "min_triangle_area_mm2": 0.05942077912700938,
+      "connected_shells": 1,
+      "watertight": true,
+      "nonmanifold_edges": 0,
+      "nonmanifold_vertices": 0,
+      "winding_consistent": true,
+      "outward": true,
+      "unused_vertices": 0,
+      "duplicate_faces": 0,
+      "degenerate_faces": 0,
+      "cad_volume_mm3": 594.0776840679657,
+      "volume_error_percent": 0.0066309,
+      "max_size_error_mm": 0.000248
+    },
+    "p12_pressure_spindle": {
+      "vertices": 1272,
+      "triangles": 2540,
+      "volume_mm3": 3747.5204507,
+      "surface_area_mm2": 2076.072329,
+      "bounds_size_mm": [
+        15.999602,
+        15.999801,
+        50.0
+      ],
+      "min_triangle_area_mm2": 0.00025386523049064635,
+      "connected_shells": 1,
+      "watertight": true,
+      "nonmanifold_edges": 0,
+      "nonmanifold_vertices": 0,
+      "winding_consistent": true,
+      "outward": true,
+      "unused_vertices": 0,
+      "duplicate_faces": 0,
+      "degenerate_faces": 0,
+      "cad_volume_mm3": 3747.7204136441223,
+      "volume_error_percent": 0.0053356,
+      "max_size_error_mm": 0.000398
+    },
+    "p13_contact_pad": {
+      "vertices": 10282,
+      "triangles": 20560,
+      "volume_mm3": 1268.357249,
+      "surface_area_mm2": 1128.559019,
+      "bounds_size_mm": [
+        20.0,
+        19.997377,
+        6.0
+      ],
+      "min_triangle_area_mm2": 0.0010867765564057663,
+      "connected_shells": 1,
+      "watertight": true,
+      "nonmanifold_edges": 0,
+      "nonmanifold_vertices": 0,
+      "winding_consistent": true,
+      "outward": true,
+      "unused_vertices": 0,
+      "duplicate_faces": 0,
+      "degenerate_faces": 0,
+      "cad_volume_mm3": 1268.5871571537396,
+      "volume_error_percent": 0.0181232,
+      "max_size_error_mm": 0.0026231
+    },
+    "p14_adjuster_nut": {
+      "vertices": 642,
+      "triangles": 1284,
+      "volume_mm3": 624.6249633,
+      "surface_area_mm2": 648.268997,
+      "bounds_size_mm": [
+        15.011107,
+        13.0,
+        6.5
+      ],
+      "min_triangle_area_mm2": 0.10048236783837172,
+      "connected_shells": 1,
+      "watertight": true,
+      "nonmanifold_edges": 0,
+      "nonmanifold_vertices": 0,
+      "winding_consistent": true,
+      "outward": true,
+      "unused_vertices": 0,
+      "duplicate_faces": 0,
+      "degenerate_faces": 0,
+      "cad_volume_mm3": 624.603270083828,
+      "volume_error_percent": 0.0034731,
+      "max_size_error_mm": 0.0
+    },
+    "p15_spindle_washer": {
+      "vertices": 1260,
+      "triangles": 2520,
+      "volume_mm3": 274.4816036,
+      "surface_area_mm2": 470.77421,
+      "bounds_size_mm": [
+        16.999578,
+        16.999788,
+        1.6
+      ],
+      "min_triangle_area_mm2": 0.06701938485827176,
+      "connected_shells": 1,
+      "watertight": true,
+      "nonmanifold_edges": 0,
+      "nonmanifold_vertices": 0,
+      "winding_consistent": true,
+      "outward": true,
+      "unused_vertices": 0,
+      "duplicate_faces": 0,
+      "degenerate_faces": 0,
+      "cad_volume_mm3": 274.49979970006797,
+      "volume_error_percent": 0.0066288,
+      "max_size_error_mm": 0.000422
+    },
+    "p16_stop_pin": {
+      "vertices": 1260,
+      "triangles": 2516,
+      "volume_mm3": 1413.622956,
+      "surface_area_mm2": 1055.546386,
+      "bounds_size_mm": [
+        11.999851,
+        41.0,
+        11.999701
+      ],
+      "min_triangle_area_mm2": 3.569666046487896e-05,
+      "connected_shells": 1,
+      "watertight": true,
+      "nonmanifold_edges": 0,
+      "nonmanifold_vertices": 0,
+      "winding_consistent": true,
+      "outward": true,
+      "unused_vertices": 0,
+      "duplicate_faces": 0,
+      "degenerate_faces": 0,
+      "cad_volume_mm3": 1413.7166941153869,
+      "volume_error_percent": 0.0066306,
+      "max_size_error_mm": 0.000299
+    },
+    "p17_stop_sleeve": {
+      "vertices": 1260,
+      "triangles": 2520,
+      "volume_mm3": 1487.7596366,
+      "surface_area_mm2": 1588.357934,
+      "bounds_size_mm": [
+        9.999876,
+        29.6,
+        9.999752
+      ],
+      "min_triangle_area_mm2": 0.05983565797657775,
+      "connected_shells": 1,
+      "watertight": true,
+      "nonmanifold_edges": 0,
+      "nonmanifold_vertices": 0,
+      "winding_consistent": true,
+      "outward": true,
+      "unused_vertices": 0,
+      "duplicate_faces": 0,
+      "degenerate_faces": 0,
+      "cad_volume_mm3": 1487.858280740159,
+      "volume_error_percent": 0.0066299,
+      "max_size_error_mm": 0.000248
+    }
+  },
+  "assemblies": {
+    "full": {
+      "instances": 30,
+      "triangles": 144892,
+      "matched_unique_meshes": 17,
+      "bounds_mm": [
+        [
+          -72.0,
+          -32.0,
+          0.0
+        ],
+        [
+          70.0,
+          32.0,
+          148.0
+        ]
+      ]
+    },
+    "exploded": {
+      "instances": 30,
+      "triangles": 144892,
+      "matched_unique_meshes": 17,
+      "bounds_mm": [
+        [
+          -172.999926,
+          -32.0,
+          -89.499726
+        ],
+        [
+          174.505554,
+          32.0,
+          141.5
+        ]
+      ]
+    }
+  }
+}

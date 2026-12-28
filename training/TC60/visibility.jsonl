@@ -1,0 +1,480 @@
+{"image_id": 1, "instance_id": "p01_clevis_base_01", "mask_id": 1, "part_number": 1, "state": "visible", "visible_pixels": 127651, "bbox_xywh": [108, 561, 566, 408]}
+{"image_id": 1, "instance_id": "p02_pivot_bush_01", "mask_id": 2, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 1, "instance_id": "p02_pivot_bush_02", "mask_id": 3, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 1, "instance_id": "p03_pivot_spacer_01", "mask_id": 4, "part_number": 3, "state": "visible", "visible_pixels": 105, "bbox_xywh": [308, 627, 33, 8]}
+{"image_id": 1, "instance_id": "p03_pivot_spacer_02", "mask_id": 5, "part_number": 3, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 1, "instance_id": "p03_pivot_spacer_03", "mask_id": 6, "part_number": 3, "state": "visible", "visible_pixels": 792, "bbox_xywh": [515, 663, 53, 63]}
+{"image_id": 1, "instance_id": "p03_pivot_spacer_04", "mask_id": 7, "part_number": 3, "state": "visible", "visible_pixels": 47, "bbox_xywh": [608, 638, 7, 11]}
+{"image_id": 1, "instance_id": "p04_handle_lever_01", "mask_id": 8, "part_number": 4, "state": "visible", "visible_pixels": 15452, "bbox_xywh": [283, 479, 202, 175]}
+{"image_id": 1, "instance_id": "p05_handle_grip_01", "mask_id": 9, "part_number": 5, "state": "visible", "visible_pixels": 64973, "bbox_xywh": [248, 55, 182, 435]}
+{"image_id": 1, "instance_id": "p06_clamp_arm_01", "mask_id": 10, "part_number": 6, "state": "visible", "visible_pixels": 47820, "bbox_xywh": [485, 468, 431, 333]}
+{"image_id": 1, "instance_id": "p07_toggle_link_01", "mask_id": 11, "part_number": 7, "state": "visible", "visible_pixels": 10178, "bbox_xywh": [380, 500, 190, 153]}
+{"image_id": 1, "instance_id": "p07_toggle_link_02", "mask_id": 12, "part_number": 7, "state": "visible", "visible_pixels": 482, "bbox_xywh": [443, 468, 167, 80]}
+{"image_id": 1, "instance_id": "p08_anchor_pin_01", "mask_id": 13, "part_number": 8, "state": "visible", "visible_pixels": 4373, "bbox_xywh": [251, 654, 75, 77]}
+{"image_id": 1, "instance_id": "p08_anchor_pin_02", "mask_id": 14, "part_number": 8, "state": "visible", "visible_pixels": 4369, "bbox_xywh": [459, 690, 75, 76]}
+{"image_id": 1, "instance_id": "p09_knee_pin_01", "mask_id": 15, "part_number": 9, "state": "visible", "visible_pixels": 2934, "bbox_xywh": [382, 592, 65, 58]}
+{"image_id": 1, "instance_id": "p09_knee_pin_02", "mask_id": 16, "part_number": 9, "state": "visible", "visible_pixels": 3219, "bbox_xywh": [484, 519, 65, 65]}
+{"image_id": 1, "instance_id": "p10_pin_retainer_01", "mask_id": 17, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 1, "instance_id": "p10_pin_retainer_02", "mask_id": 18, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 1, "instance_id": "p10_pin_retainer_03", "mask_id": 19, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 1, "instance_id": "p10_pin_retainer_04", "mask_id": 20, "part_number": 10, "state": "visible", "visible_pixels": 4, "bbox_xywh": [596, 482, 6, 7]}
+{"image_id": 1, "instance_id": "p11_link_bush_01", "mask_id": 21, "part_number": 11, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 1, "instance_id": "p11_link_bush_02", "mask_id": 22, "part_number": 11, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 1, "instance_id": "p12_pressure_spindle_01", "mask_id": 23, "part_number": 12, "state": "visible", "visible_pixels": 7801, "bbox_xywh": [813, 583, 91, 283]}
+{"image_id": 1, "instance_id": "p13_contact_pad_01", "mask_id": 24, "part_number": 13, "state": "visible", "visible_pixels": 4325, "bbox_xywh": [801, 837, 115, 64]}
+{"image_id": 1, "instance_id": "p14_adjuster_nut_01", "mask_id": 25, "part_number": 14, "state": "visible", "visible_pixels": 2358, "bbox_xywh": [819, 799, 78, 40]}
+{"image_id": 1, "instance_id": "p14_adjuster_nut_02", "mask_id": 26, "part_number": 14, "state": "visible", "visible_pixels": 3557, "bbox_xywh": [819, 651, 78, 61]}
+{"image_id": 1, "instance_id": "p15_spindle_washer_01", "mask_id": 27, "part_number": 15, "state": "visible", "visible_pixels": 433, "bbox_xywh": [810, 791, 96, 15]}
+{"image_id": 1, "instance_id": "p15_spindle_washer_02", "mask_id": 28, "part_number": 15, "state": "visible", "visible_pixels": 1463, "bbox_xywh": [810, 686, 97, 37]}
+{"image_id": 1, "instance_id": "p16_stop_pin_01", "mask_id": 29, "part_number": 16, "state": "visible", "visible_pixels": 3772, "bbox_xywh": [187, 736, 69, 71]}
+{"image_id": 1, "instance_id": "p17_stop_sleeve_01", "mask_id": 30, "part_number": 17, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 2, "instance_id": "p01_clevis_base_01", "mask_id": 1, "part_number": 1, "state": "visible", "visible_pixels": 131629, "bbox_xywh": [55, 306, 541, 412]}
+{"image_id": 2, "instance_id": "p02_pivot_bush_01", "mask_id": 2, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 2, "instance_id": "p02_pivot_bush_02", "mask_id": 3, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 2, "instance_id": "p03_pivot_spacer_01", "mask_id": 4, "part_number": 3, "state": "visible", "visible_pixels": 1080, "bbox_xywh": [216, 596, 90, 12]}
+{"image_id": 2, "instance_id": "p03_pivot_spacer_02", "mask_id": 5, "part_number": 3, "state": "visible", "visible_pixels": 1080, "bbox_xywh": [216, 416, 90, 12]}
+{"image_id": 2, "instance_id": "p03_pivot_spacer_03", "mask_id": 6, "part_number": 3, "state": "visible", "visible_pixels": 1355, "bbox_xywh": [473, 552, 91, 56]}
+{"image_id": 2, "instance_id": "p03_pivot_spacer_04", "mask_id": 7, "part_number": 3, "state": "visible", "visible_pixels": 1355, "bbox_xywh": [473, 416, 91, 56]}
+{"image_id": 2, "instance_id": "p04_handle_lever_01", "mask_id": 8, "part_number": 4, "state": "visible", "visible_pixels": 7098, "bbox_xywh": [351, 473, 91, 78]}
+{"image_id": 2, "instance_id": "p05_handle_grip_01", "mask_id": 9, "part_number": 5, "state": "visible", "visible_pixels": 28470, "bbox_xywh": [171, 428, 180, 168]}
+{"image_id": 2, "instance_id": "p06_clamp_arm_01", "mask_id": 10, "part_number": 6, "state": "visible", "visible_pixels": 34060, "bbox_xywh": [454, 448, 515, 128]}
+{"image_id": 2, "instance_id": "p07_toggle_link_01", "mask_id": 11, "part_number": 7, "state": "visible", "visible_pixels": 5456, "bbox_xywh": [342, 553, 224, 25]}
+{"image_id": 2, "instance_id": "p07_toggle_link_02", "mask_id": 12, "part_number": 7, "state": "visible", "visible_pixels": 5456, "bbox_xywh": [342, 446, 224, 25]}
+{"image_id": 2, "instance_id": "p08_anchor_pin_01", "mask_id": 13, "part_number": 8, "state": "visible", "visible_pixels": 1908, "bbox_xywh": [219, 388, 84, 267]}
+{"image_id": 2, "instance_id": "p08_anchor_pin_02", "mask_id": 14, "part_number": 8, "state": "visible", "visible_pixels": 1907, "bbox_xywh": [477, 388, 83, 267]}
+{"image_id": 2, "instance_id": "p09_knee_pin_01", "mask_id": 15, "part_number": 9, "state": "visible", "visible_pixels": 1661, "bbox_xywh": [355, 444, 71, 155]}
+{"image_id": 2, "instance_id": "p09_knee_pin_02", "mask_id": 16, "part_number": 9, "state": "visible", "visible_pixels": 1661, "bbox_xywh": [482, 444, 71, 155]}
+{"image_id": 2, "instance_id": "p10_pin_retainer_01", "mask_id": 17, "part_number": 10, "state": "visible", "visible_pixels": 1349, "bbox_xywh": [225, 369, 71, 19]}
+{"image_id": 2, "instance_id": "p10_pin_retainer_02", "mask_id": 18, "part_number": 10, "state": "visible", "visible_pixels": 1349, "bbox_xywh": [483, 369, 71, 19]}
+{"image_id": 2, "instance_id": "p10_pin_retainer_03", "mask_id": 19, "part_number": 10, "state": "visible", "visible_pixels": 1349, "bbox_xywh": [355, 425, 71, 19]}
+{"image_id": 2, "instance_id": "p10_pin_retainer_04", "mask_id": 20, "part_number": 10, "state": "visible", "visible_pixels": 1349, "bbox_xywh": [482, 425, 71, 19]}
+{"image_id": 2, "instance_id": "p11_link_bush_01", "mask_id": 21, "part_number": 11, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 2, "instance_id": "p11_link_bush_02", "mask_id": 22, "part_number": 11, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 2, "instance_id": "p12_pressure_spindle_01", "mask_id": 23, "part_number": 12, "state": "visible", "visible_pixels": 6082, "bbox_xywh": [857, 470, 96, 84]}
+{"image_id": 2, "instance_id": "p13_contact_pad_01", "mask_id": 24, "part_number": 13, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 2, "instance_id": "p14_adjuster_nut_01", "mask_id": 25, "part_number": 14, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 2, "instance_id": "p14_adjuster_nut_02", "mask_id": 26, "part_number": 14, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 2, "instance_id": "p15_spindle_washer_01", "mask_id": 27, "part_number": 15, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 2, "instance_id": "p15_spindle_washer_02", "mask_id": 28, "part_number": 15, "state": "visible", "visible_pixels": 3334, "bbox_xywh": [850, 457, 109, 110]}
+{"image_id": 2, "instance_id": "p16_stop_pin_01", "mask_id": 29, "part_number": 16, "state": "visible", "visible_pixels": 1696, "bbox_xywh": [139, 415, 77, 239]}
+{"image_id": 2, "instance_id": "p17_stop_sleeve_01", "mask_id": 30, "part_number": 17, "state": "visible", "visible_pixels": 6646, "bbox_xywh": [145, 417, 64, 190]}
+{"image_id": 3, "instance_id": "p01_clevis_base_01", "mask_id": 1, "part_number": 1, "state": "visible", "visible_pixels": 125010, "bbox_xywh": [73, 660, 519, 309]}
+{"image_id": 3, "instance_id": "p02_pivot_bush_01", "mask_id": 2, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 3, "instance_id": "p02_pivot_bush_02", "mask_id": 3, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 3, "instance_id": "p03_pivot_spacer_01", "mask_id": 4, "part_number": 3, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 3, "instance_id": "p03_pivot_spacer_02", "mask_id": 5, "part_number": 3, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 3, "instance_id": "p03_pivot_spacer_03", "mask_id": 6, "part_number": 3, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 3, "instance_id": "p03_pivot_spacer_04", "mask_id": 7, "part_number": 3, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 3, "instance_id": "p04_handle_lever_01", "mask_id": 8, "part_number": 4, "state": "visible", "visible_pixels": 15380, "bbox_xywh": [222, 500, 155, 160]}
+{"image_id": 3, "instance_id": "p05_handle_grip_01", "mask_id": 9, "part_number": 5, "state": "visible", "visible_pixels": 66700, "bbox_xywh": [185, 55, 173, 445]}
+{"image_id": 3, "instance_id": "p06_clamp_arm_01", "mask_id": 10, "part_number": 6, "state": "visible", "visible_pixels": 41042, "bbox_xywh": [462, 481, 489, 284]}
+{"image_id": 3, "instance_id": "p07_toggle_link_01", "mask_id": 11, "part_number": 7, "state": "visible", "visible_pixels": 13251, "bbox_xywh": [349, 490, 215, 170]}
+{"image_id": 3, "instance_id": "p07_toggle_link_02", "mask_id": 12, "part_number": 7, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 3, "instance_id": "p08_anchor_pin_01", "mask_id": 13, "part_number": 8, "state": "visible", "visible_pixels": 5067, "bbox_xywh": [231, 682, 80, 80]}
+{"image_id": 3, "instance_id": "p08_anchor_pin_02", "mask_id": 14, "part_number": 8, "state": "visible", "visible_pixels": 5059, "bbox_xywh": [478, 682, 80, 80]}
+{"image_id": 3, "instance_id": "p09_knee_pin_01", "mask_id": 15, "part_number": 9, "state": "visible", "visible_pixels": 2996, "bbox_xywh": [362, 608, 68, 52]}
+{"image_id": 3, "instance_id": "p09_knee_pin_02", "mask_id": 16, "part_number": 9, "state": "visible", "visible_pixels": 3630, "bbox_xywh": [483, 503, 68, 68]}
+{"image_id": 3, "instance_id": "p10_pin_retainer_01", "mask_id": 17, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 3, "instance_id": "p10_pin_retainer_02", "mask_id": 18, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 3, "instance_id": "p10_pin_retainer_03", "mask_id": 19, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 3, "instance_id": "p10_pin_retainer_04", "mask_id": 20, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 3, "instance_id": "p11_link_bush_01", "mask_id": 21, "part_number": 11, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 3, "instance_id": "p11_link_bush_02", "mask_id": 22, "part_number": 11, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 3, "instance_id": "p12_pressure_spindle_01", "mask_id": 23, "part_number": 12, "state": "visible", "visible_pixels": 7220, "bbox_xywh": [839, 555, 99, 291]}
+{"image_id": 3, "instance_id": "p13_contact_pad_01", "mask_id": 24, "part_number": 13, "state": "visible", "visible_pixels": 4565, "bbox_xywh": [827, 846, 124, 37]}
+{"image_id": 3, "instance_id": "p14_adjuster_nut_01", "mask_id": 25, "part_number": 14, "state": "visible", "visible_pixels": 3720, "bbox_xywh": [842, 775, 93, 40]}
+{"image_id": 3, "instance_id": "p14_adjuster_nut_02", "mask_id": 26, "part_number": 14, "state": "visible", "visible_pixels": 3720, "bbox_xywh": [842, 629, 93, 40]}
+{"image_id": 3, "instance_id": "p15_spindle_washer_01", "mask_id": 27, "part_number": 15, "state": "visible", "visible_pixels": 1050, "bbox_xywh": [836, 765, 105, 10]}
+{"image_id": 3, "instance_id": "p15_spindle_washer_02", "mask_id": 28, "part_number": 15, "state": "visible", "visible_pixels": 1050, "bbox_xywh": [836, 669, 105, 10]}
+{"image_id": 3, "instance_id": "p16_stop_pin_01", "mask_id": 29, "part_number": 16, "state": "visible", "visible_pixels": 4317, "bbox_xywh": [154, 790, 74, 74]}
+{"image_id": 3, "instance_id": "p17_stop_sleeve_01", "mask_id": 30, "part_number": 17, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 4, "instance_id": "p01_clevis_base_01", "mask_id": 1, "part_number": 1, "state": "visible", "visible_pixels": 31884, "bbox_xywh": [314, 660, 396, 309]}
+{"image_id": 4, "instance_id": "p02_pivot_bush_01", "mask_id": 2, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 4, "instance_id": "p02_pivot_bush_02", "mask_id": 3, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 4, "instance_id": "p03_pivot_spacer_01", "mask_id": 4, "part_number": 3, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 4, "instance_id": "p03_pivot_spacer_02", "mask_id": 5, "part_number": 3, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 4, "instance_id": "p03_pivot_spacer_03", "mask_id": 6, "part_number": 3, "state": "visible", "visible_pixels": 2580, "bbox_xywh": [420, 679, 30, 86]}
+{"image_id": 4, "instance_id": "p03_pivot_spacer_04", "mask_id": 7, "part_number": 3, "state": "visible", "visible_pixels": 2580, "bbox_xywh": [574, 679, 30, 86]}
+{"image_id": 4, "instance_id": "p04_handle_lever_01", "mask_id": 8, "part_number": 4, "state": "visible", "visible_pixels": 432, "bbox_xywh": [475, 815, 74, 18]}
+{"image_id": 4, "instance_id": "p05_handle_grip_01", "mask_id": 9, "part_number": 5, "state": "visible", "visible_pixels": 59424, "bbox_xywh": [432, 55, 160, 445]}
+{"image_id": 4, "instance_id": "p06_clamp_arm_01", "mask_id": 10, "part_number": 6, "state": "visible", "visible_pixels": 17172, "bbox_xywh": [450, 481, 124, 284]}
+{"image_id": 4, "instance_id": "p07_toggle_link_01", "mask_id": 11, "part_number": 7, "state": "visible", "visible_pixels": 4514, "bbox_xywh": [448, 490, 25, 189]}
+{"image_id": 4, "instance_id": "p07_toggle_link_02", "mask_id": 12, "part_number": 7, "state": "visible", "visible_pixels": 4514, "bbox_xywh": [551, 490, 25, 189]}
+{"image_id": 4, "instance_id": "p08_anchor_pin_01", "mask_id": 13, "part_number": 8, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 4, "instance_id": "p08_anchor_pin_02", "mask_id": 14, "part_number": 8, "state": "visible", "visible_pixels": 1740, "bbox_xywh": [375, 682, 256, 80]}
+{"image_id": 4, "instance_id": "p09_knee_pin_01", "mask_id": 15, "part_number": 9, "state": "visible", "visible_pixels": 1390, "bbox_xywh": [428, 608, 149, 68]}
+{"image_id": 4, "instance_id": "p09_knee_pin_02", "mask_id": 16, "part_number": 9, "state": "visible", "visible_pixels": 1514, "bbox_xywh": [428, 503, 149, 68]}
+{"image_id": 4, "instance_id": "p10_pin_retainer_01", "mask_id": 17, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 4, "instance_id": "p10_pin_retainer_02", "mask_id": 18, "part_number": 10, "state": "visible", "visible_pixels": 1224, "bbox_xywh": [631, 688, 18, 68]}
+{"image_id": 4, "instance_id": "p10_pin_retainer_03", "mask_id": 19, "part_number": 10, "state": "visible", "visible_pixels": 1292, "bbox_xywh": [577, 608, 19, 68]}
+{"image_id": 4, "instance_id": "p10_pin_retainer_04", "mask_id": 20, "part_number": 10, "state": "visible", "visible_pixels": 1292, "bbox_xywh": [577, 503, 19, 68]}
+{"image_id": 4, "instance_id": "p11_link_bush_01", "mask_id": 21, "part_number": 11, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 4, "instance_id": "p11_link_bush_02", "mask_id": 22, "part_number": 11, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 4, "instance_id": "p12_pressure_spindle_01", "mask_id": 23, "part_number": 12, "state": "visible", "visible_pixels": 6804, "bbox_xywh": [463, 555, 98, 291]}
+{"image_id": 4, "instance_id": "p13_contact_pad_01", "mask_id": 24, "part_number": 13, "state": "visible", "visible_pixels": 4564, "bbox_xywh": [450, 846, 124, 37]}
+{"image_id": 4, "instance_id": "p14_adjuster_nut_01", "mask_id": 25, "part_number": 14, "state": "visible", "visible_pixels": 3200, "bbox_xywh": [472, 775, 80, 40]}
+{"image_id": 4, "instance_id": "p14_adjuster_nut_02", "mask_id": 26, "part_number": 14, "state": "visible", "visible_pixels": 3200, "bbox_xywh": [472, 629, 80, 40]}
+{"image_id": 4, "instance_id": "p15_spindle_washer_01", "mask_id": 27, "part_number": 15, "state": "visible", "visible_pixels": 1060, "bbox_xywh": [459, 765, 106, 10]}
+{"image_id": 4, "instance_id": "p15_spindle_washer_02", "mask_id": 28, "part_number": 15, "state": "visible", "visible_pixels": 1060, "bbox_xywh": [459, 669, 106, 10]}
+{"image_id": 4, "instance_id": "p16_stop_pin_01", "mask_id": 29, "part_number": 16, "state": "visible", "visible_pixels": 1554, "bbox_xywh": [376, 790, 229, 74]}
+{"image_id": 4, "instance_id": "p17_stop_sleeve_01", "mask_id": 30, "part_number": 17, "state": "visible", "visible_pixels": 5670, "bbox_xywh": [421, 796, 182, 62]}
+{"image_id": 5, "instance_id": "p01_clevis_base_01", "mask_id": 1, "part_number": 1, "state": "visible", "visible_pixels": 147705, "bbox_xywh": [365, 604, 568, 365]}
+{"image_id": 5, "instance_id": "p02_pivot_bush_01", "mask_id": 2, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 5, "instance_id": "p02_pivot_bush_02", "mask_id": 3, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 5, "instance_id": "p03_pivot_spacer_01", "mask_id": 4, "part_number": 3, "state": "visible", "visible_pixels": 106, "bbox_xywh": [761, 639, 12, 27]}
+{"image_id": 5, "instance_id": "p03_pivot_spacer_02", "mask_id": 5, "part_number": 3, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 5, "instance_id": "p03_pivot_spacer_03", "mask_id": 6, "part_number": 3, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 5, "instance_id": "p03_pivot_spacer_04", "mask_id": 7, "part_number": 3, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 5, "instance_id": "p04_handle_lever_01", "mask_id": 8, "part_number": 4, "state": "visible", "visible_pixels": 19755, "bbox_xywh": [581, 493, 188, 170]}
+{"image_id": 5, "instance_id": "p05_handle_grip_01", "mask_id": 9, "part_number": 5, "state": "visible", "visible_pixels": 67654, "bbox_xywh": [613, 55, 183, 444]}
+{"image_id": 5, "instance_id": "p06_clamp_arm_01", "mask_id": 10, "part_number": 6, "state": "visible", "visible_pixels": 38647, "bbox_xywh": [91, 435, 454, 272]}
+{"image_id": 5, "instance_id": "p07_toggle_link_01", "mask_id": 11, "part_number": 7, "state": "visible", "visible_pixels": 3514, "bbox_xywh": [513, 440, 138, 133]}
+{"image_id": 5, "instance_id": "p07_toggle_link_02", "mask_id": 12, "part_number": 7, "state": "visible", "visible_pixels": 12771, "bbox_xywh": [422, 461, 200, 182]}
+{"image_id": 5, "instance_id": "p08_anchor_pin_01", "mask_id": 13, "part_number": 8, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 5, "instance_id": "p08_anchor_pin_02", "mask_id": 14, "part_number": 8, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 5, "instance_id": "p09_knee_pin_01", "mask_id": 15, "part_number": 9, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 5, "instance_id": "p09_knee_pin_02", "mask_id": 16, "part_number": 9, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 5, "instance_id": "p10_pin_retainer_01", "mask_id": 17, "part_number": 10, "state": "visible", "visible_pixels": 3471, "bbox_xywh": [631, 680, 67, 67]}
+{"image_id": 5, "instance_id": "p10_pin_retainer_02", "mask_id": 18, "part_number": 10, "state": "visible", "visible_pixels": 3474, "bbox_xywh": [409, 661, 67, 67]}
+{"image_id": 5, "instance_id": "p10_pin_retainer_03", "mask_id": 19, "part_number": 10, "state": "visible", "visible_pixels": 3072, "bbox_xywh": [536, 584, 67, 57]}
+{"image_id": 5, "instance_id": "p10_pin_retainer_04", "mask_id": 20, "part_number": 10, "state": "visible", "visible_pixels": 3466, "bbox_xywh": [427, 478, 67, 67]}
+{"image_id": 5, "instance_id": "p11_link_bush_01", "mask_id": 21, "part_number": 11, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 5, "instance_id": "p11_link_bush_02", "mask_id": 22, "part_number": 11, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 5, "instance_id": "p12_pressure_spindle_01", "mask_id": 23, "part_number": 12, "state": "visible", "visible_pixels": 7843, "bbox_xywh": [102, 473, 95, 290]}
+{"image_id": 5, "instance_id": "p13_contact_pad_01", "mask_id": 24, "part_number": 13, "state": "visible", "visible_pixels": 4418, "bbox_xywh": [91, 743, 117, 56]}
+{"image_id": 5, "instance_id": "p14_adjuster_nut_01", "mask_id": 25, "part_number": 14, "state": "visible", "visible_pixels": 2814, "bbox_xywh": [108, 694, 83, 40]}
+{"image_id": 5, "instance_id": "p14_adjuster_nut_02", "mask_id": 26, "part_number": 14, "state": "visible", "visible_pixels": 3674, "bbox_xywh": [108, 544, 83, 55]}
+{"image_id": 5, "instance_id": "p15_spindle_washer_01", "mask_id": 27, "part_number": 15, "state": "visible", "visible_pixels": 592, "bbox_xywh": [99, 685, 97, 14]}
+{"image_id": 5, "instance_id": "p15_spindle_washer_02", "mask_id": 28, "part_number": 15, "state": "visible", "visible_pixels": 1335, "bbox_xywh": [99, 582, 100, 28]}
+{"image_id": 5, "instance_id": "p16_stop_pin_01", "mask_id": 29, "part_number": 16, "state": "visible", "visible_pixels": 893, "bbox_xywh": [723, 797, 34, 34]}
+{"image_id": 5, "instance_id": "p17_stop_sleeve_01", "mask_id": 30, "part_number": 17, "state": "visible", "visible_pixels": 1800, "bbox_xywh": [798, 740, 35, 69]}
+{"image_id": 6, "instance_id": "p01_clevis_base_01", "mask_id": 1, "part_number": 1, "state": "visible", "visible_pixels": 238469, "bbox_xywh": [55, 352, 656, 607]}
+{"image_id": 6, "instance_id": "p02_pivot_bush_01", "mask_id": 2, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 6, "instance_id": "p02_pivot_bush_02", "mask_id": 3, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 6, "instance_id": "p03_pivot_spacer_01", "mask_id": 4, "part_number": 3, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 6, "instance_id": "p03_pivot_spacer_02", "mask_id": 5, "part_number": 3, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 6, "instance_id": "p03_pivot_spacer_03", "mask_id": 6, "part_number": 3, "state": "visible", "visible_pixels": 328, "bbox_xywh": [566, 420, 11, 45]}
+{"image_id": 6, "instance_id": "p03_pivot_spacer_04", "mask_id": 7, "part_number": 3, "state": "visible", "visible_pixels": 1738, "bbox_xywh": [592, 516, 52, 59]}
+{"image_id": 6, "instance_id": "p04_handle_lever_01", "mask_id": 8, "part_number": 4, "state": "visible", "visible_pixels": 3245, "bbox_xywh": [266, 385, 100, 68]}
+{"image_id": 6, "instance_id": "p05_handle_grip_01", "mask_id": 9, "part_number": 5, "state": "visible", "visible_pixels": 58185, "bbox_xywh": [219, 65, 196, 395]}
+{"image_id": 6, "instance_id": "p06_clamp_arm_01", "mask_id": 10, "part_number": 6, "state": "visible", "visible_pixels": 49750, "bbox_xywh": [547, 259, 422, 286]}
+{"image_id": 6, "instance_id": "p07_toggle_link_01", "mask_id": 11, "part_number": 7, "state": "visible", "visible_pixels": 5242, "bbox_xywh": [407, 275, 172, 117]}
+{"image_id": 6, "instance_id": "p07_toggle_link_02", "mask_id": 12, "part_number": 7, "state": "visible", "visible_pixels": 63, "bbox_xywh": [627, 373, 5, 18]}
+{"image_id": 6, "instance_id": "p08_anchor_pin_01", "mask_id": 13, "part_number": 8, "state": "visible", "visible_pixels": 4671, "bbox_xywh": [217, 452, 85, 77]}
+{"image_id": 6, "instance_id": "p08_anchor_pin_02", "mask_id": 14, "part_number": 8, "state": "visible", "visible_pixels": 4669, "bbox_xywh": [448, 355, 85, 77]}
+{"image_id": 6, "instance_id": "p09_knee_pin_01", "mask_id": 15, "part_number": 9, "state": "visible", "visible_pixels": 133, "bbox_xywh": [380, 391, 37, 16]}
+{"image_id": 6, "instance_id": "p09_knee_pin_02", "mask_id": 16, "part_number": 9, "state": "visible", "visible_pixels": 3524, "bbox_xywh": [481, 271, 73, 67]}
+{"image_id": 6, "instance_id": "p10_pin_retainer_01", "mask_id": 17, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 6, "instance_id": "p10_pin_retainer_02", "mask_id": 18, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 6, "instance_id": "p10_pin_retainer_03", "mask_id": 19, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 6, "instance_id": "p10_pin_retainer_04", "mask_id": 20, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 6, "instance_id": "p11_link_bush_01", "mask_id": 21, "part_number": 11, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 6, "instance_id": "p11_link_bush_02", "mask_id": 22, "part_number": 11, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 6, "instance_id": "p12_pressure_spindle_01", "mask_id": 23, "part_number": 12, "state": "visible", "visible_pixels": 4379, "bbox_xywh": [860, 187, 87, 77]}
+{"image_id": 6, "instance_id": "p13_contact_pad_01", "mask_id": 24, "part_number": 13, "state": "visible", "visible_pixels": 13425, "bbox_xywh": [837, 374, 132, 124]}
+{"image_id": 6, "instance_id": "p14_adjuster_nut_01", "mask_id": 25, "part_number": 14, "state": "visible", "visible_pixels": 2626, "bbox_xywh": [860, 338, 87, 49]}
+{"image_id": 6, "instance_id": "p14_adjuster_nut_02", "mask_id": 26, "part_number": 14, "state": "visible", "visible_pixels": 1401, "bbox_xywh": [860, 237, 87, 35]}
+{"image_id": 6, "instance_id": "p15_spindle_washer_01", "mask_id": 27, "part_number": 15, "state": "visible", "visible_pixels": 2418, "bbox_xywh": [847, 326, 112, 67]}
+{"image_id": 6, "instance_id": "p15_spindle_washer_02", "mask_id": 28, "part_number": 15, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 6, "instance_id": "p16_stop_pin_01", "mask_id": 29, "part_number": 16, "state": "visible", "visible_pixels": 1870, "bbox_xywh": [145, 560, 75, 49]}
+{"image_id": 6, "instance_id": "p17_stop_sleeve_01", "mask_id": 30, "part_number": 17, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 7, "instance_id": "p01_clevis_base_01", "mask_id": 1, "part_number": 1, "state": "visible", "visible_pixels": 36006, "bbox_xywh": [79, 603, 245, 182]}
+{"image_id": 7, "instance_id": "p02_pivot_bush_01", "mask_id": 2, "part_number": 2, "state": "visible", "visible_pixels": 1059, "bbox_xywh": [55, 446, 37, 41]}
+{"image_id": 7, "instance_id": "p02_pivot_bush_02", "mask_id": 3, "part_number": 2, "state": "visible", "visible_pixels": 1060, "bbox_xywh": [128, 451, 38, 41]}
+{"image_id": 7, "instance_id": "p03_pivot_spacer_01", "mask_id": 4, "part_number": 3, "state": "visible", "visible_pixels": 1195, "bbox_xywh": [56, 525, 41, 43]}
+{"image_id": 7, "instance_id": "p03_pivot_spacer_02", "mask_id": 5, "part_number": 3, "state": "visible", "visible_pixels": 1196, "bbox_xywh": [126, 530, 41, 43]}
+{"image_id": 7, "instance_id": "p03_pivot_spacer_03", "mask_id": 6, "part_number": 3, "state": "visible", "visible_pixels": 1199, "bbox_xywh": [197, 534, 41, 43]}
+{"image_id": 7, "instance_id": "p03_pivot_spacer_04", "mask_id": 7, "part_number": 3, "state": "visible", "visible_pixels": 1196, "bbox_xywh": [268, 539, 41, 43]}
+{"image_id": 7, "instance_id": "p04_handle_lever_01", "mask_id": 8, "part_number": 4, "state": "visible", "visible_pixels": 15951, "bbox_xywh": [356, 200, 106, 315]}
+{"image_id": 7, "instance_id": "p05_handle_grip_01", "mask_id": 9, "part_number": 5, "state": "visible", "visible_pixels": 13566, "bbox_xywh": [196, 249, 80, 201]}
+{"image_id": 7, "instance_id": "p06_clamp_arm_01", "mask_id": 10, "part_number": 6, "state": "visible", "visible_pixels": 13528, "bbox_xywh": [545, 256, 213, 141]}
+{"image_id": 7, "instance_id": "p07_toggle_link_01", "mask_id": 11, "part_number": 7, "state": "visible", "visible_pixels": 3748, "bbox_xywh": [593, 442, 93, 80]}
+{"image_id": 7, "instance_id": "p07_toggle_link_02", "mask_id": 12, "part_number": 7, "state": "visible", "visible_pixels": 3745, "bbox_xywh": [732, 451, 93, 80]}
+{"image_id": 7, "instance_id": "p08_anchor_pin_01", "mask_id": 13, "part_number": 8, "state": "visible", "visible_pixels": 1695, "bbox_xywh": [379, 656, 48, 65]}
+{"image_id": 7, "instance_id": "p08_anchor_pin_02", "mask_id": 14, "part_number": 8, "state": "visible", "visible_pixels": 1691, "bbox_xywh": [468, 662, 48, 65]}
+{"image_id": 7, "instance_id": "p09_knee_pin_01", "mask_id": 15, "part_number": 9, "state": "visible", "visible_pixels": 958, "bbox_xywh": [570, 679, 34, 44]}
+{"image_id": 7, "instance_id": "p09_knee_pin_02", "mask_id": 16, "part_number": 9, "state": "visible", "visible_pixels": 959, "bbox_xywh": [651, 684, 34, 44]}
+{"image_id": 7, "instance_id": "p10_pin_retainer_01", "mask_id": 17, "part_number": 10, "state": "visible", "visible_pixels": 715, "bbox_xywh": [403, 752, 31, 31]}
+{"image_id": 7, "instance_id": "p10_pin_retainer_02", "mask_id": 18, "part_number": 10, "state": "visible", "visible_pixels": 710, "bbox_xywh": [482, 758, 30, 30]}
+{"image_id": 7, "instance_id": "p10_pin_retainer_03", "mask_id": 19, "part_number": 10, "state": "visible", "visible_pixels": 713, "bbox_xywh": [561, 763, 30, 30]}
+{"image_id": 7, "instance_id": "p10_pin_retainer_04", "mask_id": 20, "part_number": 10, "state": "visible", "visible_pixels": 714, "bbox_xywh": [639, 768, 31, 30]}
+{"image_id": 7, "instance_id": "p11_link_bush_01", "mask_id": 21, "part_number": 11, "state": "visible", "visible_pixels": 842, "bbox_xywh": [68, 362, 32, 36]}
+{"image_id": 7, "instance_id": "p11_link_bush_02", "mask_id": 22, "part_number": 11, "state": "visible", "visible_pixels": 842, "bbox_xywh": [147, 367, 32, 37]}
+{"image_id": 7, "instance_id": "p12_pressure_spindle_01", "mask_id": 23, "part_number": 12, "state": "visible", "visible_pixels": 3715, "bbox_xywh": [867, 280, 43, 139]}
+{"image_id": 7, "instance_id": "p13_contact_pad_01", "mask_id": 24, "part_number": 13, "state": "visible", "visible_pixels": 1539, "bbox_xywh": [865, 474, 53, 33]}
+{"image_id": 7, "instance_id": "p14_adjuster_nut_01", "mask_id": 25, "part_number": 14, "state": "visible", "visible_pixels": 1002, "bbox_xywh": [835, 591, 39, 29]}
+{"image_id": 7, "instance_id": "p14_adjuster_nut_02", "mask_id": 26, "part_number": 14, "state": "visible", "visible_pixels": 1020, "bbox_xywh": [929, 597, 40, 30]}
+{"image_id": 7, "instance_id": "p15_spindle_washer_01", "mask_id": 27, "part_number": 15, "state": "visible", "visible_pixels": 705, "bbox_xywh": [829, 675, 46, 20]}
+{"image_id": 7, "instance_id": "p15_spindle_washer_02", "mask_id": 28, "part_number": 15, "state": "visible", "visible_pixels": 702, "bbox_xywh": [924, 681, 45, 20]}
+{"image_id": 7, "instance_id": "p16_stop_pin_01", "mask_id": 29, "part_number": 16, "state": "visible", "visible_pixels": 1348, "bbox_xywh": [861, 763, 43, 61]}
+{"image_id": 7, "instance_id": "p17_stop_sleeve_01", "mask_id": 30, "part_number": 17, "state": "visible", "visible_pixels": 1344, "bbox_xywh": [77, 240, 40, 53]}
+{"image_id": 8, "instance_id": "p01_clevis_base_01", "mask_id": 1, "part_number": 1, "state": "visible", "visible_pixels": 47707, "bbox_xywh": [373, 616, 365, 217]}
+{"image_id": 8, "instance_id": "p02_pivot_bush_01", "mask_id": 2, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 8, "instance_id": "p02_pivot_bush_02", "mask_id": 3, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 8, "instance_id": "p03_pivot_spacer_01", "mask_id": 4, "part_number": 3, "state": "visible", "visible_pixels": 396, "bbox_xywh": [482, 629, 60, 61]}
+{"image_id": 8, "instance_id": "p03_pivot_spacer_02", "mask_id": 5, "part_number": 3, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 8, "instance_id": "p03_pivot_spacer_03", "mask_id": 6, "part_number": 3, "state": "visible", "visible_pixels": 399, "bbox_xywh": [655, 629, 61, 61]}
+{"image_id": 8, "instance_id": "p03_pivot_spacer_04", "mask_id": 7, "part_number": 3, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 8, "instance_id": "p04_handle_lever_01", "mask_id": 8, "part_number": 4, "state": "visible", "visible_pixels": 16429, "bbox_xywh": [469, 503, 160, 248]}
+{"image_id": 8, "instance_id": "p05_handle_grip_01", "mask_id": 9, "part_number": 5, "state": "visible", "visible_pixels": 32866, "bbox_xywh": [451, 191, 122, 312]}
+{"image_id": 8, "instance_id": "p06_clamp_arm_01", "mask_id": 10, "part_number": 6, "state": "visible", "visible_pixels": 23794, "bbox_xywh": [642, 490, 347, 213]}
+{"image_id": 8, "instance_id": "p07_toggle_link_01", "mask_id": 11, "part_number": 7, "state": "visible", "visible_pixels": 7085, "bbox_xywh": [567, 497, 150, 139]}
+{"image_id": 8, "instance_id": "p07_toggle_link_02", "mask_id": 12, "part_number": 7, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 8, "instance_id": "p08_anchor_pin_01", "mask_id": 13, "part_number": 8, "state": "visible", "visible_pixels": 2504, "bbox_xywh": [484, 631, 56, 57]}
+{"image_id": 8, "instance_id": "p08_anchor_pin_02", "mask_id": 14, "part_number": 8, "state": "visible", "visible_pixels": 2497, "bbox_xywh": [657, 631, 57, 57]}
+{"image_id": 8, "instance_id": "p09_knee_pin_01", "mask_id": 15, "part_number": 9, "state": "visible", "visible_pixels": 1789, "bbox_xywh": [576, 579, 47, 48]}
+{"image_id": 8, "instance_id": "p09_knee_pin_02", "mask_id": 16, "part_number": 9, "state": "visible", "visible_pixels": 1793, "bbox_xywh": [661, 505, 48, 48]}
+{"image_id": 8, "instance_id": "p10_pin_retainer_01", "mask_id": 17, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 8, "instance_id": "p10_pin_retainer_02", "mask_id": 18, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 8, "instance_id": "p10_pin_retainer_03", "mask_id": 19, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 8, "instance_id": "p10_pin_retainer_04", "mask_id": 20, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 8, "instance_id": "p11_link_bush_01", "mask_id": 21, "part_number": 11, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 8, "instance_id": "p11_link_bush_02", "mask_id": 22, "part_number": 11, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 8, "instance_id": "p12_pressure_spindle_01", "mask_id": 23, "part_number": 12, "state": "visible", "visible_pixels": 3452, "bbox_xywh": [911, 542, 70, 204]}
+{"image_id": 8, "instance_id": "p13_contact_pad_01", "mask_id": 24, "part_number": 13, "state": "visible", "visible_pixels": 2233, "bbox_xywh": [903, 746, 86, 26]}
+{"image_id": 8, "instance_id": "p14_adjuster_nut_01", "mask_id": 25, "part_number": 14, "state": "visible", "visible_pixels": 1820, "bbox_xywh": [913, 697, 65, 28]}
+{"image_id": 8, "instance_id": "p14_adjuster_nut_02", "mask_id": 26, "part_number": 14, "state": "visible", "visible_pixels": 1820, "bbox_xywh": [913, 594, 65, 28]}
+{"image_id": 8, "instance_id": "p15_spindle_washer_01", "mask_id": 27, "part_number": 15, "state": "visible", "visible_pixels": 518, "bbox_xywh": [909, 690, 74, 7]}
+{"image_id": 8, "instance_id": "p15_spindle_washer_02", "mask_id": 28, "part_number": 15, "state": "visible", "visible_pixels": 518, "bbox_xywh": [909, 622, 74, 7]}
+{"image_id": 8, "instance_id": "p16_stop_pin_01", "mask_id": 29, "part_number": 16, "state": "visible", "visible_pixels": 2126, "bbox_xywh": [430, 707, 52, 52]}
+{"image_id": 8, "instance_id": "p17_stop_sleeve_01", "mask_id": 30, "part_number": 17, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 9, "instance_id": "p01_clevis_base_01", "mask_id": 1, "part_number": 1, "state": "visible", "visible_pixels": 48123, "bbox_xywh": [373, 616, 365, 217]}
+{"image_id": 9, "instance_id": "p02_pivot_bush_01", "mask_id": 2, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 9, "instance_id": "p02_pivot_bush_02", "mask_id": 3, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 9, "instance_id": "p03_pivot_spacer_01", "mask_id": 4, "part_number": 3, "state": "visible", "visible_pixels": 396, "bbox_xywh": [482, 629, 60, 61]}
+{"image_id": 9, "instance_id": "p03_pivot_spacer_02", "mask_id": 5, "part_number": 3, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 9, "instance_id": "p03_pivot_spacer_03", "mask_id": 6, "part_number": 3, "state": "visible", "visible_pixels": 399, "bbox_xywh": [655, 629, 61, 61]}
+{"image_id": 9, "instance_id": "p03_pivot_spacer_04", "mask_id": 7, "part_number": 3, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 9, "instance_id": "p04_handle_lever_01", "mask_id": 8, "part_number": 4, "state": "visible", "visible_pixels": 16516, "bbox_xywh": [469, 502, 154, 251]}
+{"image_id": 9, "instance_id": "p05_handle_grip_01", "mask_id": 9, "part_number": 5, "state": "visible", "visible_pixels": 32935, "bbox_xywh": [428, 189, 133, 318]}
+{"image_id": 9, "instance_id": "p06_clamp_arm_01", "mask_id": 10, "part_number": 6, "state": "visible", "visible_pixels": 23901, "bbox_xywh": [642, 490, 347, 213]}
+{"image_id": 9, "instance_id": "p07_toggle_link_01", "mask_id": 11, "part_number": 7, "state": "visible", "visible_pixels": 7105, "bbox_xywh": [563, 497, 155, 133]}
+{"image_id": 9, "instance_id": "p07_toggle_link_02", "mask_id": 12, "part_number": 7, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 9, "instance_id": "p08_anchor_pin_01", "mask_id": 13, "part_number": 8, "state": "visible", "visible_pixels": 2504, "bbox_xywh": [484, 631, 56, 57]}
+{"image_id": 9, "instance_id": "p08_anchor_pin_02", "mask_id": 14, "part_number": 8, "state": "visible", "visible_pixels": 2497, "bbox_xywh": [657, 631, 57, 57]}
+{"image_id": 9, "instance_id": "p09_knee_pin_01", "mask_id": 15, "part_number": 9, "state": "visible", "visible_pixels": 1796, "bbox_xywh": [571, 573, 48, 48]}
+{"image_id": 9, "instance_id": "p09_knee_pin_02", "mask_id": 16, "part_number": 9, "state": "visible", "visible_pixels": 1780, "bbox_xywh": [662, 505, 47, 48]}
+{"image_id": 9, "instance_id": "p10_pin_retainer_01", "mask_id": 17, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 9, "instance_id": "p10_pin_retainer_02", "mask_id": 18, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 9, "instance_id": "p10_pin_retainer_03", "mask_id": 19, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 9, "instance_id": "p10_pin_retainer_04", "mask_id": 20, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 9, "instance_id": "p11_link_bush_01", "mask_id": 21, "part_number": 11, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 9, "instance_id": "p11_link_bush_02", "mask_id": 22, "part_number": 11, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 9, "instance_id": "p12_pressure_spindle_01", "mask_id": 23, "part_number": 12, "state": "visible", "visible_pixels": 3477, "bbox_xywh": [911, 543, 69, 205]}
+{"image_id": 9, "instance_id": "p13_contact_pad_01", "mask_id": 24, "part_number": 13, "state": "visible", "visible_pixels": 2261, "bbox_xywh": [902, 747, 87, 27]}
+{"image_id": 9, "instance_id": "p14_adjuster_nut_01", "mask_id": 25, "part_number": 14, "state": "visible", "visible_pixels": 1820, "bbox_xywh": [913, 698, 65, 28]}
+{"image_id": 9, "instance_id": "p14_adjuster_nut_02", "mask_id": 26, "part_number": 14, "state": "visible", "visible_pixels": 1851, "bbox_xywh": [914, 595, 65, 29]}
+{"image_id": 9, "instance_id": "p15_spindle_washer_01", "mask_id": 27, "part_number": 15, "state": "visible", "visible_pixels": 518, "bbox_xywh": [909, 691, 74, 7]}
+{"image_id": 9, "instance_id": "p15_spindle_washer_02", "mask_id": 28, "part_number": 15, "state": "visible", "visible_pixels": 506, "bbox_xywh": [909, 623, 74, 8]}
+{"image_id": 9, "instance_id": "p16_stop_pin_01", "mask_id": 29, "part_number": 16, "state": "visible", "visible_pixels": 2126, "bbox_xywh": [430, 707, 52, 52]}
+{"image_id": 9, "instance_id": "p17_stop_sleeve_01", "mask_id": 30, "part_number": 17, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 10, "instance_id": "p01_clevis_base_01", "mask_id": 1, "part_number": 1, "state": "visible", "visible_pixels": 48609, "bbox_xywh": [373, 616, 365, 217]}
+{"image_id": 10, "instance_id": "p02_pivot_bush_01", "mask_id": 2, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 10, "instance_id": "p02_pivot_bush_02", "mask_id": 3, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 10, "instance_id": "p03_pivot_spacer_01", "mask_id": 4, "part_number": 3, "state": "visible", "visible_pixels": 396, "bbox_xywh": [482, 629, 60, 61]}
+{"image_id": 10, "instance_id": "p03_pivot_spacer_02", "mask_id": 5, "part_number": 3, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 10, "instance_id": "p03_pivot_spacer_03", "mask_id": 6, "part_number": 3, "state": "visible", "visible_pixels": 399, "bbox_xywh": [655, 629, 61, 61]}
+{"image_id": 10, "instance_id": "p03_pivot_spacer_04", "mask_id": 7, "part_number": 3, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 10, "instance_id": "p04_handle_lever_01", "mask_id": 8, "part_number": 4, "state": "visible", "visible_pixels": 16510, "bbox_xywh": [455, 500, 159, 255]}
+{"image_id": 10, "instance_id": "p05_handle_grip_01", "mask_id": 9, "part_number": 5, "state": "visible", "visible_pixels": 32932, "bbox_xywh": [381, 191, 162, 324]}
+{"image_id": 10, "instance_id": "p06_clamp_arm_01", "mask_id": 10, "part_number": 6, "state": "visible", "visible_pixels": 24117, "bbox_xywh": [642, 490, 347, 213]}
+{"image_id": 10, "instance_id": "p07_toggle_link_01", "mask_id": 11, "part_number": 7, "state": "visible", "visible_pixels": 7094, "bbox_xywh": [556, 497, 161, 124]}
+{"image_id": 10, "instance_id": "p07_toggle_link_02", "mask_id": 12, "part_number": 7, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 10, "instance_id": "p08_anchor_pin_01", "mask_id": 13, "part_number": 8, "state": "visible", "visible_pixels": 2504, "bbox_xywh": [484, 631, 56, 57]}
+{"image_id": 10, "instance_id": "p08_anchor_pin_02", "mask_id": 14, "part_number": 8, "state": "visible", "visible_pixels": 2497, "bbox_xywh": [657, 631, 57, 57]}
+{"image_id": 10, "instance_id": "p09_knee_pin_01", "mask_id": 15, "part_number": 9, "state": "visible", "visible_pixels": 1786, "bbox_xywh": [564, 565, 48, 48]}
+{"image_id": 10, "instance_id": "p09_knee_pin_02", "mask_id": 16, "part_number": 9, "state": "visible", "visible_pixels": 1788, "bbox_xywh": [660, 505, 48, 48]}
+{"image_id": 10, "instance_id": "p10_pin_retainer_01", "mask_id": 17, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 10, "instance_id": "p10_pin_retainer_02", "mask_id": 18, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 10, "instance_id": "p10_pin_retainer_03", "mask_id": 19, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 10, "instance_id": "p10_pin_retainer_04", "mask_id": 20, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 10, "instance_id": "p11_link_bush_01", "mask_id": 21, "part_number": 11, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 10, "instance_id": "p11_link_bush_02", "mask_id": 22, "part_number": 11, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 10, "instance_id": "p12_pressure_spindle_01", "mask_id": 23, "part_number": 12, "state": "visible", "visible_pixels": 3517, "bbox_xywh": [912, 541, 69, 204]}
+{"image_id": 10, "instance_id": "p13_contact_pad_01", "mask_id": 24, "part_number": 13, "state": "visible", "visible_pixels": 2254, "bbox_xywh": [903, 745, 87, 26]}
+{"image_id": 10, "instance_id": "p14_adjuster_nut_01", "mask_id": 25, "part_number": 14, "state": "visible", "visible_pixels": 1839, "bbox_xywh": [914, 695, 65, 29]}
+{"image_id": 10, "instance_id": "p14_adjuster_nut_02", "mask_id": 26, "part_number": 14, "state": "visible", "visible_pixels": 1820, "bbox_xywh": [913, 593, 65, 28]}
+{"image_id": 10, "instance_id": "p15_spindle_washer_01", "mask_id": 27, "part_number": 15, "state": "visible", "visible_pixels": 507, "bbox_xywh": [909, 688, 74, 8]}
+{"image_id": 10, "instance_id": "p15_spindle_washer_02", "mask_id": 28, "part_number": 15, "state": "visible", "visible_pixels": 518, "bbox_xywh": [909, 621, 74, 7]}
+{"image_id": 10, "instance_id": "p16_stop_pin_01", "mask_id": 29, "part_number": 16, "state": "visible", "visible_pixels": 2126, "bbox_xywh": [430, 707, 52, 52]}
+{"image_id": 10, "instance_id": "p17_stop_sleeve_01", "mask_id": 30, "part_number": 17, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 11, "instance_id": "p01_clevis_base_01", "mask_id": 1, "part_number": 1, "state": "visible", "visible_pixels": 49051, "bbox_xywh": [373, 616, 365, 217]}
+{"image_id": 11, "instance_id": "p02_pivot_bush_01", "mask_id": 2, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 11, "instance_id": "p02_pivot_bush_02", "mask_id": 3, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 11, "instance_id": "p03_pivot_spacer_01", "mask_id": 4, "part_number": 3, "state": "visible", "visible_pixels": 396, "bbox_xywh": [482, 629, 60, 61]}
+{"image_id": 11, "instance_id": "p03_pivot_spacer_02", "mask_id": 5, "part_number": 3, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 11, "instance_id": "p03_pivot_spacer_03", "mask_id": 6, "part_number": 3, "state": "visible", "visible_pixels": 399, "bbox_xywh": [655, 629, 61, 61]}
+{"image_id": 11, "instance_id": "p03_pivot_spacer_04", "mask_id": 7, "part_number": 3, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 11, "instance_id": "p04_handle_lever_01", "mask_id": 8, "part_number": 4, "state": "visible", "visible_pixels": 16502, "bbox_xywh": [430, 503, 169, 254]}
+{"image_id": 11, "instance_id": "p05_handle_grip_01", "mask_id": 9, "part_number": 5, "state": "visible", "visible_pixels": 32931, "bbox_xywh": [306, 205, 207, 326]}
+{"image_id": 11, "instance_id": "p06_clamp_arm_01", "mask_id": 10, "part_number": 6, "state": "visible", "visible_pixels": 24404, "bbox_xywh": [642, 491, 348, 212]}
+{"image_id": 11, "instance_id": "p07_toggle_link_01", "mask_id": 11, "part_number": 7, "state": "visible", "visible_pixels": 7103, "bbox_xywh": [542, 497, 168, 112]}
+{"image_id": 11, "instance_id": "p07_toggle_link_02", "mask_id": 12, "part_number": 7, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 11, "instance_id": "p08_anchor_pin_01", "mask_id": 13, "part_number": 8, "state": "visible", "visible_pixels": 2504, "bbox_xywh": [484, 631, 56, 57]}
+{"image_id": 11, "instance_id": "p08_anchor_pin_02", "mask_id": 14, "part_number": 8, "state": "visible", "visible_pixels": 2497, "bbox_xywh": [657, 631, 57, 57]}
+{"image_id": 11, "instance_id": "p09_knee_pin_01", "mask_id": 15, "part_number": 9, "state": "visible", "visible_pixels": 1787, "bbox_xywh": [551, 553, 48, 47]}
+{"image_id": 11, "instance_id": "p09_knee_pin_02", "mask_id": 16, "part_number": 9, "state": "visible", "visible_pixels": 1782, "bbox_xywh": [654, 506, 47, 47]}
+{"image_id": 11, "instance_id": "p10_pin_retainer_01", "mask_id": 17, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 11, "instance_id": "p10_pin_retainer_02", "mask_id": 18, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 11, "instance_id": "p10_pin_retainer_03", "mask_id": 19, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 11, "instance_id": "p10_pin_retainer_04", "mask_id": 20, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 11, "instance_id": "p11_link_bush_01", "mask_id": 21, "part_number": 11, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 11, "instance_id": "p11_link_bush_02", "mask_id": 22, "part_number": 11, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 11, "instance_id": "p12_pressure_spindle_01", "mask_id": 23, "part_number": 12, "state": "visible", "visible_pixels": 3500, "bbox_xywh": [906, 526, 79, 207]}
+{"image_id": 11, "instance_id": "p13_contact_pad_01", "mask_id": 24, "part_number": 13, "state": "visible", "visible_pixels": 2249, "bbox_xywh": [907, 729, 88, 30]}
+{"image_id": 11, "instance_id": "p14_adjuster_nut_01", "mask_id": 25, "part_number": 14, "state": "visible", "visible_pixels": 1838, "bbox_xywh": [915, 680, 67, 32]}
+{"image_id": 11, "instance_id": "p14_adjuster_nut_02", "mask_id": 26, "part_number": 14, "state": "visible", "visible_pixels": 1838, "bbox_xywh": [909, 577, 67, 32]}
+{"image_id": 11, "instance_id": "p15_spindle_washer_01", "mask_id": 27, "part_number": 15, "state": "visible", "visible_pixels": 510, "bbox_xywh": [910, 673, 74, 11]}
+{"image_id": 11, "instance_id": "p15_spindle_washer_02", "mask_id": 28, "part_number": 15, "state": "visible", "visible_pixels": 510, "bbox_xywh": [907, 605, 74, 11]}
+{"image_id": 11, "instance_id": "p16_stop_pin_01", "mask_id": 29, "part_number": 16, "state": "visible", "visible_pixels": 2126, "bbox_xywh": [430, 707, 52, 52]}
+{"image_id": 11, "instance_id": "p17_stop_sleeve_01", "mask_id": 30, "part_number": 17, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 12, "instance_id": "p01_clevis_base_01", "mask_id": 1, "part_number": 1, "state": "visible", "visible_pixels": 49083, "bbox_xywh": [373, 616, 365, 217]}
+{"image_id": 12, "instance_id": "p02_pivot_bush_01", "mask_id": 2, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 12, "instance_id": "p02_pivot_bush_02", "mask_id": 3, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 12, "instance_id": "p03_pivot_spacer_01", "mask_id": 4, "part_number": 3, "state": "visible", "visible_pixels": 396, "bbox_xywh": [482, 629, 60, 61]}
+{"image_id": 12, "instance_id": "p03_pivot_spacer_02", "mask_id": 5, "part_number": 3, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 12, "instance_id": "p03_pivot_spacer_03", "mask_id": 6, "part_number": 3, "state": "visible", "visible_pixels": 399, "bbox_xywh": [655, 629, 61, 61]}
+{"image_id": 12, "instance_id": "p03_pivot_spacer_04", "mask_id": 7, "part_number": 3, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 12, "instance_id": "p04_handle_lever_01", "mask_id": 8, "part_number": 4, "state": "visible", "visible_pixels": 16489, "bbox_xywh": [398, 514, 194, 240]}
+{"image_id": 12, "instance_id": "p05_handle_grip_01", "mask_id": 9, "part_number": 5, "state": "visible", "visible_pixels": 32937, "bbox_xywh": [206, 251, 263, 312]}
+{"image_id": 12, "instance_id": "p06_clamp_arm_01", "mask_id": 10, "part_number": 6, "state": "visible", "visible_pixels": 24666, "bbox_xywh": [629, 493, 360, 210]}
+{"image_id": 12, "instance_id": "p07_toggle_link_01", "mask_id": 11, "part_number": 7, "state": "visible", "visible_pixels": 7075, "bbox_xywh": [519, 499, 173, 97]}
+{"image_id": 12, "instance_id": "p07_toggle_link_02", "mask_id": 12, "part_number": 7, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 12, "instance_id": "p08_anchor_pin_01", "mask_id": 13, "part_number": 8, "state": "visible", "visible_pixels": 2504, "bbox_xywh": [484, 631, 56, 57]}
+{"image_id": 12, "instance_id": "p08_anchor_pin_02", "mask_id": 14, "part_number": 8, "state": "visible", "visible_pixels": 2497, "bbox_xywh": [657, 631, 57, 57]}
+{"image_id": 12, "instance_id": "p09_knee_pin_01", "mask_id": 15, "part_number": 9, "state": "visible", "visible_pixels": 1793, "bbox_xywh": [527, 539, 48, 48]}
+{"image_id": 12, "instance_id": "p09_knee_pin_02", "mask_id": 16, "part_number": 9, "state": "visible", "visible_pixels": 1794, "bbox_xywh": [636, 508, 48, 48]}
+{"image_id": 12, "instance_id": "p10_pin_retainer_01", "mask_id": 17, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 12, "instance_id": "p10_pin_retainer_02", "mask_id": 18, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 12, "instance_id": "p10_pin_retainer_03", "mask_id": 19, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 12, "instance_id": "p10_pin_retainer_04", "mask_id": 20, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 12, "instance_id": "p11_link_bush_01", "mask_id": 21, "part_number": 11, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 12, "instance_id": "p11_link_bush_02", "mask_id": 22, "part_number": 11, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 12, "instance_id": "p12_pressure_spindle_01", "mask_id": 23, "part_number": 12, "state": "visible", "visible_pixels": 3494, "bbox_xywh": [886, 488, 106, 213]}
+{"image_id": 12, "instance_id": "p13_contact_pad_01", "mask_id": 24, "part_number": 13, "state": "visible", "visible_pixels": 2252, "bbox_xywh": [915, 686, 90, 41]}
+{"image_id": 12, "instance_id": "p14_adjuster_nut_01", "mask_id": 25, "part_number": 14, "state": "visible", "visible_pixels": 1835, "bbox_xywh": [916, 639, 70, 40]}
+{"image_id": 12, "instance_id": "p14_adjuster_nut_02", "mask_id": 26, "part_number": 14, "state": "visible", "visible_pixels": 1835, "bbox_xywh": [896, 539, 70, 40]}
+{"image_id": 12, "instance_id": "p15_spindle_washer_01", "mask_id": 27, "part_number": 15, "state": "visible", "visible_pixels": 513, "bbox_xywh": [911, 632, 73, 21]}
+{"image_id": 12, "instance_id": "p15_spindle_washer_02", "mask_id": 28, "part_number": 15, "state": "visible", "visible_pixels": 513, "bbox_xywh": [898, 565, 73, 21]}
+{"image_id": 12, "instance_id": "p16_stop_pin_01", "mask_id": 29, "part_number": 16, "state": "visible", "visible_pixels": 2126, "bbox_xywh": [430, 707, 52, 52]}
+{"image_id": 12, "instance_id": "p17_stop_sleeve_01", "mask_id": 30, "part_number": 17, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 13, "instance_id": "p01_clevis_base_01", "mask_id": 1, "part_number": 1, "state": "visible", "visible_pixels": 48472, "bbox_xywh": [373, 616, 365, 217]}
+{"image_id": 13, "instance_id": "p02_pivot_bush_01", "mask_id": 2, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 13, "instance_id": "p02_pivot_bush_02", "mask_id": 3, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 13, "instance_id": "p03_pivot_spacer_01", "mask_id": 4, "part_number": 3, "state": "visible", "visible_pixels": 396, "bbox_xywh": [482, 629, 60, 61]}
+{"image_id": 13, "instance_id": "p03_pivot_spacer_02", "mask_id": 5, "part_number": 3, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 13, "instance_id": "p03_pivot_spacer_03", "mask_id": 6, "part_number": 3, "state": "visible", "visible_pixels": 399, "bbox_xywh": [655, 629, 61, 61]}
+{"image_id": 13, "instance_id": "p03_pivot_spacer_04", "mask_id": 7, "part_number": 3, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 13, "instance_id": "p04_handle_lever_01", "mask_id": 8, "part_number": 4, "state": "visible", "visible_pixels": 16411, "bbox_xywh": [373, 521, 231, 224]}
+{"image_id": 13, "instance_id": "p05_handle_grip_01", "mask_id": 9, "part_number": 5, "state": "visible", "visible_pixels": 32932, "bbox_xywh": [125, 324, 303, 278]}
+{"image_id": 13, "instance_id": "p06_clamp_arm_01", "mask_id": 10, "part_number": 6, "state": "visible", "visible_pixels": 24806, "bbox_xywh": [610, 500, 369, 203]}
+{"image_id": 13, "instance_id": "p07_toggle_link_01", "mask_id": 11, "part_number": 7, "state": "visible", "visible_pixels": 7088, "bbox_xywh": [492, 506, 177, 83]}
+{"image_id": 13, "instance_id": "p07_toggle_link_02", "mask_id": 12, "part_number": 7, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 13, "instance_id": "p08_anchor_pin_01", "mask_id": 13, "part_number": 8, "state": "visible", "visible_pixels": 2504, "bbox_xywh": [484, 631, 56, 57]}
+{"image_id": 13, "instance_id": "p08_anchor_pin_02", "mask_id": 14, "part_number": 8, "state": "visible", "visible_pixels": 2497, "bbox_xywh": [657, 631, 57, 57]}
+{"image_id": 13, "instance_id": "p09_knee_pin_01", "mask_id": 15, "part_number": 9, "state": "visible", "visible_pixels": 1792, "bbox_xywh": [501, 532, 48, 48]}
+{"image_id": 13, "instance_id": "p09_knee_pin_02", "mask_id": 16, "part_number": 9, "state": "visible", "visible_pixels": 1792, "bbox_xywh": [613, 515, 47, 48]}
+{"image_id": 13, "instance_id": "p10_pin_retainer_01", "mask_id": 17, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 13, "instance_id": "p10_pin_retainer_02", "mask_id": 18, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 13, "instance_id": "p10_pin_retainer_03", "mask_id": 19, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 13, "instance_id": "p10_pin_retainer_04", "mask_id": 20, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 13, "instance_id": "p11_link_bush_01", "mask_id": 21, "part_number": 11, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 13, "instance_id": "p11_link_bush_02", "mask_id": 22, "part_number": 11, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 13, "instance_id": "p12_pressure_spindle_01", "mask_id": 23, "part_number": 12, "state": "visible", "visible_pixels": 3496, "bbox_xywh": [853, 442, 138, 214]}
+{"image_id": 13, "instance_id": "p13_contact_pad_01", "mask_id": 24, "part_number": 13, "state": "visible", "visible_pixels": 2251, "bbox_xywh": [919, 627, 89, 55]}
+{"image_id": 13, "instance_id": "p14_adjuster_nut_01", "mask_id": 25, "part_number": 14, "state": "visible", "visible_pixels": 1835, "bbox_xywh": [911, 585, 71, 50]}
+{"image_id": 13, "instance_id": "p14_adjuster_nut_02", "mask_id": 26, "part_number": 14, "state": "visible", "visible_pixels": 1837, "bbox_xywh": [873, 490, 70, 50]}
+{"image_id": 13, "instance_id": "p15_spindle_washer_01", "mask_id": 27, "part_number": 15, "state": "visible", "visible_pixels": 512, "bbox_xywh": [904, 577, 71, 34]}
+{"image_id": 13, "instance_id": "p15_spindle_washer_02", "mask_id": 28, "part_number": 15, "state": "visible", "visible_pixels": 516, "bbox_xywh": [879, 514, 71, 34]}
+{"image_id": 13, "instance_id": "p16_stop_pin_01", "mask_id": 29, "part_number": 16, "state": "visible", "visible_pixels": 2126, "bbox_xywh": [430, 707, 52, 52]}
+{"image_id": 13, "instance_id": "p17_stop_sleeve_01", "mask_id": 30, "part_number": 17, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 14, "instance_id": "p01_clevis_base_01", "mask_id": 1, "part_number": 1, "state": "visible", "visible_pixels": 47241, "bbox_xywh": [373, 616, 365, 217]}
+{"image_id": 14, "instance_id": "p02_pivot_bush_01", "mask_id": 2, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 14, "instance_id": "p02_pivot_bush_02", "mask_id": 3, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 14, "instance_id": "p03_pivot_spacer_01", "mask_id": 4, "part_number": 3, "state": "visible", "visible_pixels": 396, "bbox_xywh": [482, 629, 60, 61]}
+{"image_id": 14, "instance_id": "p03_pivot_spacer_02", "mask_id": 5, "part_number": 3, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 14, "instance_id": "p03_pivot_spacer_03", "mask_id": 6, "part_number": 3, "state": "visible", "visible_pixels": 399, "bbox_xywh": [655, 629, 61, 61]}
+{"image_id": 14, "instance_id": "p03_pivot_spacer_04", "mask_id": 7, "part_number": 3, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 14, "instance_id": "p04_handle_lever_01", "mask_id": 8, "part_number": 4, "state": "visible", "visible_pixels": 16245, "bbox_xywh": [358, 522, 251, 207]}
+{"image_id": 14, "instance_id": "p05_handle_grip_01", "mask_id": 9, "part_number": 5, "state": "visible", "visible_pixels": 32934, "bbox_xywh": [70, 419, 324, 227]}
+{"image_id": 14, "instance_id": "p06_clamp_arm_01", "mask_id": 10, "part_number": 6, "state": "visible", "visible_pixels": 24870, "bbox_xywh": [586, 461, 366, 242]}
+{"image_id": 14, "instance_id": "p07_toggle_link_01", "mask_id": 11, "part_number": 7, "state": "visible", "visible_pixels": 7097, "bbox_xywh": [465, 521, 178, 68]}
+{"image_id": 14, "instance_id": "p07_toggle_link_02", "mask_id": 12, "part_number": 7, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 14, "instance_id": "p08_anchor_pin_01", "mask_id": 13, "part_number": 8, "state": "visible", "visible_pixels": 2504, "bbox_xywh": [484, 631, 56, 57]}
+{"image_id": 14, "instance_id": "p08_anchor_pin_02", "mask_id": 14, "part_number": 8, "state": "visible", "visible_pixels": 2497, "bbox_xywh": [657, 631, 57, 57]}
+{"image_id": 14, "instance_id": "p09_knee_pin_01", "mask_id": 15, "part_number": 9, "state": "visible", "visible_pixels": 1787, "bbox_xywh": [474, 533, 48, 47]}
+{"image_id": 14, "instance_id": "p09_knee_pin_02", "mask_id": 16, "part_number": 9, "state": "visible", "visible_pixels": 1789, "bbox_xywh": [587, 529, 47, 48]}
+{"image_id": 14, "instance_id": "p10_pin_retainer_01", "mask_id": 17, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 14, "instance_id": "p10_pin_retainer_02", "mask_id": 18, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 14, "instance_id": "p10_pin_retainer_03", "mask_id": 19, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 14, "instance_id": "p10_pin_retainer_04", "mask_id": 20, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 14, "instance_id": "p11_link_bush_01", "mask_id": 21, "part_number": 11, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 14, "instance_id": "p11_link_bush_02", "mask_id": 22, "part_number": 11, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 14, "instance_id": "p12_pressure_spindle_01", "mask_id": 23, "part_number": 12, "state": "visible", "visible_pixels": 3493, "bbox_xywh": [806, 396, 171, 205]}
+{"image_id": 14, "instance_id": "p13_contact_pad_01", "mask_id": 24, "part_number": 13, "state": "visible", "visible_pixels": 2250, "bbox_xywh": [913, 557, 84, 69]}
+{"image_id": 14, "instance_id": "p14_adjuster_nut_01", "mask_id": 25, "part_number": 14, "state": "visible", "visible_pixels": 1837, "bbox_xywh": [894, 523, 69, 59]}
+{"image_id": 14, "instance_id": "p14_adjuster_nut_02", "mask_id": 26, "part_number": 14, "state": "visible", "visible_pixels": 1836, "bbox_xywh": [835, 439, 69, 59]}
+{"image_id": 14, "instance_id": "p15_spindle_washer_01", "mask_id": 27, "part_number": 15, "state": "visible", "visible_pixels": 513, "bbox_xywh": [886, 514, 64, 48]}
+{"image_id": 14, "instance_id": "p15_spindle_washer_02", "mask_id": 28, "part_number": 15, "state": "visible", "visible_pixels": 511, "bbox_xywh": [848, 459, 64, 48]}
+{"image_id": 14, "instance_id": "p16_stop_pin_01", "mask_id": 29, "part_number": 16, "state": "visible", "visible_pixels": 2126, "bbox_xywh": [430, 707, 52, 52]}
+{"image_id": 14, "instance_id": "p17_stop_sleeve_01", "mask_id": 30, "part_number": 17, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 15, "instance_id": "p01_clevis_base_01", "mask_id": 1, "part_number": 1, "state": "visible", "visible_pixels": 45958, "bbox_xywh": [373, 616, 365, 217]}
+{"image_id": 15, "instance_id": "p02_pivot_bush_01", "mask_id": 2, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 15, "instance_id": "p02_pivot_bush_02", "mask_id": 3, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 15, "instance_id": "p03_pivot_spacer_01", "mask_id": 4, "part_number": 3, "state": "visible", "visible_pixels": 396, "bbox_xywh": [482, 629, 60, 61]}
+{"image_id": 15, "instance_id": "p03_pivot_spacer_02", "mask_id": 5, "part_number": 3, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 15, "instance_id": "p03_pivot_spacer_03", "mask_id": 6, "part_number": 3, "state": "visible", "visible_pixels": 399, "bbox_xywh": [655, 629, 61, 61]}
+{"image_id": 15, "instance_id": "p03_pivot_spacer_04", "mask_id": 7, "part_number": 3, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 15, "instance_id": "p04_handle_lever_01", "mask_id": 8, "part_number": 4, "state": "visible", "visible_pixels": 16004, "bbox_xywh": [354, 526, 255, 190]}
+{"image_id": 15, "instance_id": "p05_handle_grip_01", "mask_id": 9, "part_number": 5, "state": "visible", "visible_pixels": 32937, "bbox_xywh": [49, 491, 326, 185]}
+{"image_id": 15, "instance_id": "p06_clamp_arm_01", "mask_id": 10, "part_number": 6, "state": "visible", "visible_pixels": 24873, "bbox_xywh": [568, 422, 352, 281]}
+{"image_id": 15, "instance_id": "p07_toggle_link_01", "mask_id": 11, "part_number": 7, "state": "visible", "visible_pixels": 7086, "bbox_xywh": [448, 528, 177, 73]}
+{"image_id": 15, "instance_id": "p07_toggle_link_02", "mask_id": 12, "part_number": 7, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 15, "instance_id": "p08_anchor_pin_01", "mask_id": 13, "part_number": 8, "state": "visible", "visible_pixels": 2504, "bbox_xywh": [484, 631, 56, 57]}
+{"image_id": 15, "instance_id": "p08_anchor_pin_02", "mask_id": 14, "part_number": 8, "state": "visible", "visible_pixels": 2497, "bbox_xywh": [657, 631, 57, 57]}
+{"image_id": 15, "instance_id": "p09_knee_pin_01", "mask_id": 15, "part_number": 9, "state": "visible", "visible_pixels": 1791, "bbox_xywh": [456, 537, 48, 47]}
+{"image_id": 15, "instance_id": "p09_knee_pin_02", "mask_id": 16, "part_number": 9, "state": "visible", "visible_pixels": 1785, "bbox_xywh": [569, 545, 47, 47]}
+{"image_id": 15, "instance_id": "p10_pin_retainer_01", "mask_id": 17, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 15, "instance_id": "p10_pin_retainer_02", "mask_id": 18, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 15, "instance_id": "p10_pin_retainer_03", "mask_id": 19, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 15, "instance_id": "p10_pin_retainer_04", "mask_id": 20, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 15, "instance_id": "p11_link_bush_01", "mask_id": 21, "part_number": 11, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 15, "instance_id": "p11_link_bush_02", "mask_id": 22, "part_number": 11, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 15, "instance_id": "p12_pressure_spindle_01", "mask_id": 23, "part_number": 12, "state": "visible", "visible_pixels": 3488, "bbox_xywh": [763, 369, 191, 191]}
+{"image_id": 15, "instance_id": "p13_contact_pad_01", "mask_id": 24, "part_number": 13, "state": "visible", "visible_pixels": 2253, "bbox_xywh": [900, 505, 78, 78]}
+{"image_id": 15, "instance_id": "p14_adjuster_nut_01", "mask_id": 25, "part_number": 14, "state": "visible", "visible_pixels": 1829, "bbox_xywh": [873, 478, 65, 66]}
+{"image_id": 15, "instance_id": "p14_adjuster_nut_02", "mask_id": 26, "part_number": 14, "state": "visible", "visible_pixels": 1840, "bbox_xywh": [799, 406, 66, 65]}
+{"image_id": 15, "instance_id": "p15_spindle_washer_01", "mask_id": 27, "part_number": 15, "state": "visible", "visible_pixels": 503, "bbox_xywh": [865, 470, 56, 57]}
+{"image_id": 15, "instance_id": "p15_spindle_washer_02", "mask_id": 28, "part_number": 15, "state": "visible", "visible_pixels": 513, "bbox_xywh": [816, 422, 57, 57]}
+{"image_id": 15, "instance_id": "p16_stop_pin_01", "mask_id": 29, "part_number": 16, "state": "visible", "visible_pixels": 2126, "bbox_xywh": [430, 707, 52, 52]}
+{"image_id": 15, "instance_id": "p17_stop_sleeve_01", "mask_id": 30, "part_number": 17, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 16, "instance_id": "p01_clevis_base_01", "mask_id": 1, "part_number": 1, "state": "visible", "visible_pixels": 85033, "bbox_xywh": [202, 564, 515, 346]}
+{"image_id": 16, "instance_id": "p02_pivot_bush_01", "mask_id": 2, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 16, "instance_id": "p02_pivot_bush_02", "mask_id": 3, "part_number": 2, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 16, "instance_id": "p03_pivot_spacer_01", "mask_id": 4, "part_number": 3, "state": "visible", "visible_pixels": 2731, "bbox_xywh": [351, 602, 81, 83]}
+{"image_id": 16, "instance_id": "p03_pivot_spacer_02", "mask_id": 5, "part_number": 3, "state": "visible", "visible_pixels": 53, "bbox_xywh": [470, 603, 5, 18]}
+{"image_id": 16, "instance_id": "p03_pivot_spacer_03", "mask_id": 6, "part_number": 3, "state": "visible", "visible_pixels": 2741, "bbox_xywh": [545, 629, 83, 84]}
+{"image_id": 16, "instance_id": "p03_pivot_spacer_04", "mask_id": 7, "part_number": 3, "state": "visible", "visible_pixels": 7, "bbox_xywh": [654, 603, 3, 4]}
+{"image_id": 16, "instance_id": "p04_handle_lever_01", "mask_id": 8, "part_number": 4, "state": "visible", "visible_pixels": 26607, "bbox_xywh": [271, 445, 242, 304]}
+{"image_id": 16, "instance_id": "p05_handle_grip_01", "mask_id": 9, "part_number": 5, "state": "visible", "visible_pixels": 54999, "bbox_xywh": [55, 114, 323, 395]}
+{"image_id": 16, "instance_id": "p06_clamp_arm_01", "mask_id": 10, "part_number": 6, "state": "visible", "visible_pixels": 41211, "bbox_xywh": [531, 449, 421, 265]}
+{"image_id": 16, "instance_id": "p07_toggle_link_01", "mask_id": 11, "part_number": 7, "state": "visible", "visible_pixels": 9703, "bbox_xywh": [398, 477, 203, 100]}
+{"image_id": 16, "instance_id": "p07_toggle_link_02", "mask_id": 12, "part_number": 7, "state": "visible", "visible_pixels": 1780, "bbox_xywh": [453, 450, 181, 49]}
+{"image_id": 16, "instance_id": "p08_anchor_pin_01", "mask_id": 13, "part_number": 8, "state": "visible", "visible_pixels": 3754, "bbox_xywh": [334, 626, 70, 70]}
+{"image_id": 16, "instance_id": "p08_anchor_pin_02", "mask_id": 14, "part_number": 8, "state": "visible", "visible_pixels": 3751, "bbox_xywh": [530, 653, 69, 71]}
+{"image_id": 16, "instance_id": "p09_knee_pin_01", "mask_id": 15, "part_number": 9, "state": "visible", "visible_pixels": 2758, "bbox_xywh": [401, 513, 60, 60]}
+{"image_id": 16, "instance_id": "p09_knee_pin_02", "mask_id": 16, "part_number": 9, "state": "visible", "visible_pixels": 2757, "bbox_xywh": [523, 494, 60, 60]}
+{"image_id": 16, "instance_id": "p10_pin_retainer_01", "mask_id": 17, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 16, "instance_id": "p10_pin_retainer_02", "mask_id": 18, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 16, "instance_id": "p10_pin_retainer_03", "mask_id": 19, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 16, "instance_id": "p10_pin_retainer_04", "mask_id": 20, "part_number": 10, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 16, "instance_id": "p11_link_bush_01", "mask_id": 21, "part_number": 11, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 16, "instance_id": "p11_link_bush_02", "mask_id": 22, "part_number": 11, "state": "occluded", "visible_pixels": 0, "bbox_xywh": null}
+{"image_id": 16, "instance_id": "p12_pressure_spindle_01", "mask_id": 23, "part_number": 12, "state": "visible", "visible_pixels": 6314, "bbox_xywh": [832, 489, 122, 261]}
+{"image_id": 16, "instance_id": "p13_contact_pad_01", "mask_id": 24, "part_number": 13, "state": "visible", "visible_pixels": 3588, "bbox_xywh": [860, 720, 109, 62]}
+{"image_id": 16, "instance_id": "p14_adjuster_nut_01", "mask_id": 25, "part_number": 14, "state": "visible", "visible_pixels": 2158, "bbox_xywh": [868, 680, 76, 44]}
+{"image_id": 16, "instance_id": "p14_adjuster_nut_02", "mask_id": 26, "part_number": 14, "state": "visible", "visible_pixels": 2881, "bbox_xywh": [843, 549, 78, 56]}
+{"image_id": 16, "instance_id": "p15_spindle_washer_01", "mask_id": 27, "part_number": 15, "state": "visible", "visible_pixels": 493, "bbox_xywh": [857, 670, 89, 24]}
+{"image_id": 16, "instance_id": "p15_spindle_washer_02", "mask_id": 28, "part_number": 15, "state": "visible", "visible_pixels": 1119, "bbox_xywh": [841, 580, 90, 36]}
+{"image_id": 16, "instance_id": "p16_stop_pin_01", "mask_id": 29, "part_number": 16, "state": "visible", "visible_pixels": 3232, "bbox_xywh": [274, 704, 64, 65]}
+{"image_id": 16, "instance_id": "p17_stop_sleeve_01", "mask_id": 30, "part_number": 17, "state": "visible", "visible_pixels": 2364, "bbox_xywh": [305, 676, 88, 68]}

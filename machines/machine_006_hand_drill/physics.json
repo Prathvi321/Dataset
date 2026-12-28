@@ -1,0 +1,39 @@
+{
+  "scope": "Synthetic steady, tangential input. Efficiencies and feed are independent examples. Gear loads use ideal mean-radius transfer before losses. No workpiece or cutting resistance model. The bit diameter and prescribed feed give only geometric rates.",
+  "module_m": 0.002,
+  "teeth_wheel": 48,
+  "teeth_pinion": 16,
+  "speed_multiplier": 3.0,
+  "pitch_angles_rad": [
+    1.2490457723982544,
+    0.32175055439664213
+  ],
+  "outer_cone_distance_m": 0.05059644256269407,
+  "face_width_m": 0.01,
+  "mean_pitch_radii_m": [
+    0.04325658350974743,
+    0.01441886116991581
+  ],
+  "virtual_teeth": [
+    151.7893276880822,
+    16.865480854231357
+  ],
+  "pressure_angle_rad": 0.3490658503988659,
+  "addendum_m": 0.0017,
+  "dedendum_m": 0.00225,
+  "arc_thinning_each_gear_m": 0.00018,
+  "hand_radius_m": 0.062,
+  "bit_diameter_m": 0.004,
+  "assumed_feed_m_per_rev": 5e-05,
+  "group_mass_kg": {
+    "ground": 0.32254918117103043,
+    "wheel": 0.41555642771526646,
+    "grip": 0.01215001701336308,
+    "output": 0.247618827079536
+  },
+  "total_mass_kg": 0.997874452979196,
+  "wheel_group_Iyy_kg_m2": 0.0006543529865556259,
+  "output_group_Izz_kg_m2": 1.758717305904519e-05,
+  "effective_input_inertia_kg_m2": 0.0008593422094864003,
+  "reference_case": "C23"
+}

@@ -1,0 +1,48 @@
+{"edge_id": "E01", "part_a": "p01_clevis_base_01", "part_b": "p08_anchor_pin_01", "relation": "ground journal", "description": "Axis fixed in the frame by ideal constraint.", "evidence": "design_intent"}
+{"edge_id": "E02", "part_a": "p08_anchor_pin_01", "part_b": "p02_pivot_bush_01", "relation": "revolute", "description": "8 mm journal inside 8.08 mm bore.", "evidence": "ideal constraint"}
+{"edge_id": "E03", "part_a": "p04_handle_lever_01", "part_b": "p02_pivot_bush_01", "relation": "bush seat", "description": "Line-to-line nominal housing.", "evidence": "design_intent"}
+{"edge_id": "E04", "part_a": "p10_pin_retainer_01", "part_b": "p08_anchor_pin_01", "relation": "retention", "description": "M4 nominal retainer.", "evidence": "design_intent"}
+{"edge_id": "E05", "part_a": "p03_pivot_spacer_01", "part_b": "p08_anchor_pin_01", "relation": "sleeve", "description": "Spacer concentric with pin.", "evidence": "design_intent"}
+{"edge_id": "E06", "part_a": "p03_pivot_spacer_01", "part_b": "p01_clevis_base_01", "relation": "side gap", "description": "0.1 mm to nearest cheek.", "evidence": "geometry"}
+{"edge_id": "E07", "part_a": "p03_pivot_spacer_01", "part_b": "p04_handle_lever_01", "relation": "side gap", "description": "0.2 mm to inner member.", "evidence": "geometry"}
+{"edge_id": "E08", "part_a": "p03_pivot_spacer_02", "part_b": "p08_anchor_pin_01", "relation": "sleeve", "description": "Spacer concentric with pin.", "evidence": "design_intent"}
+{"edge_id": "E09", "part_a": "p03_pivot_spacer_02", "part_b": "p01_clevis_base_01", "relation": "side gap", "description": "0.1 mm to nearest cheek.", "evidence": "geometry"}
+{"edge_id": "E10", "part_a": "p03_pivot_spacer_02", "part_b": "p04_handle_lever_01", "relation": "side gap", "description": "0.2 mm to inner member.", "evidence": "geometry"}
+{"edge_id": "E11", "part_a": "p04_handle_lever_01", "part_b": "p11_link_bush_01", "relation": "bush seat", "description": "Nominal 10 mm housing.", "evidence": "design_intent"}
+{"edge_id": "E12", "part_a": "p09_knee_pin_01", "part_b": "p11_link_bush_01", "relation": "revolute", "description": "6 mm pin in 6.08 mm bush.", "evidence": "ideal constraint"}
+{"edge_id": "E13", "part_a": "p10_pin_retainer_03", "part_b": "p09_knee_pin_01", "relation": "retention", "description": "Nominal M4 thread.", "evidence": "design_intent"}
+{"edge_id": "E14", "part_a": "p09_knee_pin_01", "part_b": "p07_toggle_link_01", "relation": "link eye", "description": "Ideal common pivot through the two plates.", "evidence": "design_intent"}
+{"edge_id": "E15", "part_a": "p07_toggle_link_01", "part_b": "p04_handle_lever_01", "relation": "side gap", "description": "0.30 mm between plate and central member.", "evidence": "geometry"}
+{"edge_id": "E16", "part_a": "p09_knee_pin_01", "part_b": "p07_toggle_link_02", "relation": "link eye", "description": "Ideal common pivot through the two plates.", "evidence": "design_intent"}
+{"edge_id": "E17", "part_a": "p07_toggle_link_02", "part_b": "p04_handle_lever_01", "relation": "side gap", "description": "0.30 mm between plate and central member.", "evidence": "geometry"}
+{"edge_id": "E18", "part_a": "p14_adjuster_nut_01", "part_b": "p12_pressure_spindle_01", "relation": "thread", "description": "Nut sets spindle height. Nominal M8.", "evidence": "design_intent"}
+{"edge_id": "E19", "part_a": "p14_adjuster_nut_01", "part_b": "p15_spindle_washer_01", "relation": "face seat", "description": "Nut bears on washer.", "evidence": "design_intent"}
+{"edge_id": "E20", "part_a": "p15_spindle_washer_01", "part_b": "p06_clamp_arm_01", "relation": "face seat", "description": "Washer bears on spindle eye.", "evidence": "design_intent"}
+{"edge_id": "E21", "part_a": "p15_spindle_washer_01", "part_b": "p12_pressure_spindle_01", "relation": "through hole", "description": "0.2 mm centred radial clearance.", "evidence": "geometry"}
+{"edge_id": "E22", "part_a": "p01_clevis_base_01", "part_b": "p08_anchor_pin_02", "relation": "ground journal", "description": "Axis fixed in the frame by ideal constraint.", "evidence": "design_intent"}
+{"edge_id": "E23", "part_a": "p08_anchor_pin_02", "part_b": "p02_pivot_bush_02", "relation": "revolute", "description": "8 mm journal inside 8.08 mm bore.", "evidence": "ideal constraint"}
+{"edge_id": "E24", "part_a": "p06_clamp_arm_01", "part_b": "p02_pivot_bush_02", "relation": "bush seat", "description": "Line-to-line nominal housing.", "evidence": "design_intent"}
+{"edge_id": "E25", "part_a": "p10_pin_retainer_02", "part_b": "p08_anchor_pin_02", "relation": "retention", "description": "M4 nominal retainer.", "evidence": "design_intent"}
+{"edge_id": "E26", "part_a": "p03_pivot_spacer_03", "part_b": "p08_anchor_pin_02", "relation": "sleeve", "description": "Spacer concentric with pin.", "evidence": "design_intent"}
+{"edge_id": "E27", "part_a": "p03_pivot_spacer_03", "part_b": "p01_clevis_base_01", "relation": "side gap", "description": "0.1 mm to nearest cheek.", "evidence": "geometry"}
+{"edge_id": "E28", "part_a": "p03_pivot_spacer_03", "part_b": "p06_clamp_arm_01", "relation": "side gap", "description": "0.2 mm to inner member.", "evidence": "geometry"}
+{"edge_id": "E29", "part_a": "p03_pivot_spacer_04", "part_b": "p08_anchor_pin_02", "relation": "sleeve", "description": "Spacer concentric with pin.", "evidence": "design_intent"}
+{"edge_id": "E30", "part_a": "p03_pivot_spacer_04", "part_b": "p01_clevis_base_01", "relation": "side gap", "description": "0.1 mm to nearest cheek.", "evidence": "geometry"}
+{"edge_id": "E31", "part_a": "p03_pivot_spacer_04", "part_b": "p06_clamp_arm_01", "relation": "side gap", "description": "0.2 mm to inner member.", "evidence": "geometry"}
+{"edge_id": "E32", "part_a": "p06_clamp_arm_01", "part_b": "p11_link_bush_02", "relation": "bush seat", "description": "Nominal 10 mm housing.", "evidence": "design_intent"}
+{"edge_id": "E33", "part_a": "p09_knee_pin_02", "part_b": "p11_link_bush_02", "relation": "revolute", "description": "6 mm pin in 6.08 mm bush.", "evidence": "ideal constraint"}
+{"edge_id": "E34", "part_a": "p10_pin_retainer_04", "part_b": "p09_knee_pin_02", "relation": "retention", "description": "Nominal M4 thread.", "evidence": "design_intent"}
+{"edge_id": "E35", "part_a": "p09_knee_pin_02", "part_b": "p07_toggle_link_01", "relation": "link eye", "description": "Ideal common pivot through the two plates.", "evidence": "design_intent"}
+{"edge_id": "E36", "part_a": "p07_toggle_link_01", "part_b": "p06_clamp_arm_01", "relation": "side gap", "description": "0.30 mm between plate and central member.", "evidence": "geometry"}
+{"edge_id": "E37", "part_a": "p09_knee_pin_02", "part_b": "p07_toggle_link_02", "relation": "link eye", "description": "Ideal common pivot through the two plates.", "evidence": "design_intent"}
+{"edge_id": "E38", "part_a": "p07_toggle_link_02", "part_b": "p06_clamp_arm_01", "relation": "side gap", "description": "0.30 mm between plate and central member.", "evidence": "geometry"}
+{"edge_id": "E39", "part_a": "p14_adjuster_nut_02", "part_b": "p12_pressure_spindle_01", "relation": "thread", "description": "Nut sets spindle height. Nominal M8.", "evidence": "design_intent"}
+{"edge_id": "E40", "part_a": "p14_adjuster_nut_02", "part_b": "p15_spindle_washer_02", "relation": "face seat", "description": "Nut bears on washer.", "evidence": "design_intent"}
+{"edge_id": "E41", "part_a": "p15_spindle_washer_02", "part_b": "p06_clamp_arm_01", "relation": "face seat", "description": "Washer bears on spindle eye.", "evidence": "design_intent"}
+{"edge_id": "E42", "part_a": "p15_spindle_washer_02", "part_b": "p12_pressure_spindle_01", "relation": "through hole", "description": "0.2 mm centred radial clearance.", "evidence": "geometry"}
+{"edge_id": "E43", "part_a": "p01_clevis_base_01", "part_b": "p16_stop_pin_01", "relation": "location", "description": "Grounded cross pin. Retention process omitted.", "evidence": "design_intent"}
+{"edge_id": "E44", "part_a": "p16_stop_pin_01", "part_b": "p17_stop_sleeve_01", "relation": "sleeve", "description": "Nominal line-to-line fit.", "evidence": "design_intent"}
+{"edge_id": "E45", "part_a": "p04_handle_lever_01", "part_b": "p17_stop_sleeve_01", "relation": "unilateral stop", "description": "Heel touches sleeve at zero travel and separates on opening.", "evidence": "sampled CAD"}
+{"edge_id": "E46", "part_a": "p04_handle_lever_01", "part_b": "p05_handle_grip_01", "relation": "grip seat", "description": "Grip pocket follows the tang as one group.", "evidence": "design_intent"}
+{"edge_id": "E47", "part_a": "p06_clamp_arm_01", "part_b": "p12_pressure_spindle_01", "relation": "through hole", "description": "0.3 mm nominal radial clearance.", "evidence": "geometry"}
+{"edge_id": "E48", "part_a": "p12_pressure_spindle_01", "part_b": "p13_contact_pad_01", "relation": "cup seat", "description": "Cover recess receives the spindle flange.", "evidence": "design_intent"}

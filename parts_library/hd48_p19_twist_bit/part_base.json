@@ -1,0 +1,46 @@
+{
+  "role": "Represents a removable 4 mm drill with two helical flutes and a conical tip.",
+  "dimensions_mm_unless_labelled": {
+    "shank_d": 4,
+    "overall_length": 68,
+    "straight_length": 31,
+    "flute_lead": 24,
+    "channels": 2,
+    "nominal_point_angle_deg": 118,
+    "tip_z": -169,
+    "projection_from_nut": 48
+  },
+  "inspection": "Check shank runout. Point relief and chisel grind are simplified.",
+  "portrait": {
+    "image": "iso.png",
+    "width_px": 640,
+    "height_px": 640,
+    "projection": "orthographic",
+    "frame_width_mm": 74.00593161582947,
+    "camera_position_mm": [
+      139.71978759765625,
+      -279.4396057128906,
+      -97.4908447265625
+    ],
+    "target_mm": [
+      -0.03668937459588051,
+      0.073357492685318,
+      0.3386993408203125
+    ],
+    "camera_right": [
+      0.8944271802902222,
+      0.4472135901451111,
+      -0.0
+    ],
+    "camera_up": [
+      0.13360628485679626,
+      -0.26721256971359253,
+      0.954330563545227
+    ],
+    "towards_camera": [
+      0.42678961157798767,
+      -0.8535792231559753,
+      -0.29875272512435913
+    ]
+  }
+}

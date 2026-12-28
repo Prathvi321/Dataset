@@ -1,0 +1,124 @@
+{
+  "method": "Compared independent CadQuery construction with supplied STEP. All 17 rebuilt parts are valid with matching centroid and volume to stated residuals. Float rounding and triangle indices can vary on a new CAD build. Use the paired supervision with original GLB face indices.",
+  "parts": {
+    "p01_clevis_base": {
+      "solid_volume_difference_mm3": 0.0,
+      "centroid_distance_mm": 0.0,
+      "max_abs_vertex_component_difference_mm": 0.0,
+      "same_triangle_index_array": true,
+      "byte_identical": true
+    },
+    "p02_pivot_bush": {
+      "solid_volume_difference_mm3": 0.0,
+      "centroid_distance_mm": 0.0,
+      "max_abs_vertex_component_difference_mm": 0.0,
+      "same_triangle_index_array": true,
+      "byte_identical": true
+    },
+    "p03_pivot_spacer": {
+      "solid_volume_difference_mm3": 0.0,
+      "centroid_distance_mm": 0.0,
+      "max_abs_vertex_component_difference_mm": 0.0,
+      "same_triangle_index_array": true,
+      "byte_identical": true
+    },
+    "p04_handle_lever": {
+      "solid_volume_difference_mm3": 0.0,
+      "centroid_distance_mm": 0.0,
+      "max_abs_vertex_component_difference_mm": 0.0,
+      "same_triangle_index_array": true,
+      "byte_identical": true
+    },
+    "p05_handle_grip": {
+      "solid_volume_difference_mm3": 5.093170329928398e-11,
+      "centroid_distance_mm": 4.999999357521416e-08,
+      "max_abs_vertex_component_difference_mm": 9.5367431640625e-07,
+      "same_triangle_index_array": false,
+      "byte_identical": false
+    },
+    "p06_clamp_arm": {
+      "solid_volume_difference_mm3": 0.0,
+      "centroid_distance_mm": 0.0,
+      "max_abs_vertex_component_difference_mm": 0.0,
+      "same_triangle_index_array": true,
+      "byte_identical": true
+    },
+    "p07_toggle_link": {
+      "solid_volume_difference_mm3": 0.0,
+      "centroid_distance_mm": 0.0,
+      "max_abs_vertex_component_difference_mm": 0.0,
+      "same_triangle_index_array": true,
+      "byte_identical": true
+    },
+    "p08_anchor_pin": {
+      "solid_volume_difference_mm3": 0.0,
+      "centroid_distance_mm": 0.0,
+      "max_abs_vertex_component_difference_mm": 0.0,
+      "same_triangle_index_array": true,
+      "byte_identical": true
+    },
+    "p09_knee_pin": {
+      "solid_volume_difference_mm3": 0.0,
+      "centroid_distance_mm": 0.0,
+      "max_abs_vertex_component_difference_mm": 0.0,
+      "same_triangle_index_array": true,
+      "byte_identical": true
+    },
+    "p10_pin_retainer": {
+      "solid_volume_difference_mm3": 0.0,
+      "centroid_distance_mm": 0.0,
+      "max_abs_vertex_component_difference_mm": 0.0,
+      "same_triangle_index_array": true,
+      "byte_identical": true
+    },
+    "p11_link_bush": {
+      "solid_volume_difference_mm3": 0.0,
+      "centroid_distance_mm": 0.0,
+      "max_abs_vertex_component_difference_mm": 0.0,
+      "same_triangle_index_array": true,
+      "byte_identical": true
+    },
+    "p12_pressure_spindle": {
+      "solid_volume_difference_mm3": 0.0,
+      "centroid_distance_mm": 0.0,
+      "max_abs_vertex_component_difference_mm": 0.0,
+      "same_triangle_index_array": true,
+      "byte_identical": true
+    },
+    "p13_contact_pad": {
+      "solid_volume_difference_mm3": 0.0,
+      "centroid_distance_mm": 0.0,
+      "max_abs_vertex_component_difference_mm": 0.0,
+      "same_triangle_index_array": true,
+      "byte_identical": true
+    },
+    "p14_adjuster_nut": {
+      "solid_volume_difference_mm3": 0.0,
+      "centroid_distance_mm": 0.0,
+      "max_abs_vertex_component_difference_mm": 0.0,
+      "same_triangle_index_array": true,
+      "byte_identical": true
+    },
+    "p15_spindle_washer": {
+      "solid_volume_difference_mm3": 0.0,
+      "centroid_distance_mm": 0.0,
+      "max_abs_vertex_component_difference_mm": 0.0,
+      "same_triangle_index_array": true,
+      "byte_identical": true
+    },
+    "p16_stop_pin": {
+      "solid_volume_difference_mm3": 0.0,
+      "centroid_distance_mm": 0.0,
+      "max_abs_vertex_component_difference_mm": 0.0,
+      "same_triangle_index_array": true,
+      "byte_identical": true
+    },
+    "p17_stop_sleeve": {
+      "solid_volume_difference_mm3": 0.0,
+      "centroid_distance_mm": 0.0,
+      "max_abs_vertex_component_difference_mm": 0.0,
+      "same_triangle_index_array": true,
+      "byte_identical": true
+    }
+  }
+}

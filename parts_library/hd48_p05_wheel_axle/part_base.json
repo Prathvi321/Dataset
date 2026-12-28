@@ -1,0 +1,44 @@
+{
+  "role": "Fixed through the frame and carrying the wheel bearing on its front journal.",
+  "dimensions_mm_unless_labelled": {
+    "journal_d": 8,
+    "shaft_length": 67,
+    "flange_d": 16,
+    "flange_t": 3,
+    "front_hole": "M5 × 9 deep",
+    "rear_hole": "M5 × 10 deep"
+  },
+  "inspection": "Inspect straightness and positive retention in the frame.",
+  "portrait": {
+    "image": "iso.png",
+    "width_px": 640,
+    "height_px": 640,
+    "projection": "orthographic",
+    "frame_width_mm": 53.421780467033386,
+    "camera_position_mm": [
+      156.8372039794922,
+      -247.73953247070312,
+      110.81757354736328
+    ],
+    "target_mm": [
+      0.4831621050834656,
+      2.426941394805908,
+      1.3697397708892822
+    ],
+    "camera_right": [
+      0.847998321056366,
+      0.5299989581108093,
+      -0.0
+    ],
+    "camera_up": [
+      -0.18435102701187134,
+      0.2949616312980652,
+      0.9375566244125366
+    ],
+    "towards_camera": [
+      0.4969039857387543,
+      -0.7950463891029358,
+      0.3478327989578247
+    ]
+  }
+}

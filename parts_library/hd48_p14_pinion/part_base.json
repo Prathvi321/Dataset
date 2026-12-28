@@ -1,0 +1,45 @@
+{
+  "role": "Turns the spindle three times per wheel revolution. Model assumes a fixed shaft joint.",
+  "dimensions_mm_unless_labelled": {
+    "teeth": 16,
+    "outer_pitch_d": 32,
+    "module": 2,
+    "face_width": 10,
+    "bore": 10,
+    "back_collar_OD": 24.8,
+    "end_z": -54
+  },
+  "inspection": "Check the assumed fixed seat and inspect the contact pattern.",
+  "portrait": {
+    "image": "iso.png",
+    "width_px": 640,
+    "height_px": 640,
+    "projection": "orthographic",
+    "frame_width_mm": 39.80226069688797,
+    "camera_position_mm": [
+      74.99693298339844,
+      -104.99571228027344,
+      121.26515039466797
+    ],
+    "target_mm": [
+      0.036898285150527954,
+      -0.05166253820061684,
+      1.3290847208398446
+    ],
+    "camera_right": [
+      0.8137334585189819,
+      0.5812382102012634,
+      -0.0
+    ],
+    "camera_up": [
+      -0.3958262801170349,
+      0.5541567206382751,
+      0.7322785258293152
+    ],
+    "towards_camera": [
+      0.42562827467918396,
+      -0.5958795547485352,
+      0.6810052394866943
+    ]
+  }
+}

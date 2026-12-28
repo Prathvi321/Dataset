@@ -1,0 +1,42 @@
+{
+  "role": "Surrounds the neck between the handle and the top socket.",
+  "dimensions_mm_unless_labelled": {
+    "length": 9,
+    "ID": 16,
+    "max_OD": 25,
+    "waist_OD": 24
+  },
+  "inspection": "Check seating against the neck and socket face.",
+  "portrait": {
+    "image": "iso.png",
+    "width_px": 640,
+    "height_px": 640,
+    "projection": "orthographic",
+    "frame_width_mm": 28.247810900211334,
+    "camera_position_mm": [
+      56.14893341064453,
+      -56.14892578125,
+      96.77215576171875
+    ],
+    "target_mm": [
+      0.017577361315488815,
+      -0.017568159848451614,
+      0.22621917724609375
+    ],
+    "camera_right": [
+      0.7071068286895752,
+      0.7071068286895752,
+      -0.0
+    ],
+    "camera_up": [
+      -0.5461886525154114,
+      0.5461886525154114,
+      0.6351031064987183
+    ],
+    "towards_camera": [
+      0.44908568263053894,
+      -0.44908568263053894,
+      0.7724273800849915
+    ]
+  }
+}

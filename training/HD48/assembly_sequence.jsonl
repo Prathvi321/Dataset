@@ -1,0 +1,10 @@
+{"step": 1, "action": "Locate the fixed shaft and brace", "assigned_instances": ["p01_frame_01", "p05_wheel_axle_01", "p04_side_handle_01"]}
+{"step": 2, "action": "Fit palm handle and ferrule", "assigned_instances": ["p02_palm_handle_01", "p03_ferrule_01"]}
+{"step": 3, "action": "Locate the two spindle supports", "assigned_instances": ["p13_spindle_bush_01", "p13_spindle_bush_02"]}
+{"step": 4, "action": "Capture pinion between eyes and insert spindle from below", "assigned_instances": ["p14_pinion_01", "p12_spindle_01", "p15_spindle_cap_01"]}
+{"step": 5, "action": "Mesh wheel and fit wheel bush", "assigned_instances": ["p06_wheel_bush_01", "p07_bevel_wheel_01"]}
+{"step": 6, "action": "Align the crank flat and fit front cap", "assigned_instances": ["p08_crank_arm_01", "p09_axle_cap_01"]}
+{"step": 7, "action": "Capture revolving grip on stud", "assigned_instances": ["p10_crank_stud_01", "p11_crank_grip_01"]}
+{"step": 8, "action": "Locate the threaded chuck body", "assigned_instances": ["p16_chuck_body_01"]}
+{"step": 9, "action": "Place collet inside sleeve and locate on nose", "assigned_instances": ["p17_split_collet_01", "p18_chuck_sleeve_01"]}
+{"step": 10, "action": "Set nominal bit projection", "assigned_instances": ["p19_twist_bit_01"]}

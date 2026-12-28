@@ -1,0 +1,76 @@
+{
+  "units": "SI unless named",
+  "groups": {
+    "fixed": {
+      "mass_kg": 0.5946980378106242,
+      "centroid_locked_m": [
+        -0.028491247697028096,
+        -0.00016622359867364653,
+        0.016176533807435153
+      ],
+      "Iyy_centroid_kg_m2": 0.0004505340219203334
+    },
+    "handle": {
+      "mass_kg": 0.22098129672418304,
+      "centroid_locked_m": [
+        -0.03792494244333599,
+        5.625739170818841e-18,
+        0.0794149871494302
+      ],
+      "Iyy_centroid_kg_m2": 0.00028657817950674964
+    },
+    "arm": {
+      "mass_kg": 0.1978485263291838,
+      "centroid_locked_m": [
+        0.030425693328162043,
+        1.794210991340561e-17,
+        0.04500958655639314
+      ],
+      "Iyy_centroid_kg_m2": 0.00017498972985611065
+    },
+    "link": {
+      "mass_kg": 0.0498196213432396,
+      "centroid_locked_m": [
+        -0.009994916997313604,
+        -7.373023390491914e-05,
+        0.06151261757063937
+      ],
+      "Iyy_centroid_kg_m2": 7.509880354773085e-06
+    },
+    "all": {
+      "mass_kg": 1.0633474822072306,
+      "centroid_locked_m": [
+        -0.018622940086391215,
+        -9.64182094933895e-05,
+        0.03680734293770181
+      ],
+      "Iyy_centroid_kg_m2": 0.0022375539408278863
+    }
+  },
+  "reference_case": {
+    "case_id": "C23",
+    "equivalent_work_height_m": 0.0143,
+    "system_stiffness_N_m": 200000,
+    "hand_radius_m": 0.075,
+    "locked_force_N": 59.999999999999986,
+    "peak_force_N": 118.95989227496926,
+    "contact_end_deg": 10.0,
+    "peak_abs_effort_N": 7.443655501618533,
+    "release_energy_J": 0.02637863992518074,
+    "stop_torque_Nm": 0.5195020881060265,
+    "stop_normal_N": 30.558946359178027,
+    "peak_link_pair_axial_N": 297.1317501556804
+  },
+  "scope": "Frictionless quasi-static point spring at the pad sole centre, no inertia or gravity. H is equivalent work height. Positive torque opens the clamp. Balance torque is supplied by the stop at lock or an actuator away from it. Ideal force ratio is null at dead centre. Excludes distributed footprint, wear, thread friction and hardware ratings.",
+  "motion": "Free, prescribed opening and return in six seconds. No workpiece body included.",
+  "geometry": {
+    "AD_m": 0.04,
+    "AB_m": 0.024,
+    "BC_m": 0.026,
+    "DC_m": 0.03,
+    "spindle_reach_m": 0.06,
+    "closed_sole_m": 0.014,
+    "over_centre_rad": 0.06981317007977318
+  },
+  "scenario_increment_deg": 0.05
+}

@@ -1,0 +1,44 @@
+{
+  "role": "Supplies a stationary reaction grip opposite the crank.",
+  "dimensions_mm_unless_labelled": {
+    "max_d": 32,
+    "overall_length": 79,
+    "stud": "M5 envelope",
+    "stud_length": 9,
+    "shoulder_y": 37,
+    "end_y": 107
+  },
+  "inspection": "Review stud retention and fit to the axle flange.",
+  "portrait": {
+    "image": "iso.png",
+    "width_px": 640,
+    "height_px": 640,
+    "projection": "orthographic",
+    "frame_width_mm": 60.36900728940964,
+    "camera_position_mm": [
+      170.8822784423828,
+      -269.1116027832031,
+      120.61766052246094
+    ],
+    "target_mm": [
+      0.884516179561615,
+      2.884796142578125,
+      1.6192177534103394
+    ],
+    "camera_right": [
+      0.847998321056366,
+      0.5299989581108093,
+      -0.0
+    ],
+    "camera_up": [
+      -0.18435102701187134,
+      0.2949616312980652,
+      0.9375566244125366
+    ],
+    "towards_camera": [
+      0.4969039857387543,
+      -0.7950463891029358,
+      0.3478327989578247
+    ]
+  }
+}

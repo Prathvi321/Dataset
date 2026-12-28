@@ -1,0 +1,26 @@
+{
+  "machine_id": "machine_006_hand_drill",
+  "frame": "Right-handed mm. Origin at shared pitch apex. X points along the arm at zero, Y towards the steady handle, Z towards the palm.",
+  "root_transform": "(x,y,z) to (x,z,-y)/1000 m",
+  "pose": "All local CAD bounding-box centres translate by instances.jsonl at angle zero. Local rotation is identity.",
+  "motion_groups": {
+    "ground": "Stationary yoke and hardware",
+    "wheel": "+Y about apex by input angle",
+    "output": "−Z about apex by 3 times input angle",
+    "grip": "Centre follows stud orbit with zero absolute spin. Real grip roll is independent."
+  },
+  "independent_motion": "One driven angle and one passive grip rotation. The animation prescribes the latter. No axial feed, thread tightening or collet actuation.",
+  "clip": {
+    "duration_s": 3,
+    "input_rpm": 20,
+    "sample_count": 721,
+    "interpolation": "LINEAR"
+  },
+  "assets": {
+    "assembly": "HD48-Motion.glb",
+    "instances": "instances.jsonl",
+    "calibration": "cameras.json",
+    "physics": "physics.json",
+    "conditions": "scenarios.csv"
+  }
+}

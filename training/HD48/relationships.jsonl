@@ -1,0 +1,29 @@
+{"id": "E01", "part_a": "p02_palm_handle_01", "part_b": "p01_frame_01", "relation": "socket", "detail": "Nominal 12 mm attachment. Retention method left open."}
+{"id": "E02", "part_a": "p03_ferrule_01", "part_b": "p02_palm_handle_01", "relation": "sleeve", "detail": "Sleeve on neck land."}
+{"id": "E03", "part_a": "p03_ferrule_01", "part_b": "p01_frame_01", "relation": "seat", "detail": "Lower rim at Z = 64 mm."}
+{"id": "E04", "part_a": "p04_side_handle_01", "part_b": "p05_wheel_axle_01", "relation": "thread", "detail": "Side handle in rear axle socket."}
+{"id": "E05", "part_a": "p05_wheel_axle_01", "part_b": "p01_frame_01", "relation": "fixed journal", "detail": "Ideal restraint in the central frame bore."}
+{"id": "E06", "part_a": "p05_wheel_axle_01", "part_b": "p06_wheel_bush_01", "relation": "revolute", "detail": "Wheel bush on stationary journal about Y."}
+{"id": "E07", "part_a": "p06_wheel_bush_01", "part_b": "p07_bevel_wheel_01", "relation": "housing", "detail": "Line-to-line nominal wheel seat."}
+{"id": "E08", "part_a": "p07_bevel_wheel_01", "part_b": "p08_crank_arm_01", "relation": "D coupling", "detail": "Nominal flats transmit input torque."}
+{"id": "E09", "part_a": "p09_axle_cap_01", "part_b": "p05_wheel_axle_01", "relation": "thread", "detail": "Fastens to the front end of the fixed axle."}
+{"id": "E10", "part_a": "p09_axle_cap_01", "part_b": "p08_crank_arm_01", "relation": "axial stop", "detail": "Head is 0.6 mm beyond the arm face."}
+{"id": "E11", "part_a": "p09_axle_cap_01", "part_b": "p07_bevel_wheel_01", "relation": "axial stop", "detail": "Head is 0.3 mm beyond the wheel boss."}
+{"id": "E12", "part_a": "p07_bevel_wheel_01", "part_b": "p01_frame_01", "relation": "face gap", "detail": "0.2 mm between wheel hub and frame boss."}
+{"id": "E13", "part_a": "p08_crank_arm_01", "part_b": "p10_crank_stud_01", "relation": "thread", "detail": "Stud shoulder seats on arm."}
+{"id": "E14", "part_a": "p10_crank_stud_01", "part_b": "p11_crank_grip_01", "relation": "revolute", "detail": "Grip orbits and can spin relative to its stud."}
+{"id": "E15", "part_a": "p07_bevel_wheel_01", "part_b": "p14_pinion_01", "relation": "geared", "detail": "48 to 16 teeth. Ideal output angle about +Z is minus three times the input angle about +Y."}
+{"id": "E16", "part_a": "p01_frame_01", "part_b": "p13_spindle_bush_01", "relation": "housing", "detail": "Line-to-line bushing seat."}
+{"id": "E17", "part_a": "p13_spindle_bush_01", "part_b": "p12_spindle_01", "relation": "revolute", "detail": "Stationary plain bush around the 10 mm journal."}
+{"id": "E18", "part_a": "p01_frame_01", "part_b": "p13_spindle_bush_02", "relation": "housing", "detail": "Line-to-line bushing seat."}
+{"id": "E19", "part_a": "p13_spindle_bush_02", "part_b": "p12_spindle_01", "relation": "revolute", "detail": "Stationary plain bush around the 10 mm journal."}
+{"id": "E20", "part_a": "p14_pinion_01", "part_b": "p12_spindle_01", "relation": "fixed bore", "detail": "Ideal anti-rotation coupling. No key or specified interference."}
+{"id": "E21", "part_a": "p15_spindle_cap_01", "part_b": "p12_spindle_01", "relation": "thread", "detail": "Upper retaining screw."}
+{"id": "E22", "part_a": "p15_spindle_cap_01", "part_b": "p13_spindle_bush_01", "relation": "axial stop", "detail": "0.25 mm nominal upper gap."}
+{"id": "E23", "part_a": "p12_spindle_01", "part_b": "p13_spindle_bush_02", "relation": "axial stop", "detail": "0.25 mm nominal lower gap."}
+{"id": "E24", "part_a": "p12_spindle_01", "part_b": "p16_chuck_body_01", "relation": "thread", "detail": "Chuck body seats on the spindle shoulder."}
+{"id": "E25", "part_a": "p16_chuck_body_01", "part_b": "p18_chuck_sleeve_01", "relation": "thread", "detail": "Sleeve overlaps the body nose."}
+{"id": "E26", "part_a": "p16_chuck_body_01", "part_b": "p17_split_collet_01", "relation": "axial seat", "detail": "Rear of the collet bears on the nose at Z = −107 mm."}
+{"id": "E27", "part_a": "p17_split_collet_01", "part_b": "p18_chuck_sleeve_01", "relation": "cone seat", "detail": "Matched tapered surfaces. No tightening simulation."}
+{"id": "E28", "part_a": "p17_split_collet_01", "part_b": "p19_twist_bit_01", "relation": "grip", "detail": "Closed 4 mm nominal seat. Bit spin follows the spindle."}
+{"id": "E29", "part_a": "p16_chuck_body_01", "part_b": "p19_twist_bit_01", "relation": "clearance", "detail": "Shank enters the relief without bottoming."}

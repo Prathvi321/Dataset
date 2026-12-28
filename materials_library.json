@@ -138,5 +138,77 @@
     "status": "Candidate for conditional calculations. No material certification or allowable stress.",
     "friction_coefficient": null,
     "friction_note": "Specify both surfaces, lubrication and speed before assigning friction. S13 concerns a different bronze."
+  },
+  "tc60_steel4140": {
+    "candidate": "4140 steel density proxy",
+    "density_kg_m3": 7850,
+    "yield_reference_Pa": 860000000.0,
+    "yield_basis": "Example only for cited quenched and tempered stock. Fastener classes unspecified.",
+    "role": "Structural members, pins, threaded envelopes and hardware",
+    "risk": "Heat treatment and fatigue strength require component-specific review.",
+    "sources": [
+      "S09"
+    ],
+    "status": "Calculation proxy only. No certified property or allowable stress.",
+    "friction_coefficient": null
+  },
+  "tc60_bronze954": {
+    "candidate": "C95400 aluminium bronze",
+    "density_kg_m3": 7450,
+    "yield_reference_Pa": 206842719,
+    "yield_basis": "Example 30000 psi at 0.5 percent extension for centrifugal stock",
+    "role": "Main pivot and moving joint bushes, fixed stop sleeve",
+    "risk": "Check lubrication, bearing pressure, seat retention and local denting separately.",
+    "sources": [
+      "S10",
+      "S11",
+      "S12",
+      "S13"
+    ],
+    "status": "Calculation proxy only. No certified property or allowable stress.",
+    "friction_coefficient": null
+  },
+  "tpu85": {
+    "candidate": "TPU 85A density proxy",
+    "density_kg_m3": 1180,
+    "yield_reference_Pa": null,
+    "yield_basis": null,
+    "role": "Grip and pressure pad",
+    "risk": "Creep, friction and compliance depend on formulation and loading.",
+    "sources": [
+      "S15"
+    ],
+    "status": "Calculation proxy only. No certified property or allowable stress.",
+    "friction_coefficient": null
+  },
+  "aluminium": {
+    "density_kg_m3": 2700,
+    "description": "6061 aluminium density proxy",
+    "source_id": "S10"
+  },
+  "hd48_steel": {
+    "density_kg_m3": 7850,
+    "description": "4140 steel density proxy",
+    "source_id": "S11"
+  },
+  "hd48_bronze": {
+    "density_kg_m3": 7450,
+    "description": "C95400 bronze",
+    "source_id": "S12"
+  },
+  "brass": {
+    "density_kg_m3": 8500,
+    "description": "C36000 brass density proxy",
+    "source_id": "S13"
+  },
+  "wood": {
+    "density_kg_m3": 610,
+    "description": "Dried black walnut. Integral studs counted as wood for this simplified mass model.",
+    "source_id": "S14"
+  },
+  "hss": {
+    "density_kg_m3": 8070,
+    "description": "S600 high-speed steel density proxy",
+    "source_id": "S15"
   }
 }

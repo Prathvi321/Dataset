@@ -1,0 +1,45 @@
+{
+  "role": "Receives feed pressure along the spindle direction.",
+  "dimensions_mm_unless_labelled": {
+    "overall_length": 114,
+    "maximum_d": 40,
+    "locating_stem_d": 12,
+    "stem_length": 10,
+    "ferrule_land_d": 16,
+    "land_length": 9,
+    "top_z": 168
+  },
+  "inspection": "Inspect attachment and end-grain cracking.",
+  "portrait": {
+    "image": "iso.png",
+    "width_px": 640,
+    "height_px": 640,
+    "projection": "orthographic",
+    "frame_width_mm": 124.82603639364243,
+    "camera_position_mm": [
+      275.91339111328125,
+      -441.4608154296875,
+      192.82470703125
+    ],
+    "target_mm": [
+      1.4595838785171509,
+      -2.334764242172241,
+      0.7070541381835938
+    ],
+    "camera_right": [
+      0.847998321056366,
+      0.5299989581108093,
+      -0.0
+    ],
+    "camera_up": [
+      -0.18435102701187134,
+      0.2949616312980652,
+      0.9375566244125366
+    ],
+    "towards_camera": [
+      0.4969039857387543,
+      -0.7950463891029358,
+      0.3478327989578247
+    ]
+  }
+}

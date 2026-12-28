@@ -1,0 +1,89 @@
+{
+  "part_ref": "p07_toggle_link",
+  "part_number": 7,
+  "name": "Toggle link",
+  "category": "coupler",
+  "role": "One of two plates bridging B and C. Each side shares the ideal axial load.",
+  "material_ref": "steel4140",
+  "dimensions_mm_unless_labelled": {
+    "pitch": 26,
+    "end_d": 15,
+    "bore": 6.08,
+    "width": 15,
+    "t": 4,
+    "abs_y": 8.3
+  },
+  "inspection": "Compare both pitches and inspect hole wear.",
+  "appearance_srgb": "#DC8E31",
+  "cad_size_xyz_mm": [
+    34.69472003,
+    4.0,
+    31.97403909
+  ],
+  "geometry_frame": "CAD bounding box midpoint, +Z up, mm. Coordinate dimensions refer to the functional axes in the assembled reference pose.",
+  "assets": {
+    "glb": "model.glb",
+    "step": "model.step",
+    "image": "iso.png",
+    "front": "front.svg",
+    "top": "top.svg",
+    "right": "right.svg"
+  },
+  "mesh_statistics": {
+    "vertices": 1896,
+    "triangles": 3796,
+    "volume_mm3": 2034.5604294,
+    "surface_area_mm2": 1566.577201,
+    "bounds_size_mm": [
+      34.694569,
+      4.0,
+      31.973888
+    ],
+    "min_triangle_area_mm2": 0.044817838204153304,
+    "connected_shells": 1,
+    "watertight": true,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "winding_consistent": true,
+    "outward": true,
+    "unused_vertices": 0,
+    "duplicate_faces": 0,
+    "degenerate_faces": 0,
+    "cad_volume_mm3": 2034.5916057175361,
+    "volume_error_percent": 0.0015323,
+    "max_size_error_mm": 0.0001511
+  },
+  "camera": {
+    "image": "iso.png",
+    "width_px": 1024,
+    "height_px": 1024,
+    "projection": "orthographic",
+    "frame_width_mm": 39.41774740815163,
+    "camera_position_mm": [
+      53.55039596557617,
+      -147.7252197265625,
+      64.6297836303711
+    ],
+    "target_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "camera_right": [
+      0.9401361346244812,
+      0.34079933166503906,
+      -0.0
+    ],
+    "camera_up": [
+      -0.12963660061359406,
+      0.3576182425022125,
+      0.9248262643814087
+    ],
+    "towards_camera": [
+      0.3151801526546478,
+      -0.8694624900817871,
+      0.38038983941078186
+    ],
+    "part_ref": "p07_toggle_link"
+  }
+}

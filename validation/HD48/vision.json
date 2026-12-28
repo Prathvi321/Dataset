@@ -1,0 +1,38 @@
+{
+  "assembly.png": {
+    "silhouette_iou": 0.999372735528447,
+    "visible_instances": 16
+  },
+  "front.png": {
+    "silhouette_iou": 0.9985655647261332,
+    "visible_instances": 15
+  },
+  "rear.png": {
+    "silhouette_iou": 0.999268485186825,
+    "visible_instances": 17
+  },
+  "side.png": {
+    "silhouette_iou": 0.9981677444640408,
+    "visible_instances": 16
+  },
+  "underside.png": {
+    "silhouette_iou": 0.9995354815432836,
+    "visible_instances": 16
+  },
+  "top.png": {
+    "silhouette_iou": 0.9993050762525173,
+    "visible_instances": 14
+  },
+  "mesh_detail.png": {
+    "silhouette_iou": 0.9998983303215058,
+    "visible_instances": 10
+  },
+  "chuck_detail.png": {
+    "silhouette_iou": 0.9993952180994728,
+    "visible_instances": 6
+  },
+  "inventory.png": {
+    "silhouette_iou": 0.9989099477950488,
+    "visible_instances": 20
+  }
+}

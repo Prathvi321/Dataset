@@ -1,0 +1,92 @@
+{
+  "blender": "4.3.2",
+  "object_count": 30,
+  "all_transforms_checked": true,
+  "parts": [
+    {
+      "part_ref": "p01_clevis_base",
+      "triangle_count": 15212,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p02_pivot_bush",
+      "triangle_count": 2520,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p03_pivot_spacer",
+      "triangle_count": 2520,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p04_handle_lever",
+      "triangle_count": 3516,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p05_handle_grip",
+      "triangle_count": 31404,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p06_clamp_arm",
+      "triangle_count": 6000,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p07_toggle_link",
+      "triangle_count": 3796,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p08_anchor_pin",
+      "triangle_count": 3776,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p09_knee_pin",
+      "triangle_count": 3776,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p10_pin_retainer",
+      "triangle_count": 2540,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p11_link_bush",
+      "triangle_count": 2520,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p12_pressure_spindle",
+      "triangle_count": 2540,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p13_contact_pad",
+      "triangle_count": 20560,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p14_adjuster_nut",
+      "triangle_count": 1284,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p15_spindle_washer",
+      "triangle_count": 2520,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p16_stop_pin",
+      "triangle_count": 2516,
+      "nonadjacent_intersections": 0
+    },
+    {
+      "part_ref": "p17_stop_sleeve",
+      "triangle_count": 2520,
+      "nonadjacent_intersections": 0
+    }
+  ]
+}

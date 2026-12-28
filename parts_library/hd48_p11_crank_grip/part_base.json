@@ -1,0 +1,42 @@
+{
+  "role": "Orbits the axle while free to roll about its own stud. A local flat makes the reference orientation identifiable.",
+  "dimensions_mm_unless_labelled": {
+    "length": 56.3,
+    "bore": 8.12,
+    "max_d": 26,
+    "flat_x_from_axis": 12
+  },
+  "inspection": "Inspect for binding and splitting near the bore.",
+  "portrait": {
+    "image": "iso.png",
+    "width_px": 640,
+    "height_px": 640,
+    "projection": "orthographic",
+    "frame_width_mm": 49.70860853791237,
+    "camera_position_mm": [
+      134.5579833984375,
+      -213.59276733398437,
+      93.60798645019531
+    ],
+    "target_mm": [
+      0.7450752258300781,
+      0.5078720092773494,
+      -0.0610596165060997
+    ],
+    "camera_right": [
+      0.847998321056366,
+      0.5299989581108093,
+      -0.0
+    ],
+    "camera_up": [
+      -0.18435102701187134,
+      0.2949616312980652,
+      0.9375566244125366
+    ],
+    "towards_camera": [
+      0.4969039857387543,
+      -0.7950463891029358,
+      0.3478327989578247
+    ]
+  }
+}

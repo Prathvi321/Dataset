@@ -1,0 +1,98 @@
+{
+  "joints": [
+    {
+      "joint": "A",
+      "type": "revolute",
+      "between": [
+        "fixed",
+        "handle"
+      ],
+      "pivot_at_stop_mm": [
+        -40.0,
+        0,
+        40.0
+      ],
+      "axis": [
+        0,
+        -1,
+        0
+      ],
+      "variable": "t",
+      "features": [
+        "p08_anchor_pin_01",
+        "p02_pivot_bush_01"
+      ]
+    },
+    {
+      "joint": "B",
+      "type": "revolute",
+      "between": [
+        "handle",
+        "link"
+      ],
+      "pivot_at_stop_mm": [
+        -19.84227701309597,
+        0,
+        53.025598027854265
+      ],
+      "axis": [
+        0,
+        -1,
+        0
+      ],
+      "variable": "v-t",
+      "features": [
+        "p11_link_bush_01",
+        "p09_knee_pin_01"
+      ]
+    },
+    {
+      "joint": "C",
+      "type": "revolute",
+      "between": [
+        "link",
+        "arm"
+      ],
+      "pivot_at_stop_mm": [
+        -0.14755698153650706,
+        0,
+        69.99963711342522
+      ],
+      "axis": [
+        0,
+        -1,
+        0
+      ],
+      "variable": "u-v",
+      "features": [
+        "p09_knee_pin_02",
+        "p11_link_bush_02"
+      ]
+    },
+    {
+      "joint": "D",
+      "type": "revolute",
+      "between": [
+        "fixed",
+        "arm"
+      ],
+      "pivot_at_stop_mm": [
+        0.0,
+        0,
+        40.0
+      ],
+      "axis": [
+        0,
+        -1,
+        0
+      ],
+      "variable": "u",
+      "features": [
+        "p08_anchor_pin_02",
+        "p02_pivot_bush_02"
+      ]
+    }
+  ],
+  "convention": "Angle of second group relative to first, in radians from lock. t, v and u describe handle, coupler and arm rotation. The unilateral stop limits t below zero.",
+  "independent_dof": 1
+}

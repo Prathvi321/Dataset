@@ -1,0 +1,41 @@
+{
+  "role": "Rotates with the large wheel about the fixed axle.",
+  "dimensions_mm_unless_labelled": {
+    "OD": 12,
+    "ID": 8.08,
+    "length": 22.5
+  },
+  "inspection": "Check installed bore and running clearance.",
+  "portrait": {
+    "image": "iso.png",
+    "width_px": 640,
+    "height_px": 640,
+    "projection": "orthographic",
+    "frame_width_mm": 24.97408352792263,
+    "camera_position_mm": [
+      62.5268669128418,
+      -100.04298858642578,
+      43.7688102722168
+    ],
+    "target_mm": [
+      -5.874779276382469e-07,
+      -2.6702880866480427e-06,
+      2.441242031636648e-06
+    ],
+    "camera_right": [
+      0.847998321056366,
+      0.5299989581108093,
+      -0.0
+    ],
+    "camera_up": [
+      -0.18435102701187134,
+      0.2949616312980652,
+      0.9375566244125366
+    ],
+    "towards_camera": [
+      0.4969039857387543,
+      -0.7950463891029358,
+      0.3478327989578247
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "part_ref": "p03_pivot_spacer",
+  "part_number": 3,
+  "name": "Pivot spacer",
+  "category": "location",
+  "role": "Limits transverse float between the inner member and each cheek.",
+  "material_ref": "steel4140",
+  "dimensions_mm_unless_labelled": {
+    "OD": 14,
+    "ID": 8.2,
+    "width": 8.7
+  },
+  "inspection": "Compare spacer widths and check the remaining side gaps.",
+  "appearance_srgb": "#899FAF",
+  "cad_size_xyz_mm": [
+    14.0,
+    8.7,
+    14.0
+  ],
+  "geometry_frame": "CAD bounding box midpoint, +Z up, mm. Coordinate dimensions refer to the functional axes in the assembled reference pose.",
+  "assets": {
+    "glb": "model.glb",
+    "step": "model.step",
+    "image": "iso.png",
+    "front": "front.svg",
+    "top": "top.svg",
+    "right": "right.svg"
+  },
+  "mesh_statistics": {
+    "vertices": 1260,
+    "triangles": 2520,
+    "volume_mm3": 879.7540859,
+    "surface_area_mm2": 808.999456,
+    "bounds_size_mm": [
+      13.999825,
+      8.7,
+      13.999652
+    ],
+    "min_triangle_area_mm2": 0.11857444595543143,
+    "connected_shells": 1,
+    "watertight": true,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "winding_consistent": true,
+    "outward": true,
+    "unused_vertices": 0,
+    "duplicate_faces": 0,
+    "degenerate_faces": 0,
+    "cad_volume_mm3": 879.8124474158017,
+    "volume_error_percent": 0.0066334,
+    "max_size_error_mm": 0.000348
+  },
+  "camera": {
+    "image": "iso.png",
+    "width_px": 1024,
+    "height_px": 1024,
+    "projection": "orthographic",
+    "frame_width_mm": 19.111808389425278,
+    "camera_position_mm": [
+      36.66606903076172,
+      -63.08141326904297,
+      38.24322509765625
+    ],
+    "target_mm": [
+      -3.787847890635021e-05,
+      6.516258872579783e-05,
+      7.676485256524757e-05
+    ],
+    "camera_right": [
+      0.8645617961883545,
+      0.5025265216827393,
+      -0.0
+    ],
+    "camera_up": [
+      -0.23329144716262817,
+      0.4013616442680359,
+      0.8857109546661377
+    ],
+    "towards_camera": [
+      0.4450932741165161,
+      -0.7657518982887268,
+      0.4642370939254761
+    ],
+    "part_ref": "p03_pivot_spacer"
+  }
+}

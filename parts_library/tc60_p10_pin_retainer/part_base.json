@@ -1,0 +1,89 @@
+{
+  "part_ref": "p10_pin_retainer",
+  "part_number": 10,
+  "name": "Pin retainer",
+  "category": "fastener",
+  "role": "Captures a pin stack at its positive Y end.",
+  "material_ref": "steel4140",
+  "dimensions_mm_unless_labelled": {
+    "stem": "M4 nominal",
+    "length": 7,
+    "flange_d": 11,
+    "flange_t": 3,
+    "socket_AF": 3,
+    "socket_depth": 2
+  },
+  "inspection": "Confirm thread engagement and positive retention separately.",
+  "appearance_srgb": "#5D758A",
+  "cad_size_xyz_mm": [
+    11.0,
+    10.0,
+    11.0
+  ],
+  "geometry_frame": "CAD bounding box midpoint, +Z up, mm. Coordinate dimensions refer to the functional axes in the assembled reference pose.",
+  "assets": {
+    "glb": "model.glb",
+    "step": "model.step",
+    "image": "iso.png",
+    "front": "front.svg",
+    "top": "top.svg",
+    "right": "right.svg"
+  },
+  "mesh_statistics": {
+    "vertices": 1272,
+    "triangles": 2540,
+    "volume_mm3": 357.4509345,
+    "surface_area_mm2": 402.472338,
+    "bounds_size_mm": [
+      10.999864,
+      10.0,
+      10.999726
+    ],
+    "min_triangle_area_mm2": 1.5866576905665397e-05,
+    "connected_shells": 1,
+    "watertight": true,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "winding_consistent": true,
+    "outward": true,
+    "unused_vertices": 0,
+    "duplicate_faces": 0,
+    "degenerate_faces": 0,
+    "cad_volume_mm3": 357.4756703456905,
+    "volume_error_percent": 0.0069196,
+    "max_size_error_mm": 0.000274
+  },
+  "camera": {
+    "image": "iso.png",
+    "width_px": 1024,
+    "height_px": 1024,
+    "projection": "orthographic",
+    "frame_width_mm": 13.350903056561947,
+    "camera_position_mm": [
+      28.255393981933594,
+      -45.60071563720703,
+      29.692493438720703
+    ],
+    "target_mm": [
+      0.47936463356018066,
+      2.186002492904663,
+      0.7217938899993896
+    ],
+    "camera_right": [
+      0.8645617961883545,
+      0.5025265216827393,
+      -0.0
+    ],
+    "camera_up": [
+      -0.23329144716262817,
+      0.4013616442680359,
+      0.8857109546661377
+    ],
+    "towards_camera": [
+      0.4450932741165161,
+      -0.7657518982887268,
+      0.4642370939254761
+    ],
+    "part_ref": "p10_pin_retainer"
+  }
+}

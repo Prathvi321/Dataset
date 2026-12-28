@@ -1,0 +1,107 @@
+{
+  "part_ref": "p01_clevis_base",
+  "part_number": 1,
+  "name": "Clevis base",
+  "category": "ground",
+  "role": "The mounting plate and two cheeks establish the two fixed pivots and stop axis.",
+  "material_ref": "steel4140",
+  "dimensions_mm_unless_labelled": {
+    "plate_xyz": [
+      84,
+      64,
+      8
+    ],
+    "corner_R": 7,
+    "plate_centre_x": -30,
+    "cheek_t": 4,
+    "cheek_inner_gap": 30,
+    "overall_height": 50,
+    "pivot_spacing": 40,
+    "pivot_height": 40,
+    "pivot_holes_d": 8.08,
+    "stop_xz": [
+      -53,
+      23
+    ],
+    "stop_bore": 6,
+    "mount_pitch": [
+      64,
+      50
+    ],
+    "mount_hole_d": 7,
+    "mount_count": 4
+  },
+  "inspection": "Measure the pivot line against the bed and check the two cheeks for coaxial bores.",
+  "appearance_srgb": "#2A6473",
+  "cad_size_xyz_mm": [
+    84.0,
+    64.0,
+    50.0
+  ],
+  "geometry_frame": "CAD bounding box midpoint, +Z up, mm. Coordinate dimensions refer to the functional axes in the assembled reference pose.",
+  "assets": {
+    "glb": "model.glb",
+    "step": "model.step",
+    "image": "iso.png",
+    "front": "front.svg",
+    "top": "top.svg",
+    "right": "right.svg"
+  },
+  "mesh_statistics": {
+    "vertices": 7588,
+    "triangles": 15212,
+    "volume_mm3": 64242.0164156,
+    "surface_area_mm2": 25896.82132,
+    "bounds_size_mm": [
+      84.0,
+      64.0,
+      50.0
+    ],
+    "min_triangle_area_mm2": 0.01509600511053577,
+    "connected_shells": 1,
+    "watertight": true,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "winding_consistent": true,
+    "outward": true,
+    "unused_vertices": 0,
+    "duplicate_faces": 0,
+    "degenerate_faces": 0,
+    "cad_volume_mm3": 64242.02929190031,
+    "volume_error_percent": 2e-05,
+    "max_size_error_mm": 0.0
+  },
+  "camera": {
+    "image": "iso.png",
+    "width_px": 1024,
+    "height_px": 1024,
+    "projection": "orthographic",
+    "frame_width_mm": 112.90161311626434,
+    "camera_position_mm": [
+      109.89116668701172,
+      -283.8855285644531,
+      374.19281005859375
+    ],
+    "target_mm": [
+      0.8656637072563171,
+      -2.236300230026245,
+      -7.396457672119141
+    ],
+    "camera_right": [
+      0.9325680732727051,
+      0.3609941303730011,
+      -0.0
+    ],
+    "camera_up": [
+      -0.283063679933548,
+      0.7312477231025696,
+      0.6206057667732239
+    ],
+    "towards_camera": [
+      0.22403505444526672,
+      -0.5787571668624878,
+      0.78412264585495
+    ],
+    "part_ref": "p01_clevis_base"
+  }
+}

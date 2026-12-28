@@ -1,0 +1,362 @@
+[
+  {
+    "instance_id": "p01_clevis_base_01",
+    "motion_group": "fixed",
+    "material_ref": "steel4140",
+    "mass_kg": 0.5042999299414175,
+    "centroid_m": [
+      -0.028561799872860585,
+      -1.769664485613467e-20,
+      0.012653831508398916
+    ],
+    "Iyy_centroid_kg_m2": 0.0003573701268097702
+  },
+  {
+    "instance_id": "p02_pivot_bush_01",
+    "motion_group": "handle",
+    "material_ref": "bronze954",
+    "mass_kg": 0.005526843608571609,
+    "centroid_m": [
+      -0.04000000000000001,
+      -3.1008380028601855e-19,
+      0.04000000000000011
+    ],
+    "Iyy_centroid_kg_m2": 1.4458665027511278e-07
+  },
+  {
+    "instance_id": "p02_pivot_bush_02",
+    "motion_group": "arm",
+    "material_ref": "bronze954",
+    "mass_kg": 0.005526843608571609,
+    "centroid_m": [
+      -4.294625407892226e-19,
+      -2.8494187053309813e-19,
+      0.04000000000000011
+    ],
+    "Iyy_centroid_kg_m2": 1.44586650275118e-07
+  },
+  {
+    "instance_id": "p03_pivot_spacer_01",
+    "motion_group": "fixed",
+    "material_ref": "steel4140",
+    "mass_kg": 0.006906527712214044,
+    "centroid_m": [
+      -0.04000000000000001,
+      -0.010550000000000002,
+      0.04000000000000012
+    ],
+    "Iyy_centroid_kg_m2": 2.2725929437040993e-07
+  },
+  {
+    "instance_id": "p03_pivot_spacer_02",
+    "motion_group": "fixed",
+    "material_ref": "steel4140",
+    "mass_kg": 0.006906527712214044,
+    "centroid_m": [
+      -0.04000000000000001,
+      0.01055,
+      0.04000000000000012
+    ],
+    "Iyy_centroid_kg_m2": 2.272592943704136e-07
+  },
+  {
+    "instance_id": "p03_pivot_spacer_03",
+    "motion_group": "fixed",
+    "material_ref": "steel4140",
+    "mass_kg": 0.006906527712214044,
+    "centroid_m": [
+      -2.2587123211162007e-19,
+      -0.010550000000000002,
+      0.04000000000000012
+    ],
+    "Iyy_centroid_kg_m2": 2.272592943704081e-07
+  },
+  {
+    "instance_id": "p03_pivot_spacer_04",
+    "motion_group": "fixed",
+    "material_ref": "steel4140",
+    "mass_kg": 0.006906527712214044,
+    "centroid_m": [
+      -2.0010307515538899e-19,
+      0.01055,
+      0.04000000000000012
+    ],
+    "Iyy_centroid_kg_m2": 2.272592943704081e-07
+  },
+  {
+    "instance_id": "p04_handle_lever_01",
+    "motion_group": "handle",
+    "material_ref": "steel4140",
+    "mass_kg": 0.18110468309105124,
+    "centroid_m": [
+      -0.03796066415509781,
+      3.353672660114205e-20,
+      0.0759011149395666
+    ],
+    "Iyy_centroid_kg_m2": 0.00022298191117722224
+  },
+  {
+    "instance_id": "p05_handle_grip_01",
+    "motion_group": "handle",
+    "material_ref": "tpu85",
+    "mass_kg": 0.029923891278253848,
+    "centroid_m": [
+      -0.040000000000000036,
+      4.142191253172421e-17,
+      0.11186449079889044
+    ],
+    "Iyy_centroid_kg_m2": 1.6362361268320194e-05
+  },
+  {
+    "instance_id": "p06_clamp_arm_01",
+    "motion_group": "arm",
+    "material_ref": "steel4140",
+    "mass_kg": 0.1428633476861509,
+    "centroid_m": [
+      0.023227681090251927,
+      4.798477281657567e-17,
+      0.046182757505829446
+    ],
+    "Iyy_centroid_kg_m2": 0.00010221715001164057
+  },
+  {
+    "instance_id": "p07_toggle_link_01",
+    "motion_group": "link",
+    "material_ref": "steel4140",
+    "mass_kg": 0.01597154410488266,
+    "centroid_m": [
+      -0.00999491699731369,
+      -0.008299999999999998,
+      0.061512617570639236
+    ],
+    "Iyy_centroid_kg_m2": 2.1559484466180433e-06
+  },
+  {
+    "instance_id": "p07_toggle_link_02",
+    "motion_group": "link",
+    "material_ref": "steel4140",
+    "mass_kg": 0.01597154410488266,
+    "centroid_m": [
+      -0.00999491699731369,
+      0.0083,
+      0.061512617570639236
+    ],
+    "Iyy_centroid_kg_m2": 2.1559484466180433e-06
+  },
+  {
+    "instance_id": "p08_anchor_pin_01",
+    "motion_group": "fixed",
+    "material_ref": "steel4140",
+    "mass_kg": 0.017488704377801687,
+    "centroid_m": [
+      -0.04000000000000001,
+      -0.004385708242261871,
+      0.04000000000000002
+    ],
+    "Iyy_centroid_kg_m2": 1.8567136461280437e-07
+  },
+  {
+    "instance_id": "p08_anchor_pin_02",
+    "motion_group": "fixed",
+    "material_ref": "steel4140",
+    "mass_kg": 0.017488704377801687,
+    "centroid_m": [
+      -4.0567755856294204e-19,
+      -0.004385708242261872,
+      0.04000000000000002
+    ],
+    "Iyy_centroid_kg_m2": 1.8567136461282997e-07
+  },
+  {
+    "instance_id": "p09_knee_pin_01",
+    "motion_group": "link",
+    "material_ref": "steel4140",
+    "mass_kg": 0.00613208255452358,
+    "centroid_m": [
+      -0.019842277013090003,
+      -0.00524085059320331,
+      0.05302559802785402
+    ],
+    "Iyy_centroid_kg_m2": 5.3346374632225815e-08
+  },
+  {
+    "instance_id": "p09_knee_pin_02",
+    "motion_group": "link",
+    "material_ref": "steel4140",
+    "mass_kg": 0.006132082554523581,
+    "centroid_m": [
+      -0.00014755698153700014,
+      -0.0052408505932033085,
+      0.06999963711342502
+    ],
+    "Iyy_centroid_kg_m2": 5.334637463220754e-08
+  },
+  {
+    "instance_id": "p10_pin_retainer_01",
+    "motion_group": "fixed",
+    "material_ref": "steel4140",
+    "mass_kg": 0.002806184012213671,
+    "centroid_m": [
+      -0.040000000000000244,
+      0.019447838699893104,
+      0.04000000000000016
+    ],
+    "Iyy_centroid_kg_m2": 3.507830635827552e-08
+  },
+  {
+    "instance_id": "p10_pin_retainer_02",
+    "motion_group": "fixed",
+    "material_ref": "steel4140",
+    "mass_kg": 0.002806184012213604,
+    "centroid_m": [
+      -4.298954079578663e-18,
+      0.019447838699893093,
+      0.04000000000000013
+    ],
+    "Iyy_centroid_kg_m2": 3.507830635827917e-08
+  },
+  {
+    "instance_id": "p10_pin_retainer_03",
+    "motion_group": "link",
+    "material_ref": "steel4140",
+    "mass_kg": 0.002806184012213521,
+    "centroid_m": [
+      -0.019842277013089923,
+      0.010797838699893047,
+      0.053025598027854184
+    ],
+    "Iyy_centroid_kg_m2": 3.5078306358277344e-08
+  },
+  {
+    "instance_id": "p10_pin_retainer_04",
+    "motion_group": "link",
+    "material_ref": "steel4140",
+    "mass_kg": 0.0028061840122135997,
+    "centroid_m": [
+      -0.00014755698153702423,
+      0.010797838699893087,
+      0.06999963711342513
+    ],
+    "Iyy_centroid_kg_m2": 3.5078306358271865e-08
+  },
+  {
+    "instance_id": "p11_link_bush_01",
+    "motion_group": "handle",
+    "material_ref": "bronze954",
+    "mass_kg": 0.004425878746306345,
+    "centroid_m": [
+      -0.019842277013090007,
+      -1.5399059699176787e-19,
+      0.0530255980278541
+    ],
+    "Iyy_centroid_kg_m2": 7.577458483976378e-08
+  },
+  {
+    "instance_id": "p11_link_bush_02",
+    "motion_group": "arm",
+    "material_ref": "bronze954",
+    "mass_kg": 0.004425878746306342,
+    "centroid_m": [
+      -0.00014755698153700003,
+      -5.905464641917317e-20,
+      0.06999963711342508
+    ],
+    "Iyy_centroid_kg_m2": 7.577458483976378e-08
+  },
+  {
+    "instance_id": "p12_pressure_spindle_01",
+    "motion_group": "arm",
+    "material_ref": "steel4140",
+    "mass_kg": 0.029419605247106365,
+    "centroid_m": [
+      0.06000000000000011,
+      -2.805941538526931e-17,
+      0.040357892682178036
+    ],
+    "Iyy_centroid_kg_m2": 9.213694159612086e-06
+  },
+  {
+    "instance_id": "p13_contact_pad_01",
+    "motion_group": "arm",
+    "material_ref": "tpu85",
+    "mass_kg": 0.0014969328454414127,
+    "centroid_m": [
+      0.06000000000000011,
+      4.584540405572377e-19,
+      0.016315614057582126
+    ],
+    "Iyy_centroid_kg_m2": 4.7189838555785257e-08
+  },
+  {
+    "instance_id": "p14_adjuster_nut_01",
+    "motion_group": "arm",
+    "material_ref": "steel4140",
+    "mass_kg": 0.004903135670158049,
+    "centroid_m": [
+      0.05999999999999996,
+      -2.5267908111275345e-16,
+      0.02815
+    ],
+    "Iyy_centroid_kg_m2": 9.464841723167215e-08
+  },
+  {
+    "instance_id": "p14_adjuster_nut_02",
+    "motion_group": "arm",
+    "material_ref": "steel4140",
+    "mass_kg": 0.004903135670158049,
+    "centroid_m": [
+      0.05999999999999996,
+      -2.5267908111275345e-16,
+      0.05185000000000001
+    ],
+    "Iyy_centroid_kg_m2": 9.464841723167215e-08
+  },
+  {
+    "instance_id": "p15_spindle_washer_01",
+    "motion_group": "arm",
+    "material_ref": "steel4140",
+    "mass_kg": 0.0021548234276455333,
+    "centroid_m": [
+      0.06000000000000016,
+      -2.2247727075274627e-19,
+      0.0322
+    ],
+    "Iyy_centroid_kg_m2": 4.888396514232721e-08
+  },
+  {
+    "instance_id": "p15_spindle_washer_02",
+    "motion_group": "arm",
+    "material_ref": "steel4140",
+    "mass_kg": 0.0021548234276455333,
+    "centroid_m": [
+      0.06000000000000016,
+      -2.2247727075274627e-19,
+      0.0478
+    ],
+    "Iyy_centroid_kg_m2": 4.888396514232721e-08
+  },
+  {
+    "instance_id": "p16_stop_pin_01",
+    "motion_group": "fixed",
+    "material_ref": "steel4140",
+    "mass_kg": 0.011097676048805787,
+    "centroid_m": [
+      -0.053000000000000005,
+      -0.004920000000000074,
+      0.02299999999999996
+    ],
+    "Iyy_centroid_kg_m2": 8.589601261774671e-08
+  },
+  {
+    "instance_id": "p17_stop_sleeve_01",
+    "motion_group": "fixed",
+    "material_ref": "bronze954",
+    "mass_kg": 0.011084544191514185,
+    "centroid_m": [
+      -0.05299999999999999,
+      -8.390689730947913e-19,
+      0.023000000000000086
+    ],
+    "Iyy_centroid_kg_m2": 1.8843725125575143e-07
+  }
+]

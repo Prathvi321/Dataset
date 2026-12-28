@@ -1,0 +1,105 @@
+{
+  "part_ref": "p05_handle_grip",
+  "part_number": 5,
+  "name": "Handle grip",
+  "category": "interface",
+  "role": "Sleeves the handle tang. Its lower collar separates the hand region from the knee.",
+  "material_ref": "tpu85",
+  "dimensions_mm_unless_labelled": {
+    "body_section": [
+      24,
+      22
+    ],
+    "body_z": [
+      77,
+      148
+    ],
+    "body_corner_R": 7,
+    "collar_section": [
+      28,
+      26
+    ],
+    "collar_z": [
+      76,
+      83
+    ],
+    "socket_section": [
+      14,
+      12
+    ],
+    "socket_depth": 64
+  },
+  "inspection": "Check seating depth, retention and edge finish.",
+  "appearance_srgb": "#D43D28",
+  "cad_size_xyz_mm": [
+    28.0000001,
+    26.0000002,
+    72.0
+  ],
+  "geometry_frame": "CAD bounding box midpoint, +Z up, mm. Coordinate dimensions refer to the functional axes in the assembled reference pose.",
+  "assets": {
+    "glb": "model.glb",
+    "step": "model.step",
+    "image": "iso.png",
+    "front": "front.svg",
+    "top": "top.svg",
+    "right": "right.svg"
+  },
+  "mesh_statistics": {
+    "vertices": 15704,
+    "triangles": 31404,
+    "volume_mm3": 25355.2240558,
+    "surface_area_mm2": 10311.991609,
+    "bounds_size_mm": [
+      28.0,
+      26.0,
+      72.0
+    ],
+    "min_triangle_area_mm2": 0.0007226983402688347,
+    "connected_shells": 1,
+    "watertight": true,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "winding_consistent": true,
+    "outward": true,
+    "unused_vertices": 0,
+    "duplicate_faces": 0,
+    "degenerate_faces": 0,
+    "cad_volume_mm3": 25359.229896825294,
+    "volume_error_percent": 0.0157964,
+    "max_size_error_mm": 2e-07
+  },
+  "camera": {
+    "image": "iso.png",
+    "width_px": 1024,
+    "height_px": 1024,
+    "projection": "orthographic",
+    "frame_width_mm": 88.31017464399338,
+    "camera_position_mm": [
+      201.2623291015625,
+      -301.89349365234375,
+      110.11534881591797
+    ],
+    "target_mm": [
+      -0.6931910514831543,
+      1.0397818088531494,
+      -0.9601820707321167
+    ],
+    "camera_right": [
+      0.8320503234863281,
+      0.5547002553939819,
+      -0.0
+    ],
+    "camera_up": [
+      -0.16186539828777313,
+      0.2427980750799179,
+      0.9564772844314575
+    ],
+    "towards_camera": [
+      0.5305581092834473,
+      -0.7958371639251709,
+      0.2918069660663605
+    ],
+    "part_ref": "p05_handle_grip"
+  }
+}

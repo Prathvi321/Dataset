@@ -1,0 +1,91 @@
+{
+  "part_ref": "p16_stop_pin",
+  "part_number": 16,
+  "name": "Stop pin",
+  "category": "ground",
+  "role": "Supports the stop sleeve on a cross-axis below and behind A.",
+  "material_ref": "steel4140",
+  "dimensions_mm_unless_labelled": {
+    "stem_d": 6,
+    "span": 38,
+    "head_d": 12,
+    "head_t": 3,
+    "axis_xz": [
+      -53,
+      23
+    ]
+  },
+  "inspection": "Check location relative to A. The press fit is unspecified.",
+  "appearance_srgb": "#9DABBA",
+  "cad_size_xyz_mm": [
+    12.0,
+    41.0,
+    12.0
+  ],
+  "geometry_frame": "CAD bounding box midpoint, +Z up, mm. Coordinate dimensions refer to the functional axes in the assembled reference pose.",
+  "assets": {
+    "glb": "model.glb",
+    "step": "model.step",
+    "image": "iso.png",
+    "front": "front.svg",
+    "top": "top.svg",
+    "right": "right.svg"
+  },
+  "mesh_statistics": {
+    "vertices": 1260,
+    "triangles": 2516,
+    "volume_mm3": 1413.622956,
+    "surface_area_mm2": 1055.546386,
+    "bounds_size_mm": [
+      11.999851,
+      41.0,
+      11.999701
+    ],
+    "min_triangle_area_mm2": 3.569666046487896e-05,
+    "connected_shells": 1,
+    "watertight": true,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "winding_consistent": true,
+    "outward": true,
+    "unused_vertices": 0,
+    "duplicate_faces": 0,
+    "degenerate_faces": 0,
+    "cad_volume_mm3": 1413.7166941153869,
+    "volume_error_percent": 0.0066306,
+    "max_size_error_mm": 0.000299
+  },
+  "camera": {
+    "image": "iso.png",
+    "width_px": 1024,
+    "height_px": 1024,
+    "projection": "orthographic",
+    "frame_width_mm": 32.926078885793686,
+    "camera_position_mm": [
+      82.3803482055664,
+      -144.3102569580078,
+      85.54194641113281
+    ],
+    "target_mm": [
+      -0.3713248372077942,
+      -1.9417749643325806,
+      -0.7689439058303833
+    ],
+    "camera_right": [
+      0.8645617961883545,
+      0.5025265216827393,
+      -0.0
+    ],
+    "camera_up": [
+      -0.23329144716262817,
+      0.4013616442680359,
+      0.8857109546661377
+    ],
+    "towards_camera": [
+      0.4450932741165161,
+      -0.7657518982887268,
+      0.4642370939254761
+    ],
+    "part_ref": "p16_stop_pin"
+  }
+}

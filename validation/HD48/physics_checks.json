@@ -1,0 +1,9 @@
+{
+  "cases_checked": 45,
+  "max_power_balance_error_W": 8.881784197001252e-16,
+  "checks": [
+    "Input and output mesh frequency match",
+    "Per-turn work includes the assumed efficiency",
+    "Mean-radius ideal pinion torque equals output torque divided by efficiency"
+  ]
+}

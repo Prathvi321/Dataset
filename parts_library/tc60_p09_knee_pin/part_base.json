@@ -1,0 +1,89 @@
+{
+  "part_ref": "p09_knee_pin",
+  "part_number": 9,
+  "name": "Knee pin",
+  "category": "joint",
+  "role": "Connects the paired toggle links through one moving bush.",
+  "material_ref": "steel4140",
+  "dimensions_mm_unless_labelled": {
+    "journal_d": 6,
+    "span": 21.1,
+    "head_d": 11,
+    "head_t": 3,
+    "thread": "M4 nominal",
+    "hole_depth": 8
+  },
+  "inspection": "Inspect neck, journal and retainer engagement.",
+  "appearance_srgb": "#99AAB9",
+  "cad_size_xyz_mm": [
+    11.0,
+    24.1,
+    11.0
+  ],
+  "geometry_frame": "CAD bounding box midpoint, +Z up, mm. Coordinate dimensions refer to the functional axes in the assembled reference pose.",
+  "assets": {
+    "glb": "model.glb",
+    "step": "model.step",
+    "image": "iso.png",
+    "front": "front.svg",
+    "top": "top.svg",
+    "right": "right.svg"
+  },
+  "mesh_statistics": {
+    "vertices": 1890,
+    "triangles": 3776,
+    "volume_mm3": 781.1052296,
+    "surface_area_mm2": 791.972936,
+    "bounds_size_mm": [
+      10.999864,
+      24.1,
+      10.999726
+    ],
+    "min_triangle_area_mm2": 1.5866576905665397e-05,
+    "connected_shells": 1,
+    "watertight": true,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "winding_consistent": true,
+    "outward": true,
+    "unused_vertices": 0,
+    "duplicate_faces": 0,
+    "degenerate_faces": 0,
+    "cad_volume_mm3": 781.1570133151057,
+    "volume_error_percent": 0.0066291,
+    "max_size_error_mm": 0.000274
+  },
+  "camera": {
+    "image": "iso.png",
+    "width_px": 1024,
+    "height_px": 1024,
+    "projection": "orthographic",
+    "frame_width_mm": 23.22114072740078,
+    "camera_position_mm": [
+      42.67578125,
+      -82.97090148925781,
+      69.00308990478516
+    ],
+    "target_mm": [
+      -0.3473831117153168,
+      -1.704913854598999,
+      -0.31200847029685974
+    ],
+    "camera_right": [
+      0.8837879300117493,
+      0.4678876996040344,
+      -0.0
+    ],
+    "camera_up": [
+      -0.2816449999809265,
+      0.5319961309432983,
+      0.7985337972640991
+    ],
+    "towards_camera": [
+      0.37362411618232727,
+      -0.7057344913482666,
+      0.6019499897956848
+    ],
+    "part_ref": "p09_knee_pin"
+  }
+}

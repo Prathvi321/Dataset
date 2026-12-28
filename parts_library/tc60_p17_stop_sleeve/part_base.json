@@ -1,0 +1,90 @@
+{
+  "part_ref": "p17_stop_sleeve",
+  "part_number": 17,
+  "name": "Stop sleeve",
+  "category": "ground",
+  "role": "The outer cylinder meets the vertical heel at zero handle travel.",
+  "material_ref": "bronze954",
+  "dimensions_mm_unless_labelled": {
+    "OD": 10,
+    "ID": 6,
+    "width": 29.6,
+    "contact_xz": [
+      -48,
+      23
+    ]
+  },
+  "inspection": "Check for local flattening that would shift the locking angle.",
+  "appearance_srgb": "#BB833C",
+  "cad_size_xyz_mm": [
+    10.0,
+    29.6,
+    10.0
+  ],
+  "geometry_frame": "CAD bounding box midpoint, +Z up, mm. Coordinate dimensions refer to the functional axes in the assembled reference pose.",
+  "assets": {
+    "glb": "model.glb",
+    "step": "model.step",
+    "image": "iso.png",
+    "front": "front.svg",
+    "top": "top.svg",
+    "right": "right.svg"
+  },
+  "mesh_statistics": {
+    "vertices": 1260,
+    "triangles": 2520,
+    "volume_mm3": 1487.7596366,
+    "surface_area_mm2": 1588.357934,
+    "bounds_size_mm": [
+      9.999876,
+      29.6,
+      9.999752
+    ],
+    "min_triangle_area_mm2": 0.05983565797657775,
+    "connected_shells": 1,
+    "watertight": true,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "winding_consistent": true,
+    "outward": true,
+    "unused_vertices": 0,
+    "duplicate_faces": 0,
+    "degenerate_faces": 0,
+    "cad_volume_mm3": 1487.858280740159,
+    "volume_error_percent": 0.0066299,
+    "max_size_error_mm": 0.000248
+  },
+  "camera": {
+    "image": "iso.png",
+    "width_px": 1024,
+    "height_px": 1024,
+    "projection": "orthographic",
+    "frame_width_mm": 27.283547446131706,
+    "camera_position_mm": [
+      64.75556182861328,
+      -111.40742492675781,
+      67.54083251953125
+    ],
+    "target_mm": [
+      -2.712725654419046e-05,
+      4.6667202695971355e-05,
+      5.4950505727902055e-05
+    ],
+    "camera_right": [
+      0.8645617961883545,
+      0.5025265216827393,
+      -0.0
+    ],
+    "camera_up": [
+      -0.23329144716262817,
+      0.4013616442680359,
+      0.8857109546661377
+    ],
+    "towards_camera": [
+      0.4450932741165161,
+      -0.7657518982887268,
+      0.4642370939254761
+    ],
+    "part_ref": "p17_stop_sleeve"
+  }
+}

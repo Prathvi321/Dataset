@@ -1,0 +1,22 @@
+[
+  {
+    "file": "TC60-Motion.glb",
+    "blender": "4.3.2",
+    "frames_checked": 145,
+    "instances_per_frame": 30,
+    "max_position_error_mm": 2.667715537540971e-05,
+    "max_rotation_matrix_entry_error": 2.682209014892578e-07,
+    "handle_path_deg": 150.00000305861641,
+    "duration_s": 6
+  },
+  {
+    "file": "TC60-Cutaway.glb",
+    "blender": "4.3.2",
+    "frames_checked": 145,
+    "instances_per_frame": 30,
+    "max_position_error_mm": 2.667715537540971e-05,
+    "max_rotation_matrix_entry_error": 2.682209014892578e-07,
+    "handle_path_deg": 150.00000305861641,
+    "duration_s": 6
+  }
+]

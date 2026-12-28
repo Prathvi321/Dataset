@@ -1,0 +1,7 @@
+{
+  "cases": 45,
+  "reference": "C23",
+  "max_abs_height_slope_error_m_rad": 4.490455229877455e-11,
+  "max_abs_work_error_J": 2.03863938205923e-06,
+  "checks": "Centred difference of pad height at all 1501 opening angles. Compare integrated balance torque with spring energy change from lock to toggle and from lock to open in all 45 cases."
+}

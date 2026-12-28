@@ -1,0 +1,45 @@
+{
+  "role": "Receives pinion torque and carries the chuck below the frame.",
+  "dimensions_mm_unless_labelled": {
+    "journal_d": 10,
+    "journal_length": 52.5,
+    "collar_d": 16,
+    "collar_t": 6.75,
+    "lower_stem": "M10 nominal",
+    "lower_length": 12,
+    "top_hole": "M5 × 9 deep"
+  },
+  "inspection": "Measure runout at the chuck shoulder.",
+  "portrait": {
+    "image": "iso.png",
+    "width_px": 640,
+    "height_px": 640,
+    "projection": "orthographic",
+    "frame_width_mm": 79.41535115242004,
+    "camera_position_mm": [
+      174.60977172851562,
+      -279.3756103515625,
+      122.22682189941406
+    ],
+    "target_mm": [
+      1.8659013889532616e-08,
+      -9.342230441689026e-06,
+      -1.52587890625e-05
+    ],
+    "camera_right": [
+      0.847998321056366,
+      0.5299989581108093,
+      -0.0
+    ],
+    "camera_up": [
+      -0.18435102701187134,
+      0.2949616312980652,
+      0.9375566244125366
+    ],
+    "towards_camera": [
+      0.4969039857387543,
+      -0.7950463891029358,
+      0.3478327989578247
+    ]
+  }
+}

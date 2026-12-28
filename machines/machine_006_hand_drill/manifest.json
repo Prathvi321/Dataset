@@ -1,0 +1,32 @@
+{
+  "dataset_id": "HD48",
+  "version": "1.0",
+  "release_date": "2026-12-28",
+  "title": "Manual hand drill / Eggbeater",
+  "origin": "Original synthetic CAD with calculated operating examples",
+  "split_group": "HD48",
+  "entrypoints": {
+    "machine": "machines/machine_006_hand_drill/machine_metadata.json",
+    "parts": "bom.csv",
+    "guide": "research/HD48-Research.pdf",
+    "sources": "research/sources.json",
+    "training": {
+      "assembly_sequence": "training/assembly_sequence.jsonl",
+      "questions": "training/questions.jsonl",
+      "relationships": "training/relationships.jsonl"
+    },
+    "integrity": "SHA256SUMS"
+  },
+  "counts": {
+    "designs": 19,
+    "instances": 20,
+    "animated_assemblies": 1,
+    "calibrated_views": 9,
+    "visible_instance_observations": 130,
+    "drive_cases": 45,
+    "assembly_steps": 10,
+    "relationships": 29,
+    "questions": 48,
+    "references": 16
+  }
+}

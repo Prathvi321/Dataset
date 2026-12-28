@@ -1,0 +1,49 @@
+{
+  "role": "Receives crank torque through a D-shaped boss. Six web openings reduce mass.",
+  "dimensions_mm_unless_labelled": {
+    "teeth": 48,
+    "outer_pitch_d": 96,
+    "face_width": 10,
+    "module": 2,
+    "hub_bore": 12,
+    "hub_D_profile_d": 16,
+    "flat_z": -6,
+    "web_thickness": 4,
+    "window_count": 6,
+    "window_d": 20,
+    "window_PCD": 47
+  },
+  "inspection": "Measure cone location and tooth spacing. Verify phase at the pinion.",
+  "portrait": {
+    "image": "iso.png",
+    "width_px": 640,
+    "height_px": 640,
+    "projection": "orthographic",
+    "frame_width_mm": 105.39878904819489,
+    "camera_position_mm": [
+      198.26454162597656,
+      386.7668029785156,
+      175.54910278320312
+    ],
+    "target_mm": [
+      -0.27798131108283997,
+      3.2187664031982415,
+      -0.43175917863845825
+    ],
+    "camera_right": [
+      -0.8880705237388611,
+      0.4597070813179016,
+      0.0
+    ],
+    "camera_up": [
+      -0.17346803843975067,
+      -0.3351087272167206,
+      0.9260727763175964
+    ],
+    "towards_camera": [
+      0.42572227120399475,
+      0.8224180340766907,
+      0.3773447275161743
+    ]
+  }
+}

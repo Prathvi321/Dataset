@@ -1,0 +1,11 @@
+{
+  "handle_deg": 79,
+  "within_commanded_motion": false,
+  "collision": true,
+  "mask_ids": [
+    8,
+    10
+  ],
+  "common_volume_mm3": 5.069243405537801,
+  "reason": "Handle heel intersects the arm. Only 0 to 75 degrees is used in the commanded motion. No opening limiter is modelled."
+}

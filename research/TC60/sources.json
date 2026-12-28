@@ -1,0 +1,121 @@
+[
+  {
+    "source_id": "S01",
+    "publisher": "DESTACO",
+    "title": "Manual quick-action toggle clamps",
+    "scope": "Pivot alignment, over-centre travel, fixed stops and sensitivity to hand and spindle position.",
+    "url": "https://www.destaco.com/resources/blogs-and-insights/what-to-know-about-manual-quick-action-toggle-clamps"
+  },
+  {
+    "source_id": "S02",
+    "publisher": "DESTACO",
+    "title": "Exerting force, clamping force and holding capacity",
+    "scope": "Definitions of applied effort, exerted force and measured holding capacity.",
+    "url": "https://www.destaco.com/resources/blogs-and-insights/how-to-calculate-exerting-force-clamping-force--holding-capacity"
+  },
+  {
+    "source_id": "S03",
+    "publisher": "Elesa+Ganter",
+    "title": "Toggle clamps · technical principles",
+    "scope": "Clamping sequence, locking geometry and contact pad motion.",
+    "url": "https://www.elesa-ganter.com/siteassets/technical/Toggle_Clamps_EN.pdf"
+  },
+  {
+    "source_id": "S04",
+    "publisher": "Carr Lane Manufacturing",
+    "title": "Holding capacity and clamping force",
+    "scope": "Workholding terminology and distinction between preload and resistance to disturbance.",
+    "url": "https://www.carrlane.com/engineering-resources/technical-information/manual-workholding/how-do-toggle-clamps-work/holding-capacity-clamping-force/ctl"
+  },
+  {
+    "source_id": "S05",
+    "publisher": "University of Illinois Urbana-Champaign",
+    "title": "Four-bar linkages",
+    "scope": "Mobility and geometric constraints for an articulated four-bar.",
+    "url": "https://mechref.engr.illinois.edu/dyn/aml.html"
+  },
+  {
+    "source_id": "S06",
+    "publisher": "Ohio University · R. L. Williams II",
+    "title": "Kinematics and Dynamics of Machines · ME 301",
+    "scope": "Planar linkage velocity analysis and link-point velocities.",
+    "url": "https://people.ohio.edu/williams/html/PDF/NotesBook3011.pdf#page=61"
+  },
+  {
+    "source_id": "S07",
+    "publisher": "UC Davis · Integration Engineering Laboratory",
+    "title": "Interactive four-bar linkage angular velocity analysis",
+    "scope": "Differentiating vector loop closure to obtain the velocity relations.",
+    "url": "https://iel.ucdavis.edu/design/fourbar/fourbarvel.html"
+  },
+  {
+    "source_id": "S08",
+    "publisher": "OpenStax",
+    "title": "University Physics 1 · Chapter 8, key equations",
+    "scope": "Potential energy stored in an ideal linear spring.",
+    "url": "https://openstax.org/books/university-physics-volume-1/pages/8-key-equations"
+  },
+  {
+    "source_id": "S09",
+    "publisher": "True Precision Machining",
+    "title": "AISI 4140 Cr-Mo alloy steel",
+    "scope": "Example heat treatment and indicative steel properties. Actual lots vary.",
+    "url": "https://www.trueprecisionmachining.com/engineering/datasheets/steel-4140/"
+  },
+  {
+    "source_id": "S10",
+    "publisher": "Bronze Bearings Inc.",
+    "title": "UNS C95400 · Cast aluminium bronze",
+    "scope": "Alloy identity and density at room temperature.",
+    "url": "https://www.bronzebearingsinc.com/alloy-c95400/"
+  },
+  {
+    "source_id": "S11",
+    "publisher": "Thyssenkrupp Materials",
+    "title": "Copper and alloys guide · C95400 aluminium bronze",
+    "scope": "Specific gravity and 0.5% extension strength for centrifugal cast material.",
+    "url": "https://ucpcdn.thyssenkrupp.com/_legacy/UCPthyssenkruppBAMXNA/assets.files/tkmna_com/products/collateral/copper-and-alloys-guide.pdf#page=70"
+  },
+  {
+    "source_id": "S12",
+    "publisher": "SKF",
+    "title": "Bronze bushing lubrication",
+    "scope": "Sliding interfaces, lubricant selection, corrosion and wear.",
+    "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680090e01/pdf_preview_medium/0901d19680090e01_pdf_preview_medium.pdf#page=5"
+  },
+  {
+    "source_id": "S13",
+    "publisher": "SKF",
+    "title": "Bushing data · solid bronze product family",
+    "scope": "Illustrates why a friction value requires a specified material pair and lubrication condition.",
+    "url": "https://www.skf.com/caribbean/products/plain-bearings/bushings-thrust-washers-strips/bushings/bushing-data"
+  },
+  {
+    "source_id": "S14",
+    "publisher": "Khronos Group",
+    "title": "glTF 2.0 specification",
+    "scope": "Coordinate system, scene transforms, units and quaternion animation.",
+    "url": "https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html"
+  },
+  {
+    "source_id": "S15",
+    "publisher": "MexPolímeros",
+    "title": "Mexthane TPU 85A · technical data sheet",
+    "scope": "Example polymer density for the grip and contact cup. Assembly stiffness is a separate assumption.",
+    "url": "https://www.mexpolimeros.com/files/MEXTHANE_TDS_TPU_85A.pdf"
+  },
+  {
+    "source_id": "S16",
+    "publisher": "Universidad de Almería",
+    "title": "Machine and Mechanism Theory · velocity analysis",
+    "scope": "Relative velocity of points on a rotating body and four-bar analysis.",
+    "url": "https://ingmec.ual.es/tmm/L02_03_velocity_analysis.html"
+  },
+  {
+    "source_id": "S17",
+    "publisher": "MIT OpenCourseWare · 2.003SC",
+    "title": "Engineering Dynamics",
+    "scope": "Virtual work and energy methods for constrained machines.",
+    "url": "https://ocw.mit.edu/courses/2-003sc-engineering-dynamics-fall-2011/"
+  }
+]
