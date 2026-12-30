@@ -1,0 +1,54 @@
+{
+  "machine_id": "machine_065_lag",
+  "tool_id": "lag",
+  "name": "Coach screw or lag screw",
+  "group": "screw",
+  "origin": "Original parametric example",
+  "variant_dimensions": {
+    "major_diameter_mm": 8,
+    "core_diameter_mm": 5.088,
+    "pitch_mm": 2.8,
+    "starts": 1,
+    "underseat_to_end_mm": 50,
+    "thread_helix_start_mm": 19.88,
+    "driver_af_mm": 13
+  },
+  "frame": "Centred AABB, +Z up, mm. The mesh root converts axes and buffers use metres.",
+  "simplifications": "Right-hand single-start ridge with a trapezoidal teaching profile. Crest truncation, runout and point are illustrative. Travel is in free space, without substrate or preload.",
+  "motions": {
+    "lead": {
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "angle_deg": 720,
+      "translation_mm": [
+        5.6,
+        0,
+        0
+      ],
+      "pivot_mm": [
+        -22.36,
+        4.440892098500626e-16,
+        -1.3322676295501878e-15
+      ],
+      "action": "Two forward turns about the shank and two turns back in a virtual single-start thread."
+    }
+  },
+  "instances": 1,
+  "assets": {
+    "assembly": "assembly_full.step",
+    "scene": "assembly_full.glb",
+    "annotations": "cameras.json",
+    "parts": "instances.jsonl",
+    "physics": "physics.json",
+    "cases": "scenarios.csv"
+  },
+  "clip": {
+    "duration_s": 3,
+    "key_count": 97,
+    "law": "q(t) = (1 - cos(2 pi t / 3)) / 2. Multiply each specified angle and shift by q at sample times.",
+    "working_s": 1.5
+  }
+}

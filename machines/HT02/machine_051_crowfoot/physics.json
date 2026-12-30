@@ -1,0 +1,22 @@
+{
+  "scenario_equation": "adapter",
+  "model_inputs_from_geometry": [
+    "offset_m"
+  ],
+  "other_inputs": "Illustrative sensitivity inputs. No allowable forces or operating settings are implied.",
+  "catalogue_equation_ids": [
+    "crow",
+    "torque"
+  ],
+  "mass_model": {
+    "mass_kg": 0.05689068202162922,
+    "centroid_m": [
+      -0.0010345596419075137,
+      -1.674391619638251e-18,
+      -6.260366404961009e-19
+    ],
+    "method": "CAD net volume multiplied by the assigned density for each solid."
+  },
+  "independent_internal_dof_shown": 0,
+  "motion_type": "static"
+}

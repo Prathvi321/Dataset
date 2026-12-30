@@ -1,0 +1,52 @@
+{
+  "name": "pivot_pin",
+  "part_ref": "embroidery_snips__pivot_pin",
+  "role": "Locates the revolute axis and holds the two layers together.",
+  "material_id": "brass",
+  "finish": "brass",
+  "extents_mm": [
+    9.0,
+    9.0,
+    6.1000000000000005
+  ],
+  "centroid_local_mm": [
+    -2.449396141131578e-16,
+    8.02872405339719e-18,
+    0.3577611421327371
+  ],
+  "volume_mm3": 196.71656397103564,
+  "surface_area_mm2": 293.76187439402406,
+  "mass_kg": 0.0016622549655552511,
+  "camera": {
+    "image": "iso.png",
+    "width_px": 640,
+    "height_px": 640,
+    "projection": "orthographic",
+    "frame_width_mm": 11.777570301877562,
+    "camera_position_mm": [
+      6.935392915668568,
+      -11.313621369874525,
+      19.898014035565314
+    ],
+    "target_mm": [
+      -0.2094848307184262,
+      0.09311327786611635,
+      0.46896051468839645
+    ],
+    "camera_right": [
+      0.8987386709675123,
+      0.431656730288097,
+      -0.07707962444471851
+    ],
+    "camera_up": [
+      -0.31763067940933726,
+      0.7620798534463425,
+      0.5642207444512863
+    ],
+    "towards_camera": [
+      0.3022905106110884,
+      -0.482604148519457,
+      0.8220180551705036
+    ]
+  }
+}

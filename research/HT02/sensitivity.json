@@ -1,0 +1,818 @@
+[
+  {
+    "tool_id": "pickaxe",
+    "model": "translation_energy",
+    "rows": 3,
+    "min_result": 1.8077609748838228,
+    "max_result": 22.14507194232683,
+    "output": "energy_J"
+  },
+  {
+    "tool_id": "pick_mattock",
+    "model": "translation_energy",
+    "rows": 3,
+    "min_result": 1.914904470427404,
+    "max_result": 23.4575797627357,
+    "output": "energy_J"
+  },
+  {
+    "tool_id": "round_shovel",
+    "model": "payload_moment",
+    "rows": 3,
+    "min_result": 3.3108750000000002,
+    "max_result": 13.243500000000001,
+    "output": "moment_Nm"
+  },
+  {
+    "tool_id": "square_shovel",
+    "model": "payload_moment",
+    "rows": 3,
+    "min_result": 3.3108750000000002,
+    "max_result": 13.243500000000001,
+    "output": "moment_Nm"
+  },
+  {
+    "tool_id": "axe",
+    "model": "translation_energy",
+    "rows": 3,
+    "min_result": 1.1354712639483198,
+    "max_result": 13.909522983366918,
+    "output": "energy_J"
+  },
+  {
+    "tool_id": "hatchet",
+    "model": "translation_energy",
+    "rows": 3,
+    "min_result": 0.4959188613029796,
+    "max_result": 6.0750060509615,
+    "output": "energy_J"
+  },
+  {
+    "tool_id": "split_axe",
+    "model": "translation_energy",
+    "rows": 3,
+    "min_result": 1.9861917923000874,
+    "max_result": 24.33084945567607,
+    "output": "energy_J"
+  },
+  {
+    "tool_id": "maul",
+    "model": "translation_energy",
+    "rows": 3,
+    "min_result": 2.8982413357346175,
+    "max_result": 35.50345636274906,
+    "output": "energy_J"
+  },
+  {
+    "tool_id": "tack_hammer",
+    "model": "translation_energy",
+    "rows": 3,
+    "min_result": 0.06940079991029967,
+    "max_result": 0.8501597989011709,
+    "output": "energy_J"
+  },
+  {
+    "tool_id": "claw",
+    "model": "translation_energy",
+    "rows": 3,
+    "min_result": 0.2379843068212877,
+    "max_result": 2.9153077585607745,
+    "output": "energy_J"
+  },
+  {
+    "tool_id": "rip_hammer",
+    "model": "translation_energy",
+    "rows": 3,
+    "min_result": 0.2864454834406891,
+    "max_result": 3.5089571721484414,
+    "output": "energy_J"
+  },
+  {
+    "tool_id": "ball_peen",
+    "model": "translation_energy",
+    "rows": 3,
+    "min_result": 0.20457878178978878,
+    "max_result": 2.5060900769249126,
+    "output": "energy_J"
+  },
+  {
+    "tool_id": "club",
+    "model": "translation_energy",
+    "rows": 3,
+    "min_result": 0.5778091672603515,
+    "max_result": 7.078162298939305,
+    "output": "energy_J"
+  },
+  {
+    "tool_id": "sledge",
+    "model": "translation_energy",
+    "rows": 3,
+    "min_result": 1.712256033225514,
+    "max_result": 20.975136407012545,
+    "output": "energy_J"
+  },
+  {
+    "tool_id": "mallet",
+    "model": "translation_energy",
+    "rows": 3,
+    "min_result": 0.15566176595487896,
+    "max_result": 1.9068566329472674,
+    "output": "energy_J"
+  },
+  {
+    "tool_id": "rubber_mallet",
+    "model": "translation_energy",
+    "rows": 3,
+    "min_result": 0.1396491925329311,
+    "max_result": 1.7107026085284058,
+    "output": "energy_J"
+  },
+  {
+    "tool_id": "slotted",
+    "model": "input_torque",
+    "rows": 3,
+    "min_result": 0.19499999999999998,
+    "max_result": 0.715,
+    "output": "moment_Nm"
+  },
+  {
+    "tool_id": "phillips",
+    "model": "input_torque",
+    "rows": 3,
+    "min_result": 0.19499999999999998,
+    "max_result": 0.715,
+    "output": "moment_Nm"
+  },
+  {
+    "tool_id": "pozidriv",
+    "model": "input_torque",
+    "rows": 3,
+    "min_result": 0.19499999999999998,
+    "max_result": 0.715,
+    "output": "moment_Nm"
+  },
+  {
+    "tool_id": "torx",
+    "model": "input_torque",
+    "rows": 3,
+    "min_result": 0.19499999999999998,
+    "max_result": 0.715,
+    "output": "moment_Nm"
+  },
+  {
+    "tool_id": "hex_key",
+    "model": "input_torque",
+    "rows": 3,
+    "min_result": 1.2358500000000006,
+    "max_result": 4.531450000000002,
+    "output": "moment_Nm"
+  },
+  {
+    "tool_id": "precision_driver",
+    "model": "input_torque",
+    "rows": 3,
+    "min_result": 0.19499999999999998,
+    "max_result": 0.715,
+    "output": "moment_Nm"
+  },
+  {
+    "tool_id": "nut_driver",
+    "model": "input_torque",
+    "rows": 3,
+    "min_result": 0.19499999999999998,
+    "max_result": 0.715,
+    "output": "moment_Nm"
+  },
+  {
+    "tool_id": "combination_pliers",
+    "model": "force_ratio",
+    "rows": 3,
+    "min_result": 78.51814975230648,
+    "max_result": 176.66583694268957,
+    "output": "one_contact_N"
+  },
+  {
+    "tool_id": "long_nose",
+    "model": "force_ratio",
+    "rows": 3,
+    "min_result": 42.43201552271363,
+    "max_result": 95.47203492610565,
+    "output": "one_contact_N"
+  },
+  {
+    "tool_id": "diagonal",
+    "model": "force_ratio",
+    "rows": 3,
+    "min_result": 128.31876995608096,
+    "max_result": 288.7172324011821,
+    "output": "one_contact_N"
+  },
+  {
+    "tool_id": "opener",
+    "model": "force_ratio",
+    "rows": 3,
+    "min_result": 117.03703703703704,
+    "max_result": 263.3333333333333,
+    "output": "one_contact_N"
+  },
+  {
+    "tool_id": "open_spanner",
+    "model": "input_torque",
+    "rows": 3,
+    "min_result": 1.92,
+    "max_result": 7.04,
+    "output": "moment_Nm"
+  },
+  {
+    "tool_id": "ring_six",
+    "model": "input_torque",
+    "rows": 3,
+    "min_result": 1.935,
+    "max_result": 7.095000000000001,
+    "output": "moment_Nm"
+  },
+  {
+    "tool_id": "ring_twelve",
+    "model": "input_torque",
+    "rows": 3,
+    "min_result": 2.775,
+    "max_result": 10.175,
+    "output": "moment_Nm"
+  },
+  {
+    "tool_id": "combination_spanner",
+    "model": "input_torque",
+    "rows": 3,
+    "min_result": 2.46,
+    "max_result": 9.02,
+    "output": "moment_Nm"
+  },
+  {
+    "tool_id": "ratchet_ring",
+    "model": "input_torque",
+    "rows": 3,
+    "min_result": 2.13675,
+    "max_result": 7.834750000000001,
+    "output": "moment_Nm"
+  },
+  {
+    "tool_id": "crowfoot",
+    "model": "adapter",
+    "rows": 4,
+    "min_result": 13.537906137184114,
+    "max_result": 16.24022598345773,
+    "output": "indication_Nm"
+  },
+  {
+    "tool_id": "flare_crowfoot",
+    "model": "adapter",
+    "rows": 4,
+    "min_result": 13.837638376383763,
+    "max_result": 15.947216323484303,
+    "output": "indication_Nm"
+  },
+  {
+    "tool_id": "line_spanner",
+    "model": "input_torque",
+    "rows": 3,
+    "min_result": 1.8900000000000001,
+    "max_result": 6.93,
+    "output": "moment_Nm"
+  },
+  {
+    "tool_id": "socket",
+    "model": "input_torque",
+    "rows": 3,
+    "min_result": 2.4,
+    "max_result": 8.8,
+    "output": "moment_Nm"
+  },
+  {
+    "tool_id": "ratchet",
+    "model": "input_torque",
+    "rows": 3,
+    "min_result": 2.13675,
+    "max_result": 7.834750000000001,
+    "output": "moment_Nm"
+  },
+  {
+    "tool_id": "wood_screw",
+    "model": "thread",
+    "rows": 4,
+    "min_result": 0.001,
+    "max_result": 0.006,
+    "output": "advance_m"
+  },
+  {
+    "tool_id": "chipboard",
+    "model": "thread",
+    "rows": 4,
+    "min_result": 0.00085,
+    "max_result": 0.0050999999999999995,
+    "output": "advance_m"
+  },
+  {
+    "tool_id": "machine",
+    "model": "thread",
+    "rows": 4,
+    "min_result": 0.0005,
+    "max_result": 0.003,
+    "output": "advance_m"
+  },
+  {
+    "tool_id": "socket_cap",
+    "model": "thread",
+    "rows": 4,
+    "min_result": 0.000625,
+    "max_result": 0.00375,
+    "output": "advance_m"
+  },
+  {
+    "tool_id": "flat_head",
+    "model": "thread",
+    "rows": 4,
+    "min_result": 0.0004,
+    "max_result": 0.0024000000000000002,
+    "output": "advance_m"
+  },
+  {
+    "tool_id": "self_tapping",
+    "model": "thread",
+    "rows": 4,
+    "min_result": 0.0007750000000000001,
+    "max_result": 0.0046500000000000005,
+    "output": "advance_m"
+  },
+  {
+    "tool_id": "lag",
+    "model": "thread",
+    "rows": 4,
+    "min_result": 0.0014,
+    "max_result": 0.0084,
+    "output": "advance_m"
+  },
+  {
+    "tool_id": "set_screw",
+    "model": "thread",
+    "rows": 4,
+    "min_result": 0.000625,
+    "max_result": 0.00375,
+    "output": "advance_m"
+  },
+  {
+    "tool_id": "drywall",
+    "model": "thread",
+    "rows": 4,
+    "min_result": 0.0007,
+    "max_result": 0.0042,
+    "output": "advance_m"
+  },
+  {
+    "tool_id": "hex_bolt",
+    "model": "thread",
+    "rows": 4,
+    "min_result": 0.00075,
+    "max_result": 0.0045000000000000005,
+    "output": "advance_m"
+  },
+  {
+    "tool_id": "hex_full",
+    "model": "thread",
+    "rows": 4,
+    "min_result": 0.000625,
+    "max_result": 0.00375,
+    "output": "advance_m"
+  },
+  {
+    "tool_id": "carriage",
+    "model": "thread",
+    "rows": 4,
+    "min_result": 0.000625,
+    "max_result": 0.00375,
+    "output": "advance_m"
+  },
+  {
+    "tool_id": "flange_bolt",
+    "model": "thread",
+    "rows": 4,
+    "min_result": 0.000625,
+    "max_result": 0.00375,
+    "output": "advance_m"
+  },
+  {
+    "tool_id": "stud",
+    "model": "thread",
+    "rows": 4,
+    "min_result": 0.00075,
+    "max_result": 0.0045000000000000005,
+    "output": "advance_m"
+  },
+  {
+    "tool_id": "nut",
+    "model": "thread",
+    "rows": 4,
+    "min_result": 0.000625,
+    "max_result": 0.00375,
+    "output": "advance_m"
+  },
+  {
+    "tool_id": "washer",
+    "model": "bearing_ring",
+    "rows": 3,
+    "min_result": 823925.5034955756,
+    "max_result": 3295702.0139823025,
+    "output": "mean_Pa"
+  },
+  {
+    "tool_id": "common_nail",
+    "model": "translation_energy",
+    "rows": 3,
+    "min_result": 0.002298649709987423,
+    "max_result": 0.028158458947345928,
+    "output": "energy_J"
+  },
+  {
+    "tool_id": "box_nail",
+    "model": "translation_energy",
+    "rows": 3,
+    "min_result": 0.0011188079495582813,
+    "max_result": 0.013705397382088945,
+    "output": "energy_J"
+  },
+  {
+    "tool_id": "finish_nail",
+    "model": "translation_energy",
+    "rows": 3,
+    "min_result": 0.0006337675552648489,
+    "max_result": 0.007763652551994399,
+    "output": "energy_J"
+  },
+  {
+    "tool_id": "brad",
+    "model": "translation_energy",
+    "rows": 3,
+    "min_result": 0.00010710636273346803,
+    "max_result": 0.0013120529434849835,
+    "output": "energy_J"
+  },
+  {
+    "tool_id": "ring_nail",
+    "model": "translation_energy",
+    "rows": 3,
+    "min_result": 0.002247257523281023,
+    "max_result": 0.027528904660192532,
+    "output": "energy_J"
+  },
+  {
+    "tool_id": "roof_nail",
+    "model": "translation_energy",
+    "rows": 3,
+    "min_result": 0.0013546126721651203,
+    "max_result": 0.016594005234022723,
+    "output": "energy_J"
+  },
+  {
+    "tool_id": "duplex_nail",
+    "model": "translation_energy",
+    "rows": 3,
+    "min_result": 0.003720418433069591,
+    "max_result": 0.04557512580510249,
+    "output": "energy_J"
+  },
+  {
+    "tool_id": "tack",
+    "model": "translation_energy",
+    "rows": 3,
+    "min_result": 0.0006840092274344845,
+    "max_result": 0.008379113036072436,
+    "output": "energy_J"
+  },
+  {
+    "tool_id": "rip_saw",
+    "model": "intervals",
+    "rows": 3,
+    "min_result": 0.7086614173228347,
+    "max_result": 2.834645669291339,
+    "output": "nominal_intervals"
+  },
+  {
+    "tool_id": "crosscut",
+    "model": "intervals",
+    "rows": 3,
+    "min_result": 1.1811023622047245,
+    "max_result": 4.724409448818898,
+    "output": "nominal_intervals"
+  },
+  {
+    "tool_id": "tenon_saw",
+    "model": "intervals",
+    "rows": 3,
+    "min_result": 1.4173228346456694,
+    "max_result": 5.669291338582678,
+    "output": "nominal_intervals"
+  },
+  {
+    "tool_id": "dovetail_saw",
+    "model": "intervals",
+    "rows": 3,
+    "min_result": 1.8897637795275593,
+    "max_result": 7.559055118110237,
+    "output": "nominal_intervals"
+  },
+  {
+    "tool_id": "hacksaw",
+    "model": "intervals",
+    "rows": 3,
+    "min_result": 2.834645669291339,
+    "max_result": 11.338582677165356,
+    "output": "nominal_intervals"
+  },
+  {
+    "tool_id": "snap",
+    "model": "strip",
+    "rows": 3,
+    "min_result": 7.910156250000002e-14,
+    "max_result": 3.662109375000001e-13,
+    "output": "second_moment_m4"
+  },
+  {
+    "tool_id": "trapezoid",
+    "model": "strip",
+    "rows": 3,
+    "min_result": 1.4428124999999998e-13,
+    "max_result": 6.679687499999997e-13,
+    "output": "second_moment_m4"
+  },
+  {
+    "tool_id": "hook_blade",
+    "model": "strip",
+    "rows": 3,
+    "min_result": 1.2909375e-13,
+    "max_result": 5.976562499999999e-13,
+    "output": "second_moment_m4"
+  },
+  {
+    "tool_id": "craft_blade",
+    "model": "strip",
+    "rows": 3,
+    "min_result": 1.5432749999999997e-14,
+    "max_result": 7.144791666666669e-14,
+    "output": "second_moment_m4"
+  },
+  {
+    "tool_id": "rotary",
+    "model": "contact",
+    "rows": 3,
+    "min_result": 200000.00000000003,
+    "max_result": 1000000.0,
+    "output": "mean_Pa"
+  },
+  {
+    "tool_id": "scraper",
+    "model": "strip",
+    "rows": 3,
+    "min_result": 1.8035156249999998e-14,
+    "max_result": 8.349609374999996e-14,
+    "output": "second_moment_m4"
+  },
+  {
+    "tool_id": "hacksaw_blade",
+    "model": "intervals",
+    "rows": 3,
+    "min_result": 2.125984251968504,
+    "max_result": 8.503937007874017,
+    "output": "nominal_intervals"
+  },
+  {
+    "tool_id": "plane_iron",
+    "model": "strip",
+    "rows": 3,
+    "min_result": 4.746093750000002e-11,
+    "max_result": 2.1972656249999996e-10,
+    "output": "second_moment_m4"
+  },
+  {
+    "tool_id": "scissors",
+    "model": "force_ratio",
+    "rows": 3,
+    "min_result": 30.659656698747145,
+    "max_result": 68.98422757218108,
+    "output": "one_contact_N"
+  },
+  {
+    "tool_id": "fabric_shears",
+    "model": "force_ratio",
+    "rows": 3,
+    "min_result": 26.947967976800687,
+    "max_result": 60.63292794780154,
+    "output": "one_contact_N"
+  },
+  {
+    "tool_id": "embroidery_snips",
+    "model": "force_ratio",
+    "rows": 3,
+    "min_result": 56.3932677376488,
+    "max_result": 126.8848524097098,
+    "output": "one_contact_N"
+  },
+  {
+    "tool_id": "tin_snips",
+    "model": "force_ratio",
+    "rows": 3,
+    "min_result": 75.38603172399785,
+    "max_result": 169.61857137899517,
+    "output": "one_contact_N"
+  },
+  {
+    "tool_id": "sharp",
+    "model": "contact",
+    "rows": 3,
+    "min_result": 1000000.0000000001,
+    "max_result": 5000000.0,
+    "output": "mean_Pa"
+  },
+  {
+    "tool_id": "between",
+    "model": "contact",
+    "rows": 3,
+    "min_result": 1000000.0000000001,
+    "max_result": 5000000.0,
+    "output": "mean_Pa"
+  },
+  {
+    "tool_id": "crewel",
+    "model": "contact",
+    "rows": 3,
+    "min_result": 1000000.0000000001,
+    "max_result": 5000000.0,
+    "output": "mean_Pa"
+  },
+  {
+    "tool_id": "tapestry",
+    "model": "contact",
+    "rows": 3,
+    "min_result": 1000000.0000000001,
+    "max_result": 5000000.0,
+    "output": "mean_Pa"
+  },
+  {
+    "tool_id": "chenille",
+    "model": "contact",
+    "rows": 3,
+    "min_result": 1000000.0000000001,
+    "max_result": 5000000.0,
+    "output": "mean_Pa"
+  },
+  {
+    "tool_id": "darning",
+    "model": "contact",
+    "rows": 3,
+    "min_result": 1000000.0000000001,
+    "max_result": 5000000.0,
+    "output": "mean_Pa"
+  },
+  {
+    "tool_id": "rule",
+    "model": "expansion",
+    "rows": 3,
+    "min_result": -1.8e-05,
+    "max_result": 4.4999999999999996e-05,
+    "output": "length_change_m"
+  },
+  {
+    "tool_id": "square",
+    "model": "expansion",
+    "rows": 3,
+    "min_result": -2.4000000000000004e-05,
+    "max_result": 6.000000000000001e-05,
+    "output": "length_change_m"
+  },
+  {
+    "tool_id": "spirit",
+    "model": "slope",
+    "rows": 3,
+    "min_result": 0.00021000001750000175,
+    "max_result": 0.0008400011200017921,
+    "output": "rise_m"
+  },
+  {
+    "tool_id": "hose",
+    "model": "column",
+    "rows": 3,
+    "min_result": 490.5,
+    "max_result": 1962.0,
+    "output": "pressure_Pa"
+  },
+  {
+    "tool_id": "bench",
+    "model": "wedge",
+    "rows": 4,
+    "min_result": 134.79277910043655,
+    "max_result": 241.02947733375265,
+    "output": "one_side_N"
+  },
+  {
+    "tool_id": "firmer",
+    "model": "wedge",
+    "rows": 4,
+    "min_result": 134.79277910043655,
+    "max_result": 241.02947733375265,
+    "output": "one_side_N"
+  },
+  {
+    "tool_id": "mortise",
+    "model": "wedge",
+    "rows": 4,
+    "min_result": 134.79277910043655,
+    "max_result": 241.02947733375265,
+    "output": "one_side_N"
+  },
+  {
+    "tool_id": "paring",
+    "model": "wedge",
+    "rows": 4,
+    "min_result": 134.79277910043655,
+    "max_result": 241.02947733375265,
+    "output": "one_side_N"
+  },
+  {
+    "tool_id": "framing",
+    "model": "wedge",
+    "rows": 4,
+    "min_result": 134.79277910043655,
+    "max_result": 241.02947733375265,
+    "output": "one_side_N"
+  },
+  {
+    "tool_id": "skew",
+    "model": "wedge",
+    "rows": 4,
+    "min_result": 134.79277910043655,
+    "max_result": 241.02947733375265,
+    "output": "one_side_N"
+  },
+  {
+    "tool_id": "gouge",
+    "model": "wedge",
+    "rows": 4,
+    "min_result": 134.79277910043655,
+    "max_result": 241.02947733375265,
+    "output": "one_side_N"
+  },
+  {
+    "tool_id": "veiner",
+    "model": "wedge",
+    "rows": 4,
+    "min_result": 134.79277910043655,
+    "max_result": 241.02947733375265,
+    "output": "one_side_N"
+  },
+  {
+    "tool_id": "v_tool",
+    "model": "wedge",
+    "rows": 4,
+    "min_result": 134.79277910043655,
+    "max_result": 241.02947733375265,
+    "output": "one_side_N"
+  },
+  {
+    "tool_id": "cold",
+    "model": "translation_energy",
+    "rows": 3,
+    "min_result": 0.18574314054271499,
+    "max_result": 2.2753534716482586,
+    "output": "energy_J"
+  },
+  {
+    "tool_id": "cape",
+    "model": "translation_energy",
+    "rows": 3,
+    "min_result": 0.1613636364061377,
+    "max_result": 1.976704545975187,
+    "output": "energy_J"
+  },
+  {
+    "tool_id": "brick",
+    "model": "translation_energy",
+    "rows": 3,
+    "min_result": 0.2979195066674041,
+    "max_result": 3.6495139566756998,
+    "output": "energy_J"
+  },
+  {
+    "tool_id": "point_chisel",
+    "model": "translation_energy",
+    "rows": 3,
+    "min_result": 0.20403979952560133,
+    "max_result": 2.499487544188616,
+    "output": "energy_J"
+  },
+  {
+    "tool_id": "g_clamp",
+    "model": "thread",
+    "rows": 4,
+    "min_result": 0.001,
+    "max_result": 0.006,
+    "output": "advance_m"
+  }
+]

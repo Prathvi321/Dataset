@@ -1,0 +1,2 @@
+{"instance_id":"ball_peen__haft_01","mask_id":1,"part_ref":"ball_peen__haft","motion_group":"fixed","translation_mm":[0.0,-0.735000000000003,0.0],"exploded_translation_mm":[-51.36,-0.735000000000003,0.0]}
+{"instance_id":"ball_peen__head_01","mask_id":2,"part_ref":"ball_peen__head","motion_group":"fixed","translation_mm":[144.5,0.0,0.0],"exploded_translation_mm":[154.772,0.0,0.0]}

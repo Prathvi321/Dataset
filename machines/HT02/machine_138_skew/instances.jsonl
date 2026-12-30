@@ -1,0 +1,3 @@
+{"instance_id":"skew__handle_01","mask_id":1,"part_ref":"bench__handle","motion_group":"fixed","translation_mm":[-60.50000005,0.0,0.0],"exploded_translation_mm":[-90.8360000628,0.0,0.0]}
+{"instance_id":"skew__ferrule_01","mask_id":2,"part_ref":"bench__ferrule","motion_group":"fixed","translation_mm":[-9.000000049999997,0.0,0.0],"exploded_translation_mm":[-9.000000049999997,24.26880001024,0.0]}
+{"instance_id":"skew__tang_and_blade_01","mask_id":3,"part_ref":"skew__tang_and_blade","motion_group":"fixed","translation_mm":[43.0,0.0,0.0],"exploded_translation_mm":[65.7520000096,0.0,0.0]}

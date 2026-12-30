@@ -1,123 +1,303 @@
-machine,part_ref,part_number,name,category,quantity,metadata,glb,step,image,triangles,material_candidate,material_ref,material
-BV100,p01_fixed_body,1,Fixed body,frame,1,parts_library/bv100_p01_fixed_body/part_base.json,parts_library/bv100_p01_fixed_body/model.glb,parts_library/bv100_p01_fixed_body/model.step,parts_library/bv100_p01_fixed_body/iso.png,10128,,,
-BV100,p02_nut_anchor_bolt,2,Nut anchor bolt,fastener,1,parts_library/bv100_p02_nut_anchor_bolt/part_base.json,parts_library/bv100_p02_nut_anchor_bolt/model.glb,parts_library/bv100_p02_nut_anchor_bolt/model.step,parts_library/bv100_p02_nut_anchor_bolt/iso.png,1220,,,
-BV100,p03_split_washer,3,Split washer,washer,1,parts_library/bv100_p03_split_washer/part_base.json,parts_library/bv100_p03_split_washer/model.glb,parts_library/bv100_p03_split_washer/model.step,parts_library/bv100_p03_split_washer/iso.png,2328,,,
-BV100,p04_spindle_nut,4,Spindle nut,drive,1,parts_library/bv100_p04_spindle_nut/part_base.json,parts_library/bv100_p04_spindle_nut/model.glb,parts_library/bv100_p04_spindle_nut/model.step,parts_library/bv100_p04_spindle_nut/iso.png,43056,,,
-BV100,p05_jaw_screw,5,Jaw plate screw,fastener,4,parts_library/bv100_p05_jaw_screw/part_base.json,parts_library/bv100_p05_jaw_screw/model.glb,parts_library/bv100_p05_jaw_screw/model.step,parts_library/bv100_p05_jaw_screw/iso.png,2420,,,
-BV100,p06_serrated_jaw_plate,6,Serrated jaw plate,workholding,2,parts_library/bv100_p06_serrated_jaw_plate/part_base.json,parts_library/bv100_p06_serrated_jaw_plate/model.glb,parts_library/bv100_p06_serrated_jaw_plate/model.step,parts_library/bv100_p06_serrated_jaw_plate/iso.png,5432,,,
-BV100,p07_swivel_lock_nut,7,Swivel lock nut,locking,2,parts_library/bv100_p07_swivel_lock_nut/part_base.json,parts_library/bv100_p07_swivel_lock_nut/model.glb,parts_library/bv100_p07_swivel_lock_nut/model.step,parts_library/bv100_p07_swivel_lock_nut/iso.png,4266,,,
-BV100,p08_swivel_base,8,Swivel base,frame,1,parts_library/bv100_p08_swivel_base/part_base.json,parts_library/bv100_p08_swivel_base/model.glb,parts_library/bv100_p08_swivel_base/model.step,parts_library/bv100_p08_swivel_base/iso.png,15068,,,
-BV100,p09_square_head_bolt,9,Square-head bolt,fastener,2,parts_library/bv100_p09_square_head_bolt/part_base.json,parts_library/bv100_p09_square_head_bolt/model.glb,parts_library/bv100_p09_square_head_bolt/model.step,parts_library/bv100_p09_square_head_bolt/iso.png,1212,,,
-BV100,p10_lock_bar,10,Lock bar,handle,2,parts_library/bv100_p10_lock_bar/part_base.json,parts_library/bv100_p10_lock_bar/model.glb,parts_library/bv100_p10_lock_bar/model.step,parts_library/bv100_p10_lock_bar/iso.png,3596,,,
-BV100,p11_moving_jaw_and_slide,11,Moving jaw and slide,slider,1,parts_library/bv100_p11_moving_jaw_and_slide/part_base.json,parts_library/bv100_p11_moving_jaw_and_slide/model.glb,parts_library/bv100_p11_moving_jaw_and_slide/model.step,parts_library/bv100_p11_moving_jaw_and_slide/iso.png,3676,,,
-BV100,p12_retaining_clip,12,Retaining clip,retainer,1,parts_library/bv100_p12_retaining_clip/part_base.json,parts_library/bv100_p12_retaining_clip/model.glb,parts_library/bv100_p12_retaining_clip/model.step,parts_library/bv100_p12_retaining_clip/iso.png,2196,,,
-BV100,p13_spring_seat,13,Spring seat washer,washer,1,parts_library/bv100_p13_spring_seat/part_base.json,parts_library/bv100_p13_spring_seat/model.glb,parts_library/bv100_p13_spring_seat/model.step,parts_library/bv100_p13_spring_seat/iso.png,2400,,,
-BV100,p14_compression_spring,14,Compression spring,compliant element,1,parts_library/bv100_p14_compression_spring/part_base.json,parts_library/bv100_p14_compression_spring/model.glb,parts_library/bv100_p14_compression_spring/model.step,parts_library/bv100_p14_compression_spring/iso.png,269024,,,
-BV100,p15_lead_screw,15,Lead screw and hub,drive,1,parts_library/bv100_p15_lead_screw/part_base.json,parts_library/bv100_p15_lead_screw/model.glb,parts_library/bv100_p15_lead_screw/model.step,parts_library/bv100_p15_lead_screw/iso.png,234092,,,
-BV100,p16_operating_handle,16,Operating handle,handle,1,parts_library/bv100_p16_operating_handle/part_base.json,parts_library/bv100_p16_operating_handle/model.glb,parts_library/bv100_p16_operating_handle/model.step,parts_library/bv100_p16_operating_handle/iso.png,3596,,,
-EGP20,p01_port_housing,1,Port housing,,1,parts_library/egp20_p01_port_housing/part_base.json,parts_library/egp20_p01_port_housing/model.glb,parts_library/egp20_p01_port_housing/model.step,parts_library/egp20_p01_port_housing/iso.png,26898,aluminium_alloy,,
-EGP20,p02_front_flange,2,Front mounting flange,,1,parts_library/egp20_p02_front_flange/part_base.json,parts_library/egp20_p02_front_flange/model.glb,parts_library/egp20_p02_front_flange/model.step,parts_library/egp20_p02_front_flange/iso.png,19112,cast_iron,,
-EGP20,p03_rear_cover,3,Rear cover,,1,parts_library/egp20_p03_rear_cover/part_base.json,parts_library/egp20_p03_rear_cover/model.glb,parts_library/egp20_p03_rear_cover/model.step,parts_library/egp20_p03_rear_cover/iso.png,12332,cast_iron,,
-EGP20,p04_drive_rotor,4,Drive rotor,,1,parts_library/egp20_p04_drive_rotor/part_base.json,parts_library/egp20_p04_drive_rotor/model.glb,parts_library/egp20_p04_drive_rotor/model.step,parts_library/egp20_p04_drive_rotor/iso.png,68436,case_steel,,
-EGP20,p05_idler_rotor,5,Idler rotor,,1,parts_library/egp20_p05_idler_rotor/part_base.json,parts_library/egp20_p05_idler_rotor/model.glb,parts_library/egp20_p05_idler_rotor/model.step,parts_library/egp20_p05_idler_rotor/iso.png,69532,case_steel,,
-EGP20,p06_wear_plate,6,Wear plate,,2,parts_library/egp20_p06_wear_plate/part_base.json,parts_library/egp20_p06_wear_plate/model.glb,parts_library/egp20_p06_wear_plate/model.step,parts_library/egp20_p06_wear_plate/iso.png,4612,bronze,,
-EGP20,p07_journal_bushing,7,Journal bushing,,4,parts_library/egp20_p07_journal_bushing/part_base.json,parts_library/egp20_p07_journal_bushing/model.glb,parts_library/egp20_p07_journal_bushing/model.step,parts_library/egp20_p07_journal_bushing/iso.png,2240,bronze,,
-EGP20,p08_face_seal,8,Face seal,,2,parts_library/egp20_p08_face_seal/part_base.json,parts_library/egp20_p08_face_seal/model.glb,parts_library/egp20_p08_face_seal/model.step,parts_library/egp20_p08_face_seal/iso.png,2272,nbr,,
-EGP20,p09_shaft_seal,9,Drive shaft seal,,1,parts_library/egp20_p09_shaft_seal/part_base.json,parts_library/egp20_p09_shaft_seal/model.glb,parts_library/egp20_p09_shaft_seal/model.step,parts_library/egp20_p09_shaft_seal/iso.png,4480,nbr,,
-EGP20,p10_cover_screw,10,Cover screw,,6,parts_library/egp20_p10_cover_screw/part_base.json,parts_library/egp20_p10_cover_screw/model.glb,parts_library/egp20_p10_cover_screw/model.step,parts_library/egp20_p10_cover_screw/iso.png,2260,steel,,
-EGP20,p11_locating_pin,11,Locating pin,,2,parts_library/egp20_p11_locating_pin/part_base.json,parts_library/egp20_p11_locating_pin/model.glb,parts_library/egp20_p11_locating_pin/model.step,parts_library/egp20_p11_locating_pin/iso.png,1116,steel,,
-EGP20,p12_parallel_key,12,Parallel key,,1,parts_library/egp20_p12_parallel_key/part_base.json,parts_library/egp20_p12_parallel_key/model.glb,parts_library/egp20_p12_parallel_key/model.step,parts_library/egp20_p12_parallel_key/iso.png,12,steel,,
-GD04-R2,p01_base_plate,1,Base plate,frame,1,parts_library/gd04_r2_p01_base_plate/part_base.json,parts_library/gd04_r2_p01_base_plate/model.glb,parts_library/gd04_r2_p01_base_plate/model.step,parts_library/gd04_r2_p01_base_plate/iso.png,12356,,al6061,
-GD04-R2,p02_flanged_bushing,2,Flanged bushing,journal,2,parts_library/gd04_r2_p02_flanged_bushing/part_base.json,parts_library/gd04_r2_p02_flanged_bushing/model.glb,parts_library/gd04_r2_p02_flanged_bushing/model.step,parts_library/gd04_r2_p02_flanged_bushing/iso.png,3360,,bronze954,
-GD04-R2,p03_input_shaft,3,Input shaft,drive,1,parts_library/gd04_r2_p03_input_shaft/part_base.json,parts_library/gd04_r2_p03_input_shaft/model.glb,parts_library/gd04_r2_p03_input_shaft/model.step,parts_library/gd04_r2_p03_input_shaft/iso.png,3362,,steel4140,
-GD04-R2,p04_output_shaft,4,Output shaft,index,1,parts_library/gd04_r2_p04_output_shaft/part_base.json,parts_library/gd04_r2_p04_output_shaft/model.glb,parts_library/gd04_r2_p04_output_shaft/model.step,parts_library/gd04_r2_p04_output_shaft/iso.png,4320,,steel4140,
-GD04-R2,p05_drive_crank,5,Drive crank,drive,1,parts_library/gd04_r2_p05_drive_crank/part_base.json,parts_library/gd04_r2_p05_drive_crank/model.glb,parts_library/gd04_r2_p05_drive_crank/model.step,parts_library/gd04_r2_p05_drive_crank/iso.png,10644,,steel4140,
-GD04-R2,p06_index_pin,6,Index pin,drive,1,parts_library/gd04_r2_p06_index_pin/part_base.json,parts_library/gd04_r2_p06_index_pin/model.glb,parts_library/gd04_r2_p06_index_pin/model.step,parts_library/gd04_r2_p06_index_pin/iso.png,2260,,steel4140,
-GD04-R2,p07_geneva_wheel,7,Geneva wheel,index,1,parts_library/gd04_r2_p07_geneva_wheel/part_base.json,parts_library/gd04_r2_p07_geneva_wheel/model.glb,parts_library/gd04_r2_p07_geneva_wheel/model.step,parts_library/gd04_r2_p07_geneva_wheel/iso.png,5824,,steel4140,
-GD04-R2,p08_upper_collar,8,Upper collar,retention,2,parts_library/gd04_r2_p08_upper_collar/part_base.json,parts_library/gd04_r2_p08_upper_collar/model.glb,parts_library/gd04_r2_p08_upper_collar/model.step,parts_library/gd04_r2_p08_upper_collar/iso.png,2240,,steel4140,
-GD04-R2,p09_hand_crank,9,Hand crank,control,1,parts_library/gd04_r2_p09_hand_crank/part_base.json,parts_library/gd04_r2_p09_hand_crank/model.glb,parts_library/gd04_r2_p09_hand_crank/model.step,parts_library/gd04_r2_p09_hand_crank/iso.png,10152,,al6061,
-GD04-R2,p10_mount_screw,10,Mounting screw,mounting,4,parts_library/gd04_r2_p10_mount_screw/part_base.json,parts_library/gd04_r2_p10_mount_screw/model.glb,parts_library/gd04_r2_p10_mount_screw/model.step,parts_library/gd04_r2_p10_mount_screw/iso.png,2260,,steel4140,
-GD04-R2,p11_input_thrust_washer,11,Input thrust washer,axial support,1,parts_library/gd04_r2_p11_input_thrust_washer/part_base.json,parts_library/gd04_r2_p11_input_thrust_washer/model.glb,parts_library/gd04_r2_p11_input_thrust_washer/model.step,parts_library/gd04_r2_p11_input_thrust_washer/iso.png,2240,,bronze954,
-GD04-R2,p12_output_spacer,12,Output spacer,axial support,1,parts_library/gd04_r2_p12_output_spacer/part_base.json,parts_library/gd04_r2_p12_output_spacer/model.glb,parts_library/gd04_r2_p12_output_spacer/model.step,parts_library/gd04_r2_p12_output_spacer/iso.png,2240,,bronze954,
-GD04-R2,p13_cap_washer,13,Cap washer,retention,2,parts_library/gd04_r2_p13_cap_washer/part_base.json,parts_library/gd04_r2_p13_cap_washer/model.glb,parts_library/gd04_r2_p13_cap_washer/model.step,parts_library/gd04_r2_p13_cap_washer/iso.png,2240,,steel4140,
-GD04-R2,p14_retaining_screw,14,Retaining screw,retention,2,parts_library/gd04_r2_p14_retaining_screw/part_base.json,parts_library/gd04_r2_p14_retaining_screw/model.glb,parts_library/gd04_r2_p14_retaining_screw/model.step,parts_library/gd04_r2_p14_retaining_screw/iso.png,2260,,steel4140,
-GD04-R3,p01_base_plate,1,Base plate,frame,1,,,,,,,al6061,
-GD04-R3,p02_flanged_bushing,2,Flanged bushing,journal,2,,,,,,,bronze954,
-GD04-R3,p03_input_shaft,3,Input shaft,drive,1,,,,,,,steel4140,
-GD04-R3,p04_output_shaft,4,Output shaft,index,1,,,,,,,steel4140,
-GD04-R3,p05_drive_crank,5,Drive crank,drive,1,,,,,,,steel4140,
-GD04-R3,p06_index_pin,6,Index pin,drive,1,,,,,,,steel4140,
-GD04-R3,p07_geneva_wheel,7,Geneva wheel,index,1,,,,,,,steel4140,
-GD04-R3,p08_upper_collar,8,Upper collar,retention,2,,,,,,,steel4140,
-GD04-R3,p09_hand_crank,9,Hand crank,control,1,,,,,,,al6061,
-GD04-R3,p10_mount_screw,10,Mounting screw,mounting,4,,,,,,,steel4140,
-GD04-R3,p11_input_thrust_washer,11,Input thrust washer,axial support,1,,,,,,,bronze954,
-GD04-R3,p12_output_spacer,12,Output spacer,axial support,1,,,,,,,bronze954,
-GD04-R3,p13_cap_washer,13,Cap washer,retention,2,,,,,,,steel4140,
-GD04-R3,p14_retaining_screw,14,Retaining screw,retention,2,,,,,,,steel4140,
-SC50,p01_bearing_frame,1,Bearing frame,support,1,parts_library/sc50_p01_bearing_frame/part_base.json,parts_library/sc50_p01_bearing_frame/model.glb,parts_library/sc50_p01_bearing_frame/model.step,parts_library/sc50_p01_bearing_frame/iso.png,16316,,al6061,
-SC50,p02_support_column,2,Support column,support,4,parts_library/sc50_p02_support_column/part_base.json,parts_library/sc50_p02_support_column/model.glb,parts_library/sc50_p02_support_column/model.step,parts_library/sc50_p02_support_column/iso.png,3356,,steel4140,
-SC50,p03_finned_cylinder,3,Finned cylinder,guide,1,parts_library/sc50_p03_finned_cylinder/part_base.json,parts_library/sc50_p03_finned_cylinder/model.glb,parts_library/sc50_p03_finned_cylinder/model.step,parts_library/sc50_p03_finned_cylinder/iso.png,27644,,al6061,
-SC50,p04_main_bushing,4,Main bushing,bearing,1,parts_library/sc50_p04_main_bushing/part_base.json,parts_library/sc50_p04_main_bushing/model.glb,parts_library/sc50_p04_main_bushing/model.step,parts_library/sc50_p04_main_bushing/iso.png,4320,,bronze954,
-SC50,p05_crankshaft,5,Crankshaft,rotor,1,parts_library/sc50_p05_crankshaft/part_base.json,parts_library/sc50_p05_crankshaft/model.glb,parts_library/sc50_p05_crankshaft/model.step,parts_library/sc50_p05_crankshaft/iso.png,9102,,steel4140,
-SC50,p06_flywheel,6,Flywheel,rotor,1,parts_library/sc50_p06_flywheel/part_base.json,parts_library/sc50_p06_flywheel/model.glb,parts_library/sc50_p06_flywheel/model.step,parts_library/sc50_p06_flywheel/iso.png,15624,,steel4140,
-SC50,p07_connecting_rod,7,Connecting rod,link,1,parts_library/sc50_p07_connecting_rod/part_base.json,parts_library/sc50_p07_connecting_rod/model.glb,parts_library/sc50_p07_connecting_rod/model.step,parts_library/sc50_p07_connecting_rod/iso.png,6132,,steel4140,
-SC50,p08_crankpin,8,Crankpin,joint,1,parts_library/sc50_p08_crankpin/part_base.json,parts_library/sc50_p08_crankpin/model.glb,parts_library/sc50_p08_crankpin/model.step,parts_library/sc50_p08_crankpin/iso.png,3380,,steel4140,
-SC50,p09_big_end_bush,9,Big-end bush,bearing,1,parts_library/sc50_p09_big_end_bush/part_base.json,parts_library/sc50_p09_big_end_bush/model.glb,parts_library/sc50_p09_big_end_bush/model.step,parts_library/sc50_p09_big_end_bush/iso.png,2240,,bronze954,
-SC50,p10_small_end_bush,10,Small-end bush,bearing,1,parts_library/sc50_p10_small_end_bush/part_base.json,parts_library/sc50_p10_small_end_bush/model.glb,parts_library/sc50_p10_small_end_bush/model.step,parts_library/sc50_p10_small_end_bush/iso.png,2240,,bronze954,
-SC50,p11_piston,11,Piston,slider,1,parts_library/sc50_p11_piston/part_base.json,parts_library/sc50_p11_piston/model.glb,parts_library/sc50_p11_piston/model.step,parts_library/sc50_p11_piston/iso.png,16952,,al6061,
-SC50,p12_wrist_pin,12,Wrist pin,joint,1,parts_library/sc50_p12_wrist_pin/part_base.json,parts_library/sc50_p12_wrist_pin/model.glb,parts_library/sc50_p12_wrist_pin/model.step,parts_library/sc50_p12_wrist_pin/iso.png,2240,,steel4140,
-SC50,p13_pin_clip,13,Pin clip,retention,2,parts_library/sc50_p13_pin_clip/part_base.json,parts_library/sc50_p13_pin_clip/model.glb,parts_library/sc50_p13_pin_clip/model.step,parts_library/sc50_p13_pin_clip/iso.png,2120,,steel4140,
-SC50,p14_upper_ring,14,Upper ring,slider,1,parts_library/sc50_p14_upper_ring/part_base.json,parts_library/sc50_p14_upper_ring/model.glb,parts_library/sc50_p14_upper_ring/model.step,parts_library/sc50_p14_upper_ring/iso.png,2264,,steel4140,
-SC50,p15_lower_ring,15,Lower ring,slider,1,parts_library/sc50_p15_lower_ring/part_base.json,parts_library/sc50_p15_lower_ring/model.glb,parts_library/sc50_p15_lower_ring/model.step,parts_library/sc50_p15_lower_ring/iso.png,2268,,steel4140,
-SC50,p16_column_screw,16,Column screw,fastener,8,parts_library/sc50_p16_column_screw/part_base.json,parts_library/sc50_p16_column_screw/model.glb,parts_library/sc50_p16_column_screw/model.step,parts_library/sc50_p16_column_screw/iso.png,2260,,steel4140,
-SC50,p17_flywheel_retainer,17,Flywheel retainer,fastener,1,parts_library/sc50_p17_flywheel_retainer/part_base.json,parts_library/sc50_p17_flywheel_retainer/model.glb,parts_library/sc50_p17_flywheel_retainer/model.step,parts_library/sc50_p17_flywheel_retainer/iso.png,3380,,steel4140,
-TC60,p01_clevis_base,1,Clevis base,ground,1,parts_library/tc60_p01_clevis_base/part_base.json,parts_library/tc60_p01_clevis_base/model.glb,parts_library/tc60_p01_clevis_base/model.step,parts_library/tc60_p01_clevis_base/iso.png,15212,,steel4140,
-TC60,p02_pivot_bush,2,Pivot bush,bearing,2,parts_library/tc60_p02_pivot_bush/part_base.json,parts_library/tc60_p02_pivot_bush/model.glb,parts_library/tc60_p02_pivot_bush/model.step,parts_library/tc60_p02_pivot_bush/iso.png,2520,,bronze954,
-TC60,p03_pivot_spacer,3,Pivot spacer,location,4,parts_library/tc60_p03_pivot_spacer/part_base.json,parts_library/tc60_p03_pivot_spacer/model.glb,parts_library/tc60_p03_pivot_spacer/model.step,parts_library/tc60_p03_pivot_spacer/iso.png,2520,,steel4140,
-TC60,p04_handle_lever,4,Handle lever,input,1,parts_library/tc60_p04_handle_lever/part_base.json,parts_library/tc60_p04_handle_lever/model.glb,parts_library/tc60_p04_handle_lever/model.step,parts_library/tc60_p04_handle_lever/iso.png,3516,,steel4140,
-TC60,p05_handle_grip,5,Handle grip,interface,1,parts_library/tc60_p05_handle_grip/part_base.json,parts_library/tc60_p05_handle_grip/model.glb,parts_library/tc60_p05_handle_grip/model.step,parts_library/tc60_p05_handle_grip/iso.png,31404,,tpu85,
-TC60,p06_clamp_arm,6,Clamp arm,output,1,parts_library/tc60_p06_clamp_arm/part_base.json,parts_library/tc60_p06_clamp_arm/model.glb,parts_library/tc60_p06_clamp_arm/model.step,parts_library/tc60_p06_clamp_arm/iso.png,6000,,steel4140,
-TC60,p07_toggle_link,7,Toggle link,coupler,2,parts_library/tc60_p07_toggle_link/part_base.json,parts_library/tc60_p07_toggle_link/model.glb,parts_library/tc60_p07_toggle_link/model.step,parts_library/tc60_p07_toggle_link/iso.png,3796,,steel4140,
-TC60,p08_anchor_pin,8,Anchor pin,joint,2,parts_library/tc60_p08_anchor_pin/part_base.json,parts_library/tc60_p08_anchor_pin/model.glb,parts_library/tc60_p08_anchor_pin/model.step,parts_library/tc60_p08_anchor_pin/iso.png,3776,,steel4140,
-TC60,p09_knee_pin,9,Knee pin,joint,2,parts_library/tc60_p09_knee_pin/part_base.json,parts_library/tc60_p09_knee_pin/model.glb,parts_library/tc60_p09_knee_pin/model.step,parts_library/tc60_p09_knee_pin/iso.png,3776,,steel4140,
-TC60,p10_pin_retainer,10,Pin retainer,fastener,4,parts_library/tc60_p10_pin_retainer/part_base.json,parts_library/tc60_p10_pin_retainer/model.glb,parts_library/tc60_p10_pin_retainer/model.step,parts_library/tc60_p10_pin_retainer/iso.png,2540,,steel4140,
-TC60,p11_link_bush,11,Link bush,bearing,2,parts_library/tc60_p11_link_bush/part_base.json,parts_library/tc60_p11_link_bush/model.glb,parts_library/tc60_p11_link_bush/model.step,parts_library/tc60_p11_link_bush/iso.png,2520,,bronze954,
-TC60,p12_pressure_spindle,12,Pressure spindle,adjustment,1,parts_library/tc60_p12_pressure_spindle/part_base.json,parts_library/tc60_p12_pressure_spindle/model.glb,parts_library/tc60_p12_pressure_spindle/model.step,parts_library/tc60_p12_pressure_spindle/iso.png,2540,,steel4140,
-TC60,p13_contact_pad,13,Contact pad,interface,1,parts_library/tc60_p13_contact_pad/part_base.json,parts_library/tc60_p13_contact_pad/model.glb,parts_library/tc60_p13_contact_pad/model.step,parts_library/tc60_p13_contact_pad/iso.png,20560,,tpu85,
-TC60,p14_adjuster_nut,14,Adjuster nut,fastener,2,parts_library/tc60_p14_adjuster_nut/part_base.json,parts_library/tc60_p14_adjuster_nut/model.glb,parts_library/tc60_p14_adjuster_nut/model.step,parts_library/tc60_p14_adjuster_nut/iso.png,1284,,steel4140,
-TC60,p15_spindle_washer,15,Spindle washer,location,2,parts_library/tc60_p15_spindle_washer/part_base.json,parts_library/tc60_p15_spindle_washer/model.glb,parts_library/tc60_p15_spindle_washer/model.step,parts_library/tc60_p15_spindle_washer/iso.png,2520,,steel4140,
-TC60,p16_stop_pin,16,Stop pin,ground,1,parts_library/tc60_p16_stop_pin/part_base.json,parts_library/tc60_p16_stop_pin/model.glb,parts_library/tc60_p16_stop_pin/model.step,parts_library/tc60_p16_stop_pin/iso.png,2516,,steel4140,
-TC60,p17_stop_sleeve,17,Stop sleeve,ground,1,parts_library/tc60_p17_stop_sleeve/part_base.json,parts_library/tc60_p17_stop_sleeve/model.glb,parts_library/tc60_p17_stop_sleeve/model.step,parts_library/tc60_p17_stop_sleeve/iso.png,2520,,bronze954,
-HD48,p01_frame,1,Bearing frame,,1,,,,,,,,aluminium
-HD48,p02_palm_handle,2,Palm handle,,1,,,,,,,,wood
-HD48,p03_ferrule,3,Ferrule,,1,,,,,,,,brass
-HD48,p04_side_handle,4,Side handle,,1,,,,,,,,wood
-HD48,p05_wheel_axle,5,Wheel axle,,1,,,,,,,,steel
-HD48,p06_wheel_bush,6,Wheel bush,,1,,,,,,,,bronze
-HD48,p07_bevel_wheel,7,Bevel wheel,,1,,,,,,,,steel
-HD48,p08_crank_arm,8,Crank arm,,1,,,,,,,,steel
-HD48,p09_axle_cap,9,Axle cap,,1,,,,,,,,steel
-HD48,p10_crank_stud,10,Crank stud,,1,,,,,,,,steel
-HD48,p11_crank_grip,11,Revolving grip,,1,,,,,,,,wood
-HD48,p12_spindle,12,Spindle,,1,,,,,,,,steel
-HD48,p13_spindle_bush,13,Spindle bush,,2,,,,,,,,bronze
-HD48,p14_pinion,14,Bevel pinion,,1,,,,,,,,steel
-HD48,p15_spindle_cap,15,Spindle cap,,1,,,,,,,,steel
-HD48,p16_chuck_body,16,Chuck body,,1,,,,,,,,steel
-HD48,p17_split_collet,17,Split collet,,1,,,,,,,,steel
-HD48,p18_chuck_sleeve,18,Chuck sleeve,,1,,,,,,,,steel
-HD48,p19_twist_bit,19,Twist bit,,1,,,,,,,,hss
-RW24,p01_housing,1,Housing and lever,frame,1,,,,,,,steel,
-RW24,p02_inspection_cover,2,Inspection cover,frame,1,,,,,,,steel,
-RW24,p03_journal_bush,3,Journal bush,bearing,2,,,,,,,bronze,
-RW24,p04_thrust_washer,4,Thrust washer,bearing,2,,,,,,,bronze,
-RW24,p05_ratchet_wheel,5,Ratchet wheel,transmission,1,,,,,,,steel,
-RW24,p06_sliding_pawl,6,Sliding pawl,transmission,1,,,,,,,steel,
-RW24,p07_return_spring,7,Return spring,bias,1,,,,,,,wire,
-RW24,p08_spring_seat,8,Spring seat,bias,1,,,,,,,steel,
-RW24,p09_drive_insert,9,Square drive insert,output,1,,,,,,,steel,
-RW24,p10_detent_ball,10,Detent ball,retention,2,,,,,,,steel,
-RW24,p11_detent_pad,11,Detent pad,retention,2,,,,,,,steel,
-RW24,p12_detent_spring,12,Detent spring,retention,2,,,,,,,wire,
-RW24,p13_cover_screw,13,Cover screw,fastener,6,,,,,,,steel,
+machine,part_ref,part_number,name,category,quantity,metadata,glb,step,image,triangles,material_candidate,material_ref,material,component,instances,material_id,finish,folder
+BV100,p01_fixed_body,1,Fixed body,frame,1,parts_library/bv100_p01_fixed_body/part_base.json,parts_library/bv100_p01_fixed_body/model.glb,parts_library/bv100_p01_fixed_body/model.step,parts_library/bv100_p01_fixed_body/iso.png,10128,,,,,,,,
+BV100,p02_nut_anchor_bolt,2,Nut anchor bolt,fastener,1,parts_library/bv100_p02_nut_anchor_bolt/part_base.json,parts_library/bv100_p02_nut_anchor_bolt/model.glb,parts_library/bv100_p02_nut_anchor_bolt/model.step,parts_library/bv100_p02_nut_anchor_bolt/iso.png,1220,,,,,,,,
+BV100,p03_split_washer,3,Split washer,washer,1,parts_library/bv100_p03_split_washer/part_base.json,parts_library/bv100_p03_split_washer/model.glb,parts_library/bv100_p03_split_washer/model.step,parts_library/bv100_p03_split_washer/iso.png,2328,,,,,,,,
+BV100,p04_spindle_nut,4,Spindle nut,drive,1,parts_library/bv100_p04_spindle_nut/part_base.json,parts_library/bv100_p04_spindle_nut/model.glb,parts_library/bv100_p04_spindle_nut/model.step,parts_library/bv100_p04_spindle_nut/iso.png,43056,,,,,,,,
+BV100,p05_jaw_screw,5,Jaw plate screw,fastener,4,parts_library/bv100_p05_jaw_screw/part_base.json,parts_library/bv100_p05_jaw_screw/model.glb,parts_library/bv100_p05_jaw_screw/model.step,parts_library/bv100_p05_jaw_screw/iso.png,2420,,,,,,,,
+BV100,p06_serrated_jaw_plate,6,Serrated jaw plate,workholding,2,parts_library/bv100_p06_serrated_jaw_plate/part_base.json,parts_library/bv100_p06_serrated_jaw_plate/model.glb,parts_library/bv100_p06_serrated_jaw_plate/model.step,parts_library/bv100_p06_serrated_jaw_plate/iso.png,5432,,,,,,,,
+BV100,p07_swivel_lock_nut,7,Swivel lock nut,locking,2,parts_library/bv100_p07_swivel_lock_nut/part_base.json,parts_library/bv100_p07_swivel_lock_nut/model.glb,parts_library/bv100_p07_swivel_lock_nut/model.step,parts_library/bv100_p07_swivel_lock_nut/iso.png,4266,,,,,,,,
+BV100,p08_swivel_base,8,Swivel base,frame,1,parts_library/bv100_p08_swivel_base/part_base.json,parts_library/bv100_p08_swivel_base/model.glb,parts_library/bv100_p08_swivel_base/model.step,parts_library/bv100_p08_swivel_base/iso.png,15068,,,,,,,,
+BV100,p09_square_head_bolt,9,Square-head bolt,fastener,2,parts_library/bv100_p09_square_head_bolt/part_base.json,parts_library/bv100_p09_square_head_bolt/model.glb,parts_library/bv100_p09_square_head_bolt/model.step,parts_library/bv100_p09_square_head_bolt/iso.png,1212,,,,,,,,
+BV100,p10_lock_bar,10,Lock bar,handle,2,parts_library/bv100_p10_lock_bar/part_base.json,parts_library/bv100_p10_lock_bar/model.glb,parts_library/bv100_p10_lock_bar/model.step,parts_library/bv100_p10_lock_bar/iso.png,3596,,,,,,,,
+BV100,p11_moving_jaw_and_slide,11,Moving jaw and slide,slider,1,parts_library/bv100_p11_moving_jaw_and_slide/part_base.json,parts_library/bv100_p11_moving_jaw_and_slide/model.glb,parts_library/bv100_p11_moving_jaw_and_slide/model.step,parts_library/bv100_p11_moving_jaw_and_slide/iso.png,3676,,,,,,,,
+BV100,p12_retaining_clip,12,Retaining clip,retainer,1,parts_library/bv100_p12_retaining_clip/part_base.json,parts_library/bv100_p12_retaining_clip/model.glb,parts_library/bv100_p12_retaining_clip/model.step,parts_library/bv100_p12_retaining_clip/iso.png,2196,,,,,,,,
+BV100,p13_spring_seat,13,Spring seat washer,washer,1,parts_library/bv100_p13_spring_seat/part_base.json,parts_library/bv100_p13_spring_seat/model.glb,parts_library/bv100_p13_spring_seat/model.step,parts_library/bv100_p13_spring_seat/iso.png,2400,,,,,,,,
+BV100,p14_compression_spring,14,Compression spring,compliant element,1,parts_library/bv100_p14_compression_spring/part_base.json,parts_library/bv100_p14_compression_spring/model.glb,parts_library/bv100_p14_compression_spring/model.step,parts_library/bv100_p14_compression_spring/iso.png,269024,,,,,,,,
+BV100,p15_lead_screw,15,Lead screw and hub,drive,1,parts_library/bv100_p15_lead_screw/part_base.json,parts_library/bv100_p15_lead_screw/model.glb,parts_library/bv100_p15_lead_screw/model.step,parts_library/bv100_p15_lead_screw/iso.png,234092,,,,,,,,
+BV100,p16_operating_handle,16,Operating handle,handle,1,parts_library/bv100_p16_operating_handle/part_base.json,parts_library/bv100_p16_operating_handle/model.glb,parts_library/bv100_p16_operating_handle/model.step,parts_library/bv100_p16_operating_handle/iso.png,3596,,,,,,,,
+EGP20,p01_port_housing,1,Port housing,,1,parts_library/egp20_p01_port_housing/part_base.json,parts_library/egp20_p01_port_housing/model.glb,parts_library/egp20_p01_port_housing/model.step,parts_library/egp20_p01_port_housing/iso.png,26898,aluminium_alloy,,,,,,,
+EGP20,p02_front_flange,2,Front mounting flange,,1,parts_library/egp20_p02_front_flange/part_base.json,parts_library/egp20_p02_front_flange/model.glb,parts_library/egp20_p02_front_flange/model.step,parts_library/egp20_p02_front_flange/iso.png,19112,cast_iron,,,,,,,
+EGP20,p03_rear_cover,3,Rear cover,,1,parts_library/egp20_p03_rear_cover/part_base.json,parts_library/egp20_p03_rear_cover/model.glb,parts_library/egp20_p03_rear_cover/model.step,parts_library/egp20_p03_rear_cover/iso.png,12332,cast_iron,,,,,,,
+EGP20,p04_drive_rotor,4,Drive rotor,,1,parts_library/egp20_p04_drive_rotor/part_base.json,parts_library/egp20_p04_drive_rotor/model.glb,parts_library/egp20_p04_drive_rotor/model.step,parts_library/egp20_p04_drive_rotor/iso.png,68436,case_steel,,,,,,,
+EGP20,p05_idler_rotor,5,Idler rotor,,1,parts_library/egp20_p05_idler_rotor/part_base.json,parts_library/egp20_p05_idler_rotor/model.glb,parts_library/egp20_p05_idler_rotor/model.step,parts_library/egp20_p05_idler_rotor/iso.png,69532,case_steel,,,,,,,
+EGP20,p06_wear_plate,6,Wear plate,,2,parts_library/egp20_p06_wear_plate/part_base.json,parts_library/egp20_p06_wear_plate/model.glb,parts_library/egp20_p06_wear_plate/model.step,parts_library/egp20_p06_wear_plate/iso.png,4612,bronze,,,,,,,
+EGP20,p07_journal_bushing,7,Journal bushing,,4,parts_library/egp20_p07_journal_bushing/part_base.json,parts_library/egp20_p07_journal_bushing/model.glb,parts_library/egp20_p07_journal_bushing/model.step,parts_library/egp20_p07_journal_bushing/iso.png,2240,bronze,,,,,,,
+EGP20,p08_face_seal,8,Face seal,,2,parts_library/egp20_p08_face_seal/part_base.json,parts_library/egp20_p08_face_seal/model.glb,parts_library/egp20_p08_face_seal/model.step,parts_library/egp20_p08_face_seal/iso.png,2272,nbr,,,,,,,
+EGP20,p09_shaft_seal,9,Drive shaft seal,,1,parts_library/egp20_p09_shaft_seal/part_base.json,parts_library/egp20_p09_shaft_seal/model.glb,parts_library/egp20_p09_shaft_seal/model.step,parts_library/egp20_p09_shaft_seal/iso.png,4480,nbr,,,,,,,
+EGP20,p10_cover_screw,10,Cover screw,,6,parts_library/egp20_p10_cover_screw/part_base.json,parts_library/egp20_p10_cover_screw/model.glb,parts_library/egp20_p10_cover_screw/model.step,parts_library/egp20_p10_cover_screw/iso.png,2260,steel,,,,,,,
+EGP20,p11_locating_pin,11,Locating pin,,2,parts_library/egp20_p11_locating_pin/part_base.json,parts_library/egp20_p11_locating_pin/model.glb,parts_library/egp20_p11_locating_pin/model.step,parts_library/egp20_p11_locating_pin/iso.png,1116,steel,,,,,,,
+EGP20,p12_parallel_key,12,Parallel key,,1,parts_library/egp20_p12_parallel_key/part_base.json,parts_library/egp20_p12_parallel_key/model.glb,parts_library/egp20_p12_parallel_key/model.step,parts_library/egp20_p12_parallel_key/iso.png,12,steel,,,,,,,
+GD04-R2,p01_base_plate,1,Base plate,frame,1,parts_library/gd04_r2_p01_base_plate/part_base.json,parts_library/gd04_r2_p01_base_plate/model.glb,parts_library/gd04_r2_p01_base_plate/model.step,parts_library/gd04_r2_p01_base_plate/iso.png,12356,,al6061,,,,,,
+GD04-R2,p02_flanged_bushing,2,Flanged bushing,journal,2,parts_library/gd04_r2_p02_flanged_bushing/part_base.json,parts_library/gd04_r2_p02_flanged_bushing/model.glb,parts_library/gd04_r2_p02_flanged_bushing/model.step,parts_library/gd04_r2_p02_flanged_bushing/iso.png,3360,,bronze954,,,,,,
+GD04-R2,p03_input_shaft,3,Input shaft,drive,1,parts_library/gd04_r2_p03_input_shaft/part_base.json,parts_library/gd04_r2_p03_input_shaft/model.glb,parts_library/gd04_r2_p03_input_shaft/model.step,parts_library/gd04_r2_p03_input_shaft/iso.png,3362,,steel4140,,,,,,
+GD04-R2,p04_output_shaft,4,Output shaft,index,1,parts_library/gd04_r2_p04_output_shaft/part_base.json,parts_library/gd04_r2_p04_output_shaft/model.glb,parts_library/gd04_r2_p04_output_shaft/model.step,parts_library/gd04_r2_p04_output_shaft/iso.png,4320,,steel4140,,,,,,
+GD04-R2,p05_drive_crank,5,Drive crank,drive,1,parts_library/gd04_r2_p05_drive_crank/part_base.json,parts_library/gd04_r2_p05_drive_crank/model.glb,parts_library/gd04_r2_p05_drive_crank/model.step,parts_library/gd04_r2_p05_drive_crank/iso.png,10644,,steel4140,,,,,,
+GD04-R2,p06_index_pin,6,Index pin,drive,1,parts_library/gd04_r2_p06_index_pin/part_base.json,parts_library/gd04_r2_p06_index_pin/model.glb,parts_library/gd04_r2_p06_index_pin/model.step,parts_library/gd04_r2_p06_index_pin/iso.png,2260,,steel4140,,,,,,
+GD04-R2,p07_geneva_wheel,7,Geneva wheel,index,1,parts_library/gd04_r2_p07_geneva_wheel/part_base.json,parts_library/gd04_r2_p07_geneva_wheel/model.glb,parts_library/gd04_r2_p07_geneva_wheel/model.step,parts_library/gd04_r2_p07_geneva_wheel/iso.png,5824,,steel4140,,,,,,
+GD04-R2,p08_upper_collar,8,Upper collar,retention,2,parts_library/gd04_r2_p08_upper_collar/part_base.json,parts_library/gd04_r2_p08_upper_collar/model.glb,parts_library/gd04_r2_p08_upper_collar/model.step,parts_library/gd04_r2_p08_upper_collar/iso.png,2240,,steel4140,,,,,,
+GD04-R2,p09_hand_crank,9,Hand crank,control,1,parts_library/gd04_r2_p09_hand_crank/part_base.json,parts_library/gd04_r2_p09_hand_crank/model.glb,parts_library/gd04_r2_p09_hand_crank/model.step,parts_library/gd04_r2_p09_hand_crank/iso.png,10152,,al6061,,,,,,
+GD04-R2,p10_mount_screw,10,Mounting screw,mounting,4,parts_library/gd04_r2_p10_mount_screw/part_base.json,parts_library/gd04_r2_p10_mount_screw/model.glb,parts_library/gd04_r2_p10_mount_screw/model.step,parts_library/gd04_r2_p10_mount_screw/iso.png,2260,,steel4140,,,,,,
+GD04-R2,p11_input_thrust_washer,11,Input thrust washer,axial support,1,parts_library/gd04_r2_p11_input_thrust_washer/part_base.json,parts_library/gd04_r2_p11_input_thrust_washer/model.glb,parts_library/gd04_r2_p11_input_thrust_washer/model.step,parts_library/gd04_r2_p11_input_thrust_washer/iso.png,2240,,bronze954,,,,,,
+GD04-R2,p12_output_spacer,12,Output spacer,axial support,1,parts_library/gd04_r2_p12_output_spacer/part_base.json,parts_library/gd04_r2_p12_output_spacer/model.glb,parts_library/gd04_r2_p12_output_spacer/model.step,parts_library/gd04_r2_p12_output_spacer/iso.png,2240,,bronze954,,,,,,
+GD04-R2,p13_cap_washer,13,Cap washer,retention,2,parts_library/gd04_r2_p13_cap_washer/part_base.json,parts_library/gd04_r2_p13_cap_washer/model.glb,parts_library/gd04_r2_p13_cap_washer/model.step,parts_library/gd04_r2_p13_cap_washer/iso.png,2240,,steel4140,,,,,,
+GD04-R2,p14_retaining_screw,14,Retaining screw,retention,2,parts_library/gd04_r2_p14_retaining_screw/part_base.json,parts_library/gd04_r2_p14_retaining_screw/model.glb,parts_library/gd04_r2_p14_retaining_screw/model.step,parts_library/gd04_r2_p14_retaining_screw/iso.png,2260,,steel4140,,,,,,
+GD04-R3,p01_base_plate,1,Base plate,frame,1,,,,,,,al6061,,,,,,
+GD04-R3,p02_flanged_bushing,2,Flanged bushing,journal,2,,,,,,,bronze954,,,,,,
+GD04-R3,p03_input_shaft,3,Input shaft,drive,1,,,,,,,steel4140,,,,,,
+GD04-R3,p04_output_shaft,4,Output shaft,index,1,,,,,,,steel4140,,,,,,
+GD04-R3,p05_drive_crank,5,Drive crank,drive,1,,,,,,,steel4140,,,,,,
+GD04-R3,p06_index_pin,6,Index pin,drive,1,,,,,,,steel4140,,,,,,
+GD04-R3,p07_geneva_wheel,7,Geneva wheel,index,1,,,,,,,steel4140,,,,,,
+GD04-R3,p08_upper_collar,8,Upper collar,retention,2,,,,,,,steel4140,,,,,,
+GD04-R3,p09_hand_crank,9,Hand crank,control,1,,,,,,,al6061,,,,,,
+GD04-R3,p10_mount_screw,10,Mounting screw,mounting,4,,,,,,,steel4140,,,,,,
+GD04-R3,p11_input_thrust_washer,11,Input thrust washer,axial support,1,,,,,,,bronze954,,,,,,
+GD04-R3,p12_output_spacer,12,Output spacer,axial support,1,,,,,,,bronze954,,,,,,
+GD04-R3,p13_cap_washer,13,Cap washer,retention,2,,,,,,,steel4140,,,,,,
+GD04-R3,p14_retaining_screw,14,Retaining screw,retention,2,,,,,,,steel4140,,,,,,
+SC50,p01_bearing_frame,1,Bearing frame,support,1,parts_library/sc50_p01_bearing_frame/part_base.json,parts_library/sc50_p01_bearing_frame/model.glb,parts_library/sc50_p01_bearing_frame/model.step,parts_library/sc50_p01_bearing_frame/iso.png,16316,,al6061,,,,,,
+SC50,p02_support_column,2,Support column,support,4,parts_library/sc50_p02_support_column/part_base.json,parts_library/sc50_p02_support_column/model.glb,parts_library/sc50_p02_support_column/model.step,parts_library/sc50_p02_support_column/iso.png,3356,,steel4140,,,,,,
+SC50,p03_finned_cylinder,3,Finned cylinder,guide,1,parts_library/sc50_p03_finned_cylinder/part_base.json,parts_library/sc50_p03_finned_cylinder/model.glb,parts_library/sc50_p03_finned_cylinder/model.step,parts_library/sc50_p03_finned_cylinder/iso.png,27644,,al6061,,,,,,
+SC50,p04_main_bushing,4,Main bushing,bearing,1,parts_library/sc50_p04_main_bushing/part_base.json,parts_library/sc50_p04_main_bushing/model.glb,parts_library/sc50_p04_main_bushing/model.step,parts_library/sc50_p04_main_bushing/iso.png,4320,,bronze954,,,,,,
+SC50,p05_crankshaft,5,Crankshaft,rotor,1,parts_library/sc50_p05_crankshaft/part_base.json,parts_library/sc50_p05_crankshaft/model.glb,parts_library/sc50_p05_crankshaft/model.step,parts_library/sc50_p05_crankshaft/iso.png,9102,,steel4140,,,,,,
+SC50,p06_flywheel,6,Flywheel,rotor,1,parts_library/sc50_p06_flywheel/part_base.json,parts_library/sc50_p06_flywheel/model.glb,parts_library/sc50_p06_flywheel/model.step,parts_library/sc50_p06_flywheel/iso.png,15624,,steel4140,,,,,,
+SC50,p07_connecting_rod,7,Connecting rod,link,1,parts_library/sc50_p07_connecting_rod/part_base.json,parts_library/sc50_p07_connecting_rod/model.glb,parts_library/sc50_p07_connecting_rod/model.step,parts_library/sc50_p07_connecting_rod/iso.png,6132,,steel4140,,,,,,
+SC50,p08_crankpin,8,Crankpin,joint,1,parts_library/sc50_p08_crankpin/part_base.json,parts_library/sc50_p08_crankpin/model.glb,parts_library/sc50_p08_crankpin/model.step,parts_library/sc50_p08_crankpin/iso.png,3380,,steel4140,,,,,,
+SC50,p09_big_end_bush,9,Big-end bush,bearing,1,parts_library/sc50_p09_big_end_bush/part_base.json,parts_library/sc50_p09_big_end_bush/model.glb,parts_library/sc50_p09_big_end_bush/model.step,parts_library/sc50_p09_big_end_bush/iso.png,2240,,bronze954,,,,,,
+SC50,p10_small_end_bush,10,Small-end bush,bearing,1,parts_library/sc50_p10_small_end_bush/part_base.json,parts_library/sc50_p10_small_end_bush/model.glb,parts_library/sc50_p10_small_end_bush/model.step,parts_library/sc50_p10_small_end_bush/iso.png,2240,,bronze954,,,,,,
+SC50,p11_piston,11,Piston,slider,1,parts_library/sc50_p11_piston/part_base.json,parts_library/sc50_p11_piston/model.glb,parts_library/sc50_p11_piston/model.step,parts_library/sc50_p11_piston/iso.png,16952,,al6061,,,,,,
+SC50,p12_wrist_pin,12,Wrist pin,joint,1,parts_library/sc50_p12_wrist_pin/part_base.json,parts_library/sc50_p12_wrist_pin/model.glb,parts_library/sc50_p12_wrist_pin/model.step,parts_library/sc50_p12_wrist_pin/iso.png,2240,,steel4140,,,,,,
+SC50,p13_pin_clip,13,Pin clip,retention,2,parts_library/sc50_p13_pin_clip/part_base.json,parts_library/sc50_p13_pin_clip/model.glb,parts_library/sc50_p13_pin_clip/model.step,parts_library/sc50_p13_pin_clip/iso.png,2120,,steel4140,,,,,,
+SC50,p14_upper_ring,14,Upper ring,slider,1,parts_library/sc50_p14_upper_ring/part_base.json,parts_library/sc50_p14_upper_ring/model.glb,parts_library/sc50_p14_upper_ring/model.step,parts_library/sc50_p14_upper_ring/iso.png,2264,,steel4140,,,,,,
+SC50,p15_lower_ring,15,Lower ring,slider,1,parts_library/sc50_p15_lower_ring/part_base.json,parts_library/sc50_p15_lower_ring/model.glb,parts_library/sc50_p15_lower_ring/model.step,parts_library/sc50_p15_lower_ring/iso.png,2268,,steel4140,,,,,,
+SC50,p16_column_screw,16,Column screw,fastener,8,parts_library/sc50_p16_column_screw/part_base.json,parts_library/sc50_p16_column_screw/model.glb,parts_library/sc50_p16_column_screw/model.step,parts_library/sc50_p16_column_screw/iso.png,2260,,steel4140,,,,,,
+SC50,p17_flywheel_retainer,17,Flywheel retainer,fastener,1,parts_library/sc50_p17_flywheel_retainer/part_base.json,parts_library/sc50_p17_flywheel_retainer/model.glb,parts_library/sc50_p17_flywheel_retainer/model.step,parts_library/sc50_p17_flywheel_retainer/iso.png,3380,,steel4140,,,,,,
+TC60,p01_clevis_base,1,Clevis base,ground,1,parts_library/tc60_p01_clevis_base/part_base.json,parts_library/tc60_p01_clevis_base/model.glb,parts_library/tc60_p01_clevis_base/model.step,parts_library/tc60_p01_clevis_base/iso.png,15212,,steel4140,,,,,,
+TC60,p02_pivot_bush,2,Pivot bush,bearing,2,parts_library/tc60_p02_pivot_bush/part_base.json,parts_library/tc60_p02_pivot_bush/model.glb,parts_library/tc60_p02_pivot_bush/model.step,parts_library/tc60_p02_pivot_bush/iso.png,2520,,bronze954,,,,,,
+TC60,p03_pivot_spacer,3,Pivot spacer,location,4,parts_library/tc60_p03_pivot_spacer/part_base.json,parts_library/tc60_p03_pivot_spacer/model.glb,parts_library/tc60_p03_pivot_spacer/model.step,parts_library/tc60_p03_pivot_spacer/iso.png,2520,,steel4140,,,,,,
+TC60,p04_handle_lever,4,Handle lever,input,1,parts_library/tc60_p04_handle_lever/part_base.json,parts_library/tc60_p04_handle_lever/model.glb,parts_library/tc60_p04_handle_lever/model.step,parts_library/tc60_p04_handle_lever/iso.png,3516,,steel4140,,,,,,
+TC60,p05_handle_grip,5,Handle grip,interface,1,parts_library/tc60_p05_handle_grip/part_base.json,parts_library/tc60_p05_handle_grip/model.glb,parts_library/tc60_p05_handle_grip/model.step,parts_library/tc60_p05_handle_grip/iso.png,31404,,tpu85,,,,,,
+TC60,p06_clamp_arm,6,Clamp arm,output,1,parts_library/tc60_p06_clamp_arm/part_base.json,parts_library/tc60_p06_clamp_arm/model.glb,parts_library/tc60_p06_clamp_arm/model.step,parts_library/tc60_p06_clamp_arm/iso.png,6000,,steel4140,,,,,,
+TC60,p07_toggle_link,7,Toggle link,coupler,2,parts_library/tc60_p07_toggle_link/part_base.json,parts_library/tc60_p07_toggle_link/model.glb,parts_library/tc60_p07_toggle_link/model.step,parts_library/tc60_p07_toggle_link/iso.png,3796,,steel4140,,,,,,
+TC60,p08_anchor_pin,8,Anchor pin,joint,2,parts_library/tc60_p08_anchor_pin/part_base.json,parts_library/tc60_p08_anchor_pin/model.glb,parts_library/tc60_p08_anchor_pin/model.step,parts_library/tc60_p08_anchor_pin/iso.png,3776,,steel4140,,,,,,
+TC60,p09_knee_pin,9,Knee pin,joint,2,parts_library/tc60_p09_knee_pin/part_base.json,parts_library/tc60_p09_knee_pin/model.glb,parts_library/tc60_p09_knee_pin/model.step,parts_library/tc60_p09_knee_pin/iso.png,3776,,steel4140,,,,,,
+TC60,p10_pin_retainer,10,Pin retainer,fastener,4,parts_library/tc60_p10_pin_retainer/part_base.json,parts_library/tc60_p10_pin_retainer/model.glb,parts_library/tc60_p10_pin_retainer/model.step,parts_library/tc60_p10_pin_retainer/iso.png,2540,,steel4140,,,,,,
+TC60,p11_link_bush,11,Link bush,bearing,2,parts_library/tc60_p11_link_bush/part_base.json,parts_library/tc60_p11_link_bush/model.glb,parts_library/tc60_p11_link_bush/model.step,parts_library/tc60_p11_link_bush/iso.png,2520,,bronze954,,,,,,
+TC60,p12_pressure_spindle,12,Pressure spindle,adjustment,1,parts_library/tc60_p12_pressure_spindle/part_base.json,parts_library/tc60_p12_pressure_spindle/model.glb,parts_library/tc60_p12_pressure_spindle/model.step,parts_library/tc60_p12_pressure_spindle/iso.png,2540,,steel4140,,,,,,
+TC60,p13_contact_pad,13,Contact pad,interface,1,parts_library/tc60_p13_contact_pad/part_base.json,parts_library/tc60_p13_contact_pad/model.glb,parts_library/tc60_p13_contact_pad/model.step,parts_library/tc60_p13_contact_pad/iso.png,20560,,tpu85,,,,,,
+TC60,p14_adjuster_nut,14,Adjuster nut,fastener,2,parts_library/tc60_p14_adjuster_nut/part_base.json,parts_library/tc60_p14_adjuster_nut/model.glb,parts_library/tc60_p14_adjuster_nut/model.step,parts_library/tc60_p14_adjuster_nut/iso.png,1284,,steel4140,,,,,,
+TC60,p15_spindle_washer,15,Spindle washer,location,2,parts_library/tc60_p15_spindle_washer/part_base.json,parts_library/tc60_p15_spindle_washer/model.glb,parts_library/tc60_p15_spindle_washer/model.step,parts_library/tc60_p15_spindle_washer/iso.png,2520,,steel4140,,,,,,
+TC60,p16_stop_pin,16,Stop pin,ground,1,parts_library/tc60_p16_stop_pin/part_base.json,parts_library/tc60_p16_stop_pin/model.glb,parts_library/tc60_p16_stop_pin/model.step,parts_library/tc60_p16_stop_pin/iso.png,2516,,steel4140,,,,,,
+TC60,p17_stop_sleeve,17,Stop sleeve,ground,1,parts_library/tc60_p17_stop_sleeve/part_base.json,parts_library/tc60_p17_stop_sleeve/model.glb,parts_library/tc60_p17_stop_sleeve/model.step,parts_library/tc60_p17_stop_sleeve/iso.png,2520,,bronze954,,,,,,
+HD48,p01_frame,1,Bearing frame,,1,,,,,,,,aluminium,,,,,
+HD48,p02_palm_handle,2,Palm handle,,1,,,,,,,,wood,,,,,
+HD48,p03_ferrule,3,Ferrule,,1,,,,,,,,brass,,,,,
+HD48,p04_side_handle,4,Side handle,,1,,,,,,,,wood,,,,,
+HD48,p05_wheel_axle,5,Wheel axle,,1,,,,,,,,steel,,,,,
+HD48,p06_wheel_bush,6,Wheel bush,,1,,,,,,,,bronze,,,,,
+HD48,p07_bevel_wheel,7,Bevel wheel,,1,,,,,,,,steel,,,,,
+HD48,p08_crank_arm,8,Crank arm,,1,,,,,,,,steel,,,,,
+HD48,p09_axle_cap,9,Axle cap,,1,,,,,,,,steel,,,,,
+HD48,p10_crank_stud,10,Crank stud,,1,,,,,,,,steel,,,,,
+HD48,p11_crank_grip,11,Revolving grip,,1,,,,,,,,wood,,,,,
+HD48,p12_spindle,12,Spindle,,1,,,,,,,,steel,,,,,
+HD48,p13_spindle_bush,13,Spindle bush,,2,,,,,,,,bronze,,,,,
+HD48,p14_pinion,14,Bevel pinion,,1,,,,,,,,steel,,,,,
+HD48,p15_spindle_cap,15,Spindle cap,,1,,,,,,,,steel,,,,,
+HD48,p16_chuck_body,16,Chuck body,,1,,,,,,,,steel,,,,,
+HD48,p17_split_collet,17,Split collet,,1,,,,,,,,steel,,,,,
+HD48,p18_chuck_sleeve,18,Chuck sleeve,,1,,,,,,,,steel,,,,,
+HD48,p19_twist_bit,19,Twist bit,,1,,,,,,,,hss,,,,,
+RW24,p01_housing,1,Housing and lever,frame,1,,,,,,,steel,,,,,,
+RW24,p02_inspection_cover,2,Inspection cover,frame,1,,,,,,,steel,,,,,,
+RW24,p03_journal_bush,3,Journal bush,bearing,2,,,,,,,bronze,,,,,,
+RW24,p04_thrust_washer,4,Thrust washer,bearing,2,,,,,,,bronze,,,,,,
+RW24,p05_ratchet_wheel,5,Ratchet wheel,transmission,1,,,,,,,steel,,,,,,
+RW24,p06_sliding_pawl,6,Sliding pawl,transmission,1,,,,,,,steel,,,,,,
+RW24,p07_return_spring,7,Return spring,bias,1,,,,,,,wire,,,,,,
+RW24,p08_spring_seat,8,Spring seat,bias,1,,,,,,,steel,,,,,,
+RW24,p09_drive_insert,9,Square drive insert,output,1,,,,,,,steel,,,,,,
+RW24,p10_detent_ball,10,Detent ball,retention,2,,,,,,,steel,,,,,,
+RW24,p11_detent_pad,11,Detent pad,retention,2,,,,,,,steel,,,,,,
+RW24,p12_detent_spring,12,Detent spring,retention,2,,,,,,,wire,,,,,,
+RW24,p13_cover_screw,13,Cover screw,fastener,6,,,,,,,steel,,,,,,
+HT02,axe__haft,,,,,,,,,,,,,haft,1,wood,wood,parts_library/ht02_axe__haft
+HT02,axe__head,,,,,,,,,,,,,head,1,forged,black,parts_library/ht02_axe__head
+HT02,ball_peen__haft,,,,,,,,,,,,,haft,1,wood,wood,parts_library/ht02_ball_peen__haft
+HT02,ball_peen__head,,,,,,,,,,,,,head,1,forged,black,parts_library/ht02_ball_peen__head
+HT02,bench__ferrule,,,,,,,,,,,,,ferrule,9,brass,brass,parts_library/ht02_bench__ferrule
+HT02,bench__handle,,,,,,,,,,,,,handle,9,wood,wood,parts_library/ht02_bench__handle
+HT02,bench__tang_and_blade,,,,,,,,,,,,,tang_and_blade,1,alloy,steel,parts_library/ht02_bench__tang_and_blade
+HT02,between__needle,,,,,,,,,,,,,needle,1,stainless,bright,parts_library/ht02_between__needle
+HT02,box_nail__driven_shank,,,,,,,,,,,,,driven_shank,1,wire,wire,parts_library/ht02_box_nail__driven_shank
+HT02,brad__driven_shank,,,,,,,,,,,,,driven_shank,1,wire,wire,parts_library/ht02_brad__driven_shank
+HT02,brick__struck_body,,,,,,,,,,,,,struck_body,1,forged,black,parts_library/ht02_brick__struck_body
+HT02,cape__struck_body,,,,,,,,,,,,,struck_body,1,forged,black,parts_library/ht02_cape__struck_body
+HT02,carriage__threaded_body,,,,,,,,,,,,,threaded_body,1,alloy,steel,parts_library/ht02_carriage__threaded_body
+HT02,chenille__needle,,,,,,,,,,,,,needle,1,stainless,bright,parts_library/ht02_chenille__needle
+HT02,chipboard__threaded_body,,,,,,,,,,,,,threaded_body,1,alloy,steel,parts_library/ht02_chipboard__threaded_body
+HT02,claw__haft,,,,,,,,,,,,,haft,1,wood,wood,parts_library/ht02_claw__haft
+HT02,claw__head,,,,,,,,,,,,,head,1,forged,black,parts_library/ht02_claw__head
+HT02,club__haft,,,,,,,,,,,,,haft,1,wood,wood,parts_library/ht02_club__haft
+HT02,club__head,,,,,,,,,,,,,head,1,forged,black,parts_library/ht02_club__head
+HT02,cold__struck_body,,,,,,,,,,,,,struck_body,1,forged,black,parts_library/ht02_cold__struck_body
+HT02,combination_pliers__lower_arm,,,,,,,,,,,,,lower_arm,1,alloy,steel,parts_library/ht02_combination_pliers__lower_arm
+HT02,combination_pliers__lower_grip,,,,,,,,,,,,,lower_grip,1,poly,red,parts_library/ht02_combination_pliers__lower_grip
+HT02,combination_pliers__pivot_pin,,,,,,,,,,,,,pivot_pin,1,brass,brass,parts_library/ht02_combination_pliers__pivot_pin
+HT02,combination_pliers__upper_arm,,,,,,,,,,,,,upper_arm,1,alloy,steel,parts_library/ht02_combination_pliers__upper_arm
+HT02,combination_pliers__upper_grip,,,,,,,,,,,,,upper_grip,1,poly,red,parts_library/ht02_combination_pliers__upper_grip
+HT02,combination_spanner__forging,,,,,,,,,,,,,forging,1,alloy,steel,parts_library/ht02_combination_spanner__forging
+HT02,common_nail__driven_shank,,,,,,,,,,,,,driven_shank,1,wire,wire,parts_library/ht02_common_nail__driven_shank
+HT02,craft_blade__cutting_insert,,,,,,,,,,,,,cutting_insert,1,alloy,steel,parts_library/ht02_craft_blade__cutting_insert
+HT02,crewel__needle,,,,,,,,,,,,,needle,1,stainless,bright,parts_library/ht02_crewel__needle
+HT02,crosscut__grip,,,,,,,,,,,,,grip,1,poly,teal,parts_library/ht02_crosscut__grip
+HT02,crosscut__rivet_low,,,,,,,,,,,,,rivet_low,8,brass,brass,parts_library/ht02_crosscut__rivet_low
+HT02,crosscut__saw_plate,,,,,,,,,,,,,saw_plate,1,alloy,steel,parts_library/ht02_crosscut__saw_plate
+HT02,crowfoot__forging,,,,,,,,,,,,,forging,1,alloy,steel,parts_library/ht02_crowfoot__forging
+HT02,darning__needle,,,,,,,,,,,,,needle,1,stainless,bright,parts_library/ht02_darning__needle
+HT02,diagonal__lower_arm,,,,,,,,,,,,,lower_arm,1,alloy,steel,parts_library/ht02_diagonal__lower_arm
+HT02,diagonal__lower_grip,,,,,,,,,,,,,lower_grip,1,poly,red,parts_library/ht02_diagonal__lower_grip
+HT02,diagonal__pivot_pin,,,,,,,,,,,,,pivot_pin,1,brass,brass,parts_library/ht02_diagonal__pivot_pin
+HT02,diagonal__upper_arm,,,,,,,,,,,,,upper_arm,1,alloy,steel,parts_library/ht02_diagonal__upper_arm
+HT02,diagonal__upper_grip,,,,,,,,,,,,,upper_grip,1,poly,red,parts_library/ht02_diagonal__upper_grip
+HT02,dovetail_saw__back,,,,,,,,,,,,,back,1,brass,brass,parts_library/ht02_dovetail_saw__back
+HT02,dovetail_saw__grip,,,,,,,,,,,,,grip,1,poly,teal,parts_library/ht02_dovetail_saw__grip
+HT02,dovetail_saw__saw_plate,,,,,,,,,,,,,saw_plate,1,alloy,steel,parts_library/ht02_dovetail_saw__saw_plate
+HT02,drywall__threaded_body,,,,,,,,,,,,,threaded_body,1,forged,black,parts_library/ht02_drywall__threaded_body
+HT02,duplex_nail__driven_shank,,,,,,,,,,,,,driven_shank,1,wire,wire,parts_library/ht02_duplex_nail__driven_shank
+HT02,embroidery_snips__lower_arm,,,,,,,,,,,,,lower_arm,1,stainless,bright,parts_library/ht02_embroidery_snips__lower_arm
+HT02,embroidery_snips__lower_grip,,,,,,,,,,,,,lower_grip,1,poly,teal,parts_library/ht02_embroidery_snips__lower_grip
+HT02,embroidery_snips__pivot_pin,,,,,,,,,,,,,pivot_pin,1,brass,brass,parts_library/ht02_embroidery_snips__pivot_pin
+HT02,embroidery_snips__upper_arm,,,,,,,,,,,,,upper_arm,1,stainless,bright,parts_library/ht02_embroidery_snips__upper_arm
+HT02,embroidery_snips__upper_grip,,,,,,,,,,,,,upper_grip,1,poly,teal,parts_library/ht02_embroidery_snips__upper_grip
+HT02,fabric_shears__lower_arm,,,,,,,,,,,,,lower_arm,1,stainless,bright,parts_library/ht02_fabric_shears__lower_arm
+HT02,fabric_shears__lower_grip,,,,,,,,,,,,,lower_grip,1,poly,teal,parts_library/ht02_fabric_shears__lower_grip
+HT02,fabric_shears__pivot_pin,,,,,,,,,,,,,pivot_pin,1,brass,brass,parts_library/ht02_fabric_shears__pivot_pin
+HT02,fabric_shears__upper_arm,,,,,,,,,,,,,upper_arm,1,stainless,bright,parts_library/ht02_fabric_shears__upper_arm
+HT02,fabric_shears__upper_grip,,,,,,,,,,,,,upper_grip,1,poly,teal,parts_library/ht02_fabric_shears__upper_grip
+HT02,finish_nail__driven_shank,,,,,,,,,,,,,driven_shank,1,wire,wire,parts_library/ht02_finish_nail__driven_shank
+HT02,firmer__tang_and_blade,,,,,,,,,,,,,tang_and_blade,1,alloy,steel,parts_library/ht02_firmer__tang_and_blade
+HT02,flange_bolt__threaded_body,,,,,,,,,,,,,threaded_body,1,alloy,steel,parts_library/ht02_flange_bolt__threaded_body
+HT02,flare_crowfoot__forging,,,,,,,,,,,,,forging,1,alloy,steel,parts_library/ht02_flare_crowfoot__forging
+HT02,flat_head__threaded_body,,,,,,,,,,,,,threaded_body,1,alloy,steel,parts_library/ht02_flat_head__threaded_body
+HT02,framing__tang_and_blade,,,,,,,,,,,,,tang_and_blade,1,alloy,steel,parts_library/ht02_framing__tang_and_blade
+HT02,g_clamp__frame,,,,,,,,,,,,,frame,1,carbon,blue,parts_library/ht02_g_clamp__frame
+HT02,g_clamp__pad,,,,,,,,,,,,,pad,1,forged,black,parts_library/ht02_g_clamp__pad
+HT02,g_clamp__spindle,,,,,,,,,,,,,spindle,1,alloy,steel,parts_library/ht02_g_clamp__spindle
+HT02,g_clamp__tommy_bar,,,,,,,,,,,,,tommy_bar,1,stainless,bright,parts_library/ht02_g_clamp__tommy_bar
+HT02,gouge__tang_and_blade,,,,,,,,,,,,,tang_and_blade,1,alloy,steel,parts_library/ht02_gouge__tang_and_blade
+HT02,hacksaw__blade,,,,,,,,,,,,,blade,1,carbon,blue,parts_library/ht02_hacksaw__blade
+HT02,hacksaw__bow,,,,,,,,,,,,,bow,1,al,silver,parts_library/ht02_hacksaw__bow
+HT02,hacksaw__clevis_1,,,,,,,,,,,,,clevis_1,1,forged,black,parts_library/ht02_hacksaw__clevis_1
+HT02,hacksaw__clevis_2,,,,,,,,,,,,,clevis_2,1,forged,black,parts_library/ht02_hacksaw__clevis_2
+HT02,hacksaw__grip,,,,,,,,,,,,,grip,1,poly,red,parts_library/ht02_hacksaw__grip
+HT02,hacksaw__pin_1,,,,,,,,,,,,,pin_1,2,brass,brass,parts_library/ht02_hacksaw__pin_1
+HT02,hacksaw_blade__blade,,,,,,,,,,,,,blade,1,carbon,blue,parts_library/ht02_hacksaw_blade__blade
+HT02,hatchet__haft,,,,,,,,,,,,,haft,1,wood,wood,parts_library/ht02_hatchet__haft
+HT02,hatchet__head,,,,,,,,,,,,,head,1,forged,black,parts_library/ht02_hatchet__head
+HT02,hex_bolt__threaded_body,,,,,,,,,,,,,threaded_body,1,alloy,steel,parts_library/ht02_hex_bolt__threaded_body
+HT02,hex_full__threaded_body,,,,,,,,,,,,,threaded_body,1,alloy,steel,parts_library/ht02_hex_full__threaded_body
+HT02,hex_key__hex_bar,,,,,,,,,,,,,hex_bar,1,forged,black,parts_library/ht02_hex_key__hex_bar
+HT02,hook_blade__cutting_insert,,,,,,,,,,,,,cutting_insert,1,alloy,steel,parts_library/ht02_hook_blade__cutting_insert
+HT02,hose__left_backing,,,,,,,,,,,,,left_backing,2,al,silver,parts_library/ht02_hose__left_backing
+HT02,hose__left_datum,,,,,,,,,,,,,left_datum,2,poly,yellow,parts_library/ht02_hose__left_datum
+HT02,hose__tube,,,,,,,,,,,,,tube,1,poly,teal,parts_library/ht02_hose__tube
+HT02,lag__threaded_body,,,,,,,,,,,,,threaded_body,1,alloy,steel,parts_library/ht02_lag__threaded_body
+HT02,line_spanner__forging,,,,,,,,,,,,,forging,1,alloy,steel,parts_library/ht02_line_spanner__forging
+HT02,long_nose__lower_arm,,,,,,,,,,,,,lower_arm,1,alloy,steel,parts_library/ht02_long_nose__lower_arm
+HT02,long_nose__lower_grip,,,,,,,,,,,,,lower_grip,1,poly,red,parts_library/ht02_long_nose__lower_grip
+HT02,long_nose__pivot_pin,,,,,,,,,,,,,pivot_pin,1,brass,brass,parts_library/ht02_long_nose__pivot_pin
+HT02,long_nose__upper_arm,,,,,,,,,,,,,upper_arm,1,alloy,steel,parts_library/ht02_long_nose__upper_arm
+HT02,long_nose__upper_grip,,,,,,,,,,,,,upper_grip,1,poly,red,parts_library/ht02_long_nose__upper_grip
+HT02,machine__threaded_body,,,,,,,,,,,,,threaded_body,1,alloy,steel,parts_library/ht02_machine__threaded_body
+HT02,mallet__haft,,,,,,,,,,,,,haft,1,wood,wood,parts_library/ht02_mallet__haft
+HT02,mallet__head,,,,,,,,,,,,,head,1,wood,wood,parts_library/ht02_mallet__head
+HT02,maul__haft,,,,,,,,,,,,,haft,1,wood,ash,parts_library/ht02_maul__haft
+HT02,maul__head,,,,,,,,,,,,,head,1,forged,black,parts_library/ht02_maul__head
+HT02,mortise__tang_and_blade,,,,,,,,,,,,,tang_and_blade,1,alloy,steel,parts_library/ht02_mortise__tang_and_blade
+HT02,nut__threaded_nut,,,,,,,,,,,,,threaded_nut,1,alloy,steel,parts_library/ht02_nut__threaded_nut
+HT02,nut_driver__ferrule,,,,,,,,,,,,,ferrule,5,rubber,grip,parts_library/ht02_nut_driver__ferrule
+HT02,nut_driver__grip,,,,,,,,,,,,,grip,4,poly,teal,parts_library/ht02_nut_driver__grip
+HT02,nut_driver__shaft_and_tip,,,,,,,,,,,,,shaft_and_tip,1,alloy,steel,parts_library/ht02_nut_driver__shaft_and_tip
+HT02,open_spanner__forging,,,,,,,,,,,,,forging,1,alloy,steel,parts_library/ht02_open_spanner__forging
+HT02,opener__cap_lifter,,,,,,,,,,,,,cap_lifter,1,stainless,bright,parts_library/ht02_opener__cap_lifter
+HT02,paring__tang_and_blade,,,,,,,,,,,,,tang_and_blade,1,alloy,steel,parts_library/ht02_paring__tang_and_blade
+HT02,phillips__shaft_and_tip,,,,,,,,,,,,,shaft_and_tip,1,alloy,steel,parts_library/ht02_phillips__shaft_and_tip
+HT02,pick_mattock__haft,,,,,,,,,,,,,haft,1,wood,ash,parts_library/ht02_pick_mattock__haft
+HT02,pick_mattock__head,,,,,,,,,,,,,head,1,forged,black,parts_library/ht02_pick_mattock__head
+HT02,pickaxe__haft,,,,,,,,,,,,,haft,1,wood,ash,parts_library/ht02_pickaxe__haft
+HT02,pickaxe__head,,,,,,,,,,,,,head,1,forged,black,parts_library/ht02_pickaxe__head
+HT02,plane_iron__cutting_insert,,,,,,,,,,,,,cutting_insert,1,alloy,steel,parts_library/ht02_plane_iron__cutting_insert
+HT02,point_chisel__struck_body,,,,,,,,,,,,,struck_body,1,forged,black,parts_library/ht02_point_chisel__struck_body
+HT02,pozidriv__grip,,,,,,,,,,,,,grip,1,poly,red,parts_library/ht02_pozidriv__grip
+HT02,pozidriv__shaft_and_tip,,,,,,,,,,,,,shaft_and_tip,1,alloy,steel,parts_library/ht02_pozidriv__shaft_and_tip
+HT02,precision_driver__ferrule,,,,,,,,,,,,,ferrule,1,rubber,grip,parts_library/ht02_precision_driver__ferrule
+HT02,precision_driver__grip,,,,,,,,,,,,,grip,1,poly,teal,parts_library/ht02_precision_driver__grip
+HT02,precision_driver__shaft_and_tip,,,,,,,,,,,,,shaft_and_tip,1,alloy,steel,parts_library/ht02_precision_driver__shaft_and_tip
+HT02,ratchet__drive,,,,,,,,,,,,,drive,1,forged,black,parts_library/ht02_ratchet__drive
+HT02,ratchet__grip,,,,,,,,,,,,,grip,2,rubber,grip,parts_library/ht02_ratchet__grip
+HT02,ratchet__lever,,,,,,,,,,,,,lever,2,alloy,steel,parts_library/ht02_ratchet__lever
+HT02,ratchet_ring__drive,,,,,,,,,,,,,drive,1,forged,black,parts_library/ht02_ratchet_ring__drive
+HT02,ring_nail__driven_shank,,,,,,,,,,,,,driven_shank,1,wire,wire,parts_library/ht02_ring_nail__driven_shank
+HT02,ring_six__forging,,,,,,,,,,,,,forging,1,alloy,steel,parts_library/ht02_ring_six__forging
+HT02,ring_twelve__forging,,,,,,,,,,,,,forging,1,alloy,steel,parts_library/ht02_ring_twelve__forging
+HT02,rip_hammer__haft,,,,,,,,,,,,,haft,1,wood,wood,parts_library/ht02_rip_hammer__haft
+HT02,rip_hammer__head,,,,,,,,,,,,,head,1,forged,black,parts_library/ht02_rip_hammer__head
+HT02,rip_saw__grip,,,,,,,,,,,,,grip,1,wood,wood,parts_library/ht02_rip_saw__grip
+HT02,rip_saw__saw_plate,,,,,,,,,,,,,saw_plate,1,alloy,steel,parts_library/ht02_rip_saw__saw_plate
+HT02,roof_nail__driven_shank,,,,,,,,,,,,,driven_shank,1,wire,wire,parts_library/ht02_roof_nail__driven_shank
+HT02,rotary__cutting_insert,,,,,,,,,,,,,cutting_insert,1,alloy,steel,parts_library/ht02_rotary__cutting_insert
+HT02,round_shovel__blade,,,,,,,,,,,,,blade,1,carbon,blue,parts_library/ht02_round_shovel__blade
+HT02,round_shovel__d_grip,,,,,,,,,,,,,d_grip,2,poly,red,parts_library/ht02_round_shovel__d_grip
+HT02,round_shovel__shaft,,,,,,,,,,,,,shaft,1,wood,ash,parts_library/ht02_round_shovel__shaft
+HT02,round_shovel__socket,,,,,,,,,,,,,socket,2,alloy,steel,parts_library/ht02_round_shovel__socket
+HT02,rubber_mallet__haft,,,,,,,,,,,,,haft,1,wood,wood,parts_library/ht02_rubber_mallet__haft
+HT02,rubber_mallet__head,,,,,,,,,,,,,head,1,rubber,grip,parts_library/ht02_rubber_mallet__head
+HT02,rule__graduated_strip,,,,,,,,,,,,,graduated_strip,1,stainless,bright,parts_library/ht02_rule__graduated_strip
+HT02,scissors__lower_arm,,,,,,,,,,,,,lower_arm,1,stainless,bright,parts_library/ht02_scissors__lower_arm
+HT02,scissors__lower_grip,,,,,,,,,,,,,lower_grip,1,poly,teal,parts_library/ht02_scissors__lower_grip
+HT02,scissors__pivot_pin,,,,,,,,,,,,,pivot_pin,1,brass,brass,parts_library/ht02_scissors__pivot_pin
+HT02,scissors__upper_arm,,,,,,,,,,,,,upper_arm,1,stainless,bright,parts_library/ht02_scissors__upper_arm
+HT02,scissors__upper_grip,,,,,,,,,,,,,upper_grip,1,poly,teal,parts_library/ht02_scissors__upper_grip
+HT02,scraper__cutting_insert,,,,,,,,,,,,,cutting_insert,1,alloy,steel,parts_library/ht02_scraper__cutting_insert
+HT02,self_tapping__threaded_body,,,,,,,,,,,,,threaded_body,1,alloy,steel,parts_library/ht02_self_tapping__threaded_body
+HT02,set_screw__threaded_body,,,,,,,,,,,,,threaded_body,1,forged,black,parts_library/ht02_set_screw__threaded_body
+HT02,sharp__needle,,,,,,,,,,,,,needle,1,stainless,bright,parts_library/ht02_sharp__needle
+HT02,skew__tang_and_blade,,,,,,,,,,,,,tang_and_blade,1,alloy,steel,parts_library/ht02_skew__tang_and_blade
+HT02,sledge__haft,,,,,,,,,,,,,haft,1,wood,ash,parts_library/ht02_sledge__haft
+HT02,sledge__head,,,,,,,,,,,,,head,1,forged,black,parts_library/ht02_sledge__head
+HT02,slotted__shaft_and_tip,,,,,,,,,,,,,shaft_and_tip,1,alloy,steel,parts_library/ht02_slotted__shaft_and_tip
+HT02,snap__cutting_insert,,,,,,,,,,,,,cutting_insert,1,alloy,steel,parts_library/ht02_snap__cutting_insert
+HT02,socket__socket_body,,,,,,,,,,,,,socket_body,1,alloy,steel,parts_library/ht02_socket__socket_body
+HT02,socket_cap__threaded_body,,,,,,,,,,,,,threaded_body,1,forged,black,parts_library/ht02_socket_cap__threaded_body
+HT02,spirit__box_section,,,,,,,,,,,,,box_section,1,al,silver,parts_library/ht02_spirit__box_section
+HT02,spirit__end_left,,,,,,,,,,,,,end_left,2,rubber,grip,parts_library/ht02_spirit__end_left
+HT02,spirit__indicator_1,,,,,,,,,,,,,indicator_1,1,stainless,bright,parts_library/ht02_spirit__indicator_1
+HT02,spirit__indicator_2,,,,,,,,,,,,,indicator_2,1,stainless,bright,parts_library/ht02_spirit__indicator_2
+HT02,spirit__vial_1,,,,,,,,,,,,,vial_1,1,acrylic,green,parts_library/ht02_spirit__vial_1
+HT02,spirit__vial_2,,,,,,,,,,,,,vial_2,1,acrylic,green,parts_library/ht02_spirit__vial_2
+HT02,split_axe__haft,,,,,,,,,,,,,haft,1,wood,wood,parts_library/ht02_split_axe__haft
+HT02,split_axe__head,,,,,,,,,,,,,head,1,forged,black,parts_library/ht02_split_axe__head
+HT02,square__graduated_strip,,,,,,,,,,,,,graduated_strip,1,stainless,bright,parts_library/ht02_square__graduated_strip
+HT02,square__stock,,,,,,,,,,,,,stock,1,wood,wood,parts_library/ht02_square__stock
+HT02,square_shovel__blade,,,,,,,,,,,,,blade,1,carbon,blue,parts_library/ht02_square_shovel__blade
+HT02,square_shovel__shaft,,,,,,,,,,,,,shaft,1,wood,ash,parts_library/ht02_square_shovel__shaft
+HT02,stud__threaded_body,,,,,,,,,,,,,threaded_body,1,alloy,steel,parts_library/ht02_stud__threaded_body
+HT02,tack__driven_shank,,,,,,,,,,,,,driven_shank,1,brass,copper,parts_library/ht02_tack__driven_shank
+HT02,tack_hammer__haft,,,,,,,,,,,,,haft,1,wood,wood,parts_library/ht02_tack_hammer__haft
+HT02,tack_hammer__head,,,,,,,,,,,,,head,1,forged,black,parts_library/ht02_tack_hammer__head
+HT02,tapestry__needle,,,,,,,,,,,,,needle,1,stainless,bright,parts_library/ht02_tapestry__needle
+HT02,tenon_saw__back,,,,,,,,,,,,,back,1,brass,brass,parts_library/ht02_tenon_saw__back
+HT02,tenon_saw__grip,,,,,,,,,,,,,grip,1,wood,wood,parts_library/ht02_tenon_saw__grip
+HT02,tenon_saw__saw_plate,,,,,,,,,,,,,saw_plate,1,alloy,steel,parts_library/ht02_tenon_saw__saw_plate
+HT02,tin_snips__lower_arm,,,,,,,,,,,,,lower_arm,1,alloy,steel,parts_library/ht02_tin_snips__lower_arm
+HT02,tin_snips__lower_grip,,,,,,,,,,,,,lower_grip,1,poly,red,parts_library/ht02_tin_snips__lower_grip
+HT02,tin_snips__pivot_pin,,,,,,,,,,,,,pivot_pin,1,brass,brass,parts_library/ht02_tin_snips__pivot_pin
+HT02,tin_snips__upper_arm,,,,,,,,,,,,,upper_arm,1,alloy,steel,parts_library/ht02_tin_snips__upper_arm
+HT02,tin_snips__upper_grip,,,,,,,,,,,,,upper_grip,1,poly,red,parts_library/ht02_tin_snips__upper_grip
+HT02,torx__shaft_and_tip,,,,,,,,,,,,,shaft_and_tip,1,alloy,steel,parts_library/ht02_torx__shaft_and_tip
+HT02,trapezoid__cutting_insert,,,,,,,,,,,,,cutting_insert,1,alloy,steel,parts_library/ht02_trapezoid__cutting_insert
+HT02,v_tool__tang_and_blade,,,,,,,,,,,,,tang_and_blade,1,alloy,steel,parts_library/ht02_v_tool__tang_and_blade
+HT02,veiner__tang_and_blade,,,,,,,,,,,,,tang_and_blade,1,alloy,steel,parts_library/ht02_veiner__tang_and_blade
+HT02,washer__annulus,,,,,,,,,,,,,annulus,1,stainless,bright,parts_library/ht02_washer__annulus
+HT02,wood_screw__threaded_body,,,,,,,,,,,,,threaded_body,1,brass,brass,parts_library/ht02_wood_screw__threaded_body

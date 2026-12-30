@@ -1,0 +1,52 @@
+{
+  "name": "graduated_strip",
+  "part_ref": "square__graduated_strip",
+  "role": "The straight reference edge and one-millimetre tick pitch establish a length datum.",
+  "material_id": "stainless",
+  "finish": "bright",
+  "extents_mm": [
+    200.0,
+    20.0,
+    1.3500000000000227
+  ],
+  "centroid_local_mm": [
+    -0.38905326308311317,
+    -0.009097837259233802,
+    -0.001648969977104824
+  ],
+  "volume_mm3": 5363.066716064447,
+  "surface_area_mm2": 8761.491240103953,
+  "mass_kg": 0.04236822705690913,
+  "camera": {
+    "image": "iso.png",
+    "width_px": 640,
+    "height_px": 640,
+    "projection": "orthographic",
+    "frame_width_mm": 220.52736376194974,
+    "camera_position_mm": [
+      117.42587843174785,
+      -187.46938486472027,
+      319.3159852091389
+    ],
+    "target_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "camera_right": [
+      0.8987386709675123,
+      0.431656730288097,
+      -0.07707962444471851
+    ],
+    "camera_up": [
+      -0.31763067940933726,
+      0.7620798534463425,
+      0.5642207444512863
+    ],
+    "towards_camera": [
+      0.3022905106110884,
+      -0.482604148519457,
+      0.8220180551705036
+    ]
+  }
+}

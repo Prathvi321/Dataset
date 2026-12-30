@@ -1,0 +1,24 @@
+{
+  "machine_id": "machine_020_ball_peen",
+  "tool_id": "ball_peen",
+  "name": "Ball peen hammer",
+  "group": "impact",
+  "origin": "Original parametric example",
+  "variant_dimensions": {
+    "haft_to_eye_mm": 305,
+    "eye_diameter_mm": 20.04,
+    "tenon_mm": 19.8
+  },
+  "frame": "Centred AABB, +Z up, mm. The mesh root converts axes and buffers use metres.",
+  "simplifications": "Round teaching eye and one-piece head. Retention wedge, grain selection and edge honing are outside the CAD scope.",
+  "motions": {},
+  "instances": 2,
+  "assets": {
+    "assembly": "assembly_full.step",
+    "scene": "assembly_full.glb",
+    "annotations": "cameras.json",
+    "parts": "instances.jsonl",
+    "physics": "physics.json",
+    "cases": "scenarios.csv"
+  }
+}

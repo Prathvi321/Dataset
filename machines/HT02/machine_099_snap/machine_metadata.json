@@ -1,0 +1,24 @@
+{
+  "machine_id": "machine_099_snap",
+  "tool_id": "snap",
+  "name": "Segmented utility blade",
+  "group": "blade",
+  "origin": "Original parametric example",
+  "variant_dimensions": {
+    "width_mm": 18,
+    "thickness_mm": 0.5,
+    "score_count": 8
+  },
+  "frame": "Centred AABB, +Z up, mm. The mesh root converts axes and buffers use metres.",
+  "simplifications": "Segment lines represented by shallow straight grooves. Residual strength is not evaluated.",
+  "motions": {},
+  "instances": 1,
+  "assets": {
+    "assembly": "assembly_full.step",
+    "scene": "assembly_full.glb",
+    "annotations": "cameras.json",
+    "parts": "instances.jsonl",
+    "physics": "physics.json",
+    "cases": "scenarios.csv"
+  }
+}

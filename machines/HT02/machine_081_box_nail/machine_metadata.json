@@ -1,0 +1,51 @@
+{
+  "machine_id": "machine_081_box_nail",
+  "tool_id": "box_nail",
+  "name": "Box nail",
+  "group": "nail",
+  "origin": "Original parametric example",
+  "variant_dimensions": {
+    "under_head_mm": 54,
+    "shank_mm": 2.5,
+    "head_diameter_mm": 6.1,
+    "head_height_mm": 1.1
+  },
+  "frame": "Centred AABB, +Z up, mm. The mesh root converts axes and buffers use metres.",
+  "simplifications": "Conical point and axisymmetric head. Motion illustrates the line of entry only.",
+  "motions": {
+    "entry": {
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "angle_deg": 0,
+      "translation_mm": [
+        19.439999999999998,
+        0,
+        0
+      ],
+      "pivot_mm": [
+        -26.45,
+        0.0,
+        0.0
+      ],
+      "action": "Straight approach along the shank then withdrawal. No impact model."
+    }
+  },
+  "instances": 1,
+  "assets": {
+    "assembly": "assembly_full.step",
+    "scene": "assembly_full.glb",
+    "annotations": "cameras.json",
+    "parts": "instances.jsonl",
+    "physics": "physics.json",
+    "cases": "scenarios.csv"
+  },
+  "clip": {
+    "duration_s": 3,
+    "key_count": 97,
+    "law": "q(t) = (1 - cos(2 pi t / 3)) / 2. Multiply each specified angle and shift by q at sample times.",
+    "working_s": 1.5
+  }
+}

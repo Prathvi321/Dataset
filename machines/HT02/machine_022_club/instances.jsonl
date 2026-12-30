@@ -1,0 +1,2 @@
+{"instance_id":"club__haft_01","mask_id":1,"part_ref":"club__haft","motion_group":"fixed","translation_mm":[0.0,-3.552713678800501e-15,-3.552713678800501e-15],"exploded_translation_mm":[-42.64,-3.552713678800501e-15,-3.552713678800501e-15]}
+{"instance_id":"club__head_01","mask_id":2,"part_ref":"club__head","motion_group":"fixed","translation_mm":[108.74999999999999,0.0,0.0],"exploded_translation_mm":[117.27799999999999,0.0,0.0]}

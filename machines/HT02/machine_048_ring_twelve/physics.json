@@ -1,0 +1,22 @@
+{
+  "scenario_equation": "input_torque",
+  "model_inputs_from_geometry": [
+    "arm_m"
+  ],
+  "other_inputs": "Illustrative sensitivity inputs. No allowable forces or operating settings are implied.",
+  "catalogue_equation_ids": [
+    "torque",
+    "index"
+  ],
+  "mass_model": {
+    "mass_kg": 0.20272725998481375,
+    "centroid_m": [
+      0.0018812287179031985,
+      -6.174055974734762e-19,
+      4.999999917384302e-11
+    ],
+    "method": "CAD net volume multiplied by the assigned density for each solid."
+  },
+  "independent_internal_dof_shown": 0,
+  "motion_type": "static"
+}

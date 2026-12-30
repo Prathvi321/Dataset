@@ -1,0 +1,25 @@
+{
+  "machine_id": "machine_128_hose",
+  "tool_id": "hose",
+  "name": "Hose water level",
+  "group": "measure",
+  "origin": "Original parametric example",
+  "variant_dimensions": {
+    "bore_mm": 10,
+    "outside_mm": 14,
+    "leg_centres_mm": 240,
+    "reference_height_mm": 149.5
+  },
+  "frame": "Centred AABB, +Z up, mm. The mesh root converts axes and buffers use metres.",
+  "simplifications": "Short U-shaped teaching section. The exterior marks replace the hidden liquid surfaces. Gravity is along negative Y in this elevation model.",
+  "motions": {},
+  "instances": 5,
+  "assets": {
+    "assembly": "assembly_full.step",
+    "scene": "assembly_full.glb",
+    "annotations": "cameras.json",
+    "parts": "instances.jsonl",
+    "physics": "physics.json",
+    "cases": "scenarios.csv"
+  }
+}

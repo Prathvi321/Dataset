@@ -1,0 +1,22 @@
+{
+  "scenario_equation": "translation_energy",
+  "model_inputs_from_geometry": [
+    "mass_kg"
+  ],
+  "other_inputs": "Illustrative sensitivity inputs. No allowable forces or operating settings are implied.",
+  "catalogue_equation_ids": [
+    "energy",
+    "pressure"
+  ],
+  "mass_model": {
+    "mass_kg": 0.3227272728122754,
+    "centroid_m": [
+      -0.014795579517081409,
+      -1.8131859699826962e-18,
+      -8.284774656402677e-18
+    ],
+    "method": "CAD net volume multiplied by the assigned density for each solid."
+  },
+  "independent_internal_dof_shown": 0,
+  "motion_type": "static"
+}

@@ -1,0 +1,538 @@
+{
+  "catalogue": {
+    "torque": {
+      "id": "torque",
+      "name": "Turning moment",
+      "result_field": "turning_moment_Nm",
+      "expression": "force_N*arm_mm/1000*sin(radians(angle_deg))",
+      "example_inputs": {
+        "force_N": 80,
+        "arm_mm": 150,
+        "angle_deg": 90
+      },
+      "expected": 12,
+      "assumptions": "Measure from the axis to the applied force. Angle is between radius and force. A push along the handle contributes zero torque about that axis.",
+      "context": [
+        "sci3"
+      ]
+    },
+    "moment": {
+      "id": "moment",
+      "name": "Static bending moment",
+      "result_field": "moment_Nm",
+      "expression": "load_kg*gravity_m_s2*horizontal_offset_m",
+      "example_inputs": {
+        "load_kg": 2.5,
+        "gravity_m_s2": 9.81,
+        "horizontal_offset_m": 0.6
+      },
+      "expected": 14.715,
+      "assumptions": "A vertical point weight acts at its centre of mass. Add separate moments for the shaft and other loads. This omits acceleration.",
+      "context": [
+        "sci3"
+      ]
+    },
+    "payload": {
+      "id": "payload",
+      "name": "Mass of contents",
+      "result_field": "payload_kg",
+      "expression": "bulk_density_kg_m3*volume_L/1000",
+      "example_inputs": {
+        "bulk_density_kg_m3": 1500,
+        "volume_L": 2
+      },
+      "expected": 3,
+      "assumptions": "Bulk density includes voids. Moisture and packing change it. Add the mass of the scoop to find total lifted mass.",
+      "context": [
+        "pres0"
+      ]
+    },
+    "energy": {
+      "id": "energy",
+      "name": "Translational impact energy",
+      "result_field": "kinetic_energy_J",
+      "expression": "0.5*effective_mass_kg*speed_m_s**2",
+      "example_inputs": {
+        "effective_mass_kg": 0.45,
+        "speed_m_s": 4
+      },
+      "expected": 3.6,
+      "assumptions": "Treat the head as a translating mass. Real swing dynamics include rotation of the handle and losses. Energy alone does not determine impact force.",
+      "context": [
+        "v2"
+      ]
+    },
+    "impulse": {
+      "id": "impulse",
+      "name": "Momentum change during contact",
+      "result_field": "mean_net_force_N",
+      "expression": "effective_mass_kg*(speed_in_m_s-speed_out_m_s)/duration_s",
+      "example_inputs": {
+        "effective_mass_kg": 0.45,
+        "speed_in_m_s": 4,
+        "speed_out_m_s": -0.4,
+        "duration_s": 0.002
+      },
+      "expected": 990,
+      "assumptions": "Positive travel is towards the target. The result is the mean retarding force magnitude for this sign convention. Contact time and rebound are assumed. Peak force is unknown.",
+      "context": [
+        "v0"
+      ]
+    },
+    "pressure": {
+      "id": "pressure",
+      "name": "Average normal pressure",
+      "result_field": "pressure_MPa",
+      "expression": "normal_N/contact_mm2",
+      "example_inputs": {
+        "normal_N": 120,
+        "contact_mm2": 8
+      },
+      "expected": 15,
+      "assumptions": "One newton per square millimetre is one MPa. Use the actual contact patch. Sharp contacts develop uneven pressure and can yield locally.",
+      "context": [
+        "pres0",
+        "force2"
+      ]
+    },
+    "lever": {
+      "id": "lever",
+      "name": "Single lever arm or one plier half",
+      "result_field": "reaction_N",
+      "expression": "hand_N*input_arm_mm/output_arm_mm",
+      "example_inputs": {
+        "hand_N": 60,
+        "input_arm_mm": 120,
+        "output_arm_mm": 20
+      },
+      "expected": 360,
+      "assumptions": "Both arms are perpendicular moment arms. Ignore pivot losses and acceleration. For symmetric pliers this is one jaw's force on the work. Do not double the compressive force.",
+      "context": [
+        "sci0",
+        "sci3"
+      ]
+    },
+    "compound": {
+      "id": "compound",
+      "name": "Compound linkage snapshot",
+      "result_field": "reaction_N",
+      "expression": "hand_N*stage_one_ratio*stage_two_ratio*efficiency",
+      "example_inputs": {
+        "hand_N": 40,
+        "stage_one_ratio": 3,
+        "stage_two_ratio": 4,
+        "efficiency": 0.8
+      },
+      "expected": 384,
+      "assumptions": "Use instantaneous ideal lever ratios and a lumped efficiency. Link angles change through a stroke. The result is a force estimate at one edge.",
+      "context": [
+        "sci0"
+      ]
+    },
+    "wedge": {
+      "id": "wedge",
+      "name": "Symmetric wedge equilibrium",
+      "result_field": "outward_N_per_side",
+      "expression": "axial_N/(2*tan(radians(included_deg/2)))",
+      "example_inputs": {
+        "axial_N": 100,
+        "included_deg": 40
+      },
+      "expected": 137.37387097,
+      "assumptions": "Each face is inclined by half the included angle to the axis. Sum the two axial components and resolve the transverse component on one side. Rigid frictionless faces only. A single-bevel chisel and chip fracture require other models.",
+      "context": [
+        "sci0",
+        "sci3"
+      ]
+    },
+    "groove": {
+      "id": "groove",
+      "name": "Ideal V groove",
+      "result_field": "opening_mm",
+      "expression": "2*depth_mm*tan(radians(included_deg/2))",
+      "example_inputs": {
+        "depth_mm": 2,
+        "included_deg": 60
+      },
+      "expected": 2.309401077,
+      "assumptions": "Symmetric sharp V, upright, full profile engaged. A rounded keel, tilt or limited wing width changes the result.",
+      "context": [
+        "sci0"
+      ]
+    },
+    "bend": {
+      "id": "bend",
+      "name": "Rectangular strip stiffness ratio",
+      "result_field": "flexural_rigidity_ratio",
+      "expression": "(new_thickness_mm/old_thickness_mm)**3",
+      "example_inputs": {
+        "new_thickness_mm": 0.6,
+        "old_thickness_mm": 0.4
+      },
+      "expected": 3.375,
+      "assumptions": "For bending through thickness, I = width times thickness cubed divided by 12. Hold width, material and span fixed. This ratio excludes tension, buckling, tapers, round shanks and score lines.",
+      "context": [
+        "sol0",
+        "force2"
+      ]
+    },
+    "index": {
+      "id": "index",
+      "name": "Ideal indexing interval",
+      "result_field": "angle_deg",
+      "expression": "360/positions_per_turn",
+      "example_inputs": {
+        "positions_per_turn": 72
+      },
+      "expected": 5,
+      "assumptions": "Use effective locking positions for ratchets or distinct insertion phases for rings on a hex. Single-pawl idealisation. Backlash and multiple pawls can change the working arc.",
+      "context": [
+        "wrench5",
+        "sci3"
+      ]
+    },
+    "crow": {
+      "id": "crow",
+      "name": "Offset torque adapter setting",
+      "result_field": "indicated_Nm",
+      "expression": "target_Nm*calibration_length_mm/(calibration_length_mm+extension_mm*cos(radians(offset_deg)))",
+      "example_inputs": {
+        "target_Nm": 50,
+        "calibration_length_mm": 250,
+        "extension_mm": 50,
+        "offset_deg": 0
+      },
+      "expected": 41.66666667,
+      "assumptions": "Hand force is perpendicular to handle at calibrated point. Measure extension from drive to fastener centre. Zero degrees extends away from the hand. At 90 degrees no ideal correction is needed. Keep denominator positive and follow wrench instructions.",
+      "context": [
+        "wsafe1",
+        "sci3"
+      ]
+    },
+    "lead": {
+      "id": "lead",
+      "name": "Free thread travel",
+      "result_field": "advance_mm",
+      "expression": "turns*starts*pitch_mm",
+      "example_inputs": {
+        "turns": 3,
+        "starts": 1,
+        "pitch_mm": 1.25
+      },
+      "expected": 3.75,
+      "assumptions": "Lead equals starts times axial pitch. Positive turns advance into a matching thread. Applies before seating and without elastic deformation or slip.",
+      "context": [
+        "mt0",
+        "sci0"
+      ]
+    },
+    "preload": {
+      "id": "preload",
+      "name": "Empirical torque and tension estimate",
+      "result_field": "clamp_N",
+      "expression": "moment_Nm/(nut_factor*nominal_diameter_mm/1000)",
+      "example_inputs": {
+        "moment_Nm": 8,
+        "nut_factor": 0.2,
+        "nominal_diameter_mm": 8
+      },
+      "expected": 5000,
+      "assumptions": "Use only as a sensitivity example for a seated threaded joint. The dimensionless nut factor is assumed and includes thread and seat friction. Exclude prevailing torque. No installation torque or safe load follows.",
+      "context": [
+        "bolt0"
+      ]
+    },
+    "stress": {
+      "id": "stress",
+      "name": "Nominal tensile stress",
+      "result_field": "stress_MPa",
+      "expression": "tension_N/stress_area_mm2",
+      "example_inputs": {
+        "tension_N": 5000,
+        "stress_area_mm2": 36.6
+      },
+      "expected": 136.612021858,
+      "assumptions": "Use the appropriate tensile stress area for the threaded section. Torsion, local concentration and fatigue are excluded. No comparison to an allowable is implied.",
+      "context": [
+        "mt1",
+        "force2"
+      ]
+    },
+    "bearing": {
+      "id": "bearing",
+      "name": "Projected shank bearing stress",
+      "result_field": "bearing_MPa",
+      "expression": "lateral_N/(diameter_mm*engaged_thickness_mm)",
+      "example_inputs": {
+        "lateral_N": 400,
+        "diameter_mm": 4,
+        "engaged_thickness_mm": 10
+      },
+      "expected": 10,
+      "assumptions": "Uniform projected bearing idealisation. Actual joint response includes shank bending, grain, edge distance and contact redistribution. This is not a withdrawal calculation.",
+      "context": [
+        "nail0",
+        "force2"
+      ]
+    },
+    "pitch": {
+      "id": "pitch",
+      "name": "Nominal tooth interval",
+      "result_field": "pitch_mm",
+      "expression": "25.4/teeth_per_inch",
+      "example_inputs": {
+        "teeth_per_inch": 24
+      },
+      "expected": 1.0583333333,
+      "assumptions": "For constant TPI, one inch is 25.4 mm. A graduated blade requires local pitch. Contact span divided by pitch estimates engaged intervals, not an exact tooth count.",
+      "context": [
+        "blade4",
+        "sawJ0"
+      ]
+    },
+    "kerf": {
+      "id": "kerf",
+      "name": "Swept width of set teeth",
+      "result_field": "nominal_kerf_mm",
+      "expression": "plate_mm+left_set_mm+right_set_mm",
+      "example_inputs": {
+        "plate_mm": 0.5,
+        "left_set_mm": 0.1,
+        "right_set_mm": 0.1
+      },
+      "expected": 0.7,
+      "assumptions": "Measure set beyond each plate face. Deflection, wear, tooth form and workpiece recovery affect the measured cut.",
+      "context": [
+        "joiner0"
+      ]
+    },
+    "thermal": {
+      "id": "thermal",
+      "name": "Uniform thermal expansion",
+      "result_field": "change_mm",
+      "expression": "length_mm*alpha_per_K*temperature_change_K",
+      "example_inputs": {
+        "length_mm": 1000,
+        "alpha_per_K": 1.2e-05,
+        "temperature_change_K": 20
+      },
+      "expected": 0.24,
+      "assumptions": "Linearised change in the free length of a rule. Coefficient is illustrative. The workpiece may expand too. A longer rule can under-read an unchanged span.",
+      "context": [
+        "temp0"
+      ]
+    },
+    "difference": {
+      "id": "difference",
+      "name": "Length by subtraction",
+      "result_field": "span_mm",
+      "expression": "end_mm-start_mm",
+      "example_inputs": {
+        "end_mm": 173.5,
+        "start_mm": 12
+      },
+      "expected": 161.5,
+      "assumptions": "Both marks share the same scale and direction. A constant additive zero error cancels, while scale and alignment errors remain.",
+      "context": [
+        "measure6"
+      ]
+    },
+    "vernier": {
+      "id": "vernier",
+      "name": "Direct vernier reading",
+      "result_field": "corrected_mm",
+      "expression": "main_mm+coincident_index*least_count_mm-zero_error_mm",
+      "example_inputs": {
+        "main_mm": 22,
+        "coincident_index": 7,
+        "least_count_mm": 0.02,
+        "zero_error_mm": 0.04
+      },
+      "expected": 22.1,
+      "assumptions": "Use the main division just below the vernier zero. Subtract the signed reading obtained on clean closed jaws. A positive zero error would over-read.",
+      "context": [
+        "measure20"
+      ]
+    },
+    "slope": {
+      "id": "slope",
+      "name": "Rise from slope",
+      "result_field": "rise_mm",
+      "expression": "span_m*slope_mm_per_m",
+      "example_inputs": {
+        "span_m": 1.2,
+        "slope_mm_per_m": 2.5
+      },
+      "expected": 3,
+      "assumptions": "Use a signed gradient over the horizontal span. Manufacturer accuracy in mm per metre is an error bound under stated conditions, not a measured slope.",
+      "context": [
+        "measure2"
+      ]
+    },
+    "reversal": {
+      "id": "reversal",
+      "name": "Bias by reversal",
+      "result_field": "bias_mm_per_m",
+      "expression": "(forward_mm_per_m-reversed_mm_per_m)/2",
+      "example_inputs": {
+        "forward_mm_per_m": 1.6,
+        "reversed_mm_per_m": 1
+      },
+      "expected": 0.3,
+      "assumptions": "Express both readings in one fixed world direction with the instrument ends exchanged. True slope is the mean. A simple ungraduated bubble gives only a qualitative test without calibrated displacement.",
+      "context": [
+        "measure1"
+      ]
+    },
+    "hydro": {
+      "id": "hydro",
+      "name": "Hydrostatic pressure difference",
+      "result_field": "pressure_difference_Pa",
+      "expression": "density_kg_m3*gravity_m_s2*depth_m",
+      "example_inputs": {
+        "density_kg_m3": 1000,
+        "gravity_m_s2": 9.81,
+        "depth_m": 0.2
+      },
+      "expected": 1962,
+      "assumptions": "Uniform liquid at rest. At a common datum both sides must have equal pressure. Equal open end pressures imply equal free surface heights, ignoring capillarity and density gradients.",
+      "context": [
+        "pres0",
+        "measure5"
+      ]
+    },
+    "balance": {
+      "id": "balance",
+      "name": "Null balance of moments",
+      "result_field": "unknown_mass_g",
+      "expression": "rider_mass_g*rider_arm_mm/pan_arm_mm",
+      "example_inputs": {
+        "rider_mass_g": 50,
+        "rider_arm_mm": 160,
+        "pan_arm_mm": 80
+      },
+      "expected": 100,
+      "assumptions": "One equivalent rider with tared beam. At equilibrium the common gravitational acceleration cancels. For multiple riders sum their moments before dividing by pan arm.",
+      "context": [
+        "sci3",
+        "mass0"
+      ]
+    },
+    "hooke": {
+      "id": "hooke",
+      "name": "Elastic force increment",
+      "result_field": "force_N",
+      "expression": "rate_N_per_mm*extension_mm",
+      "example_inputs": {
+        "rate_N_per_mm": 0.4,
+        "extension_mm": 12
+      },
+      "expected": 4.8,
+      "assumptions": "Extension is relative to the zero-force position of a linear spring. Ignore hysteresis. Do not extrapolate beyond calibrated travel.",
+      "context": [
+        "force0"
+      ]
+    },
+    "guide": {
+      "id": "guide",
+      "name": "Ideal bevel registration",
+      "result_field": "bevel_deg",
+      "expression": "degrees(atan(rise_mm/run_mm))",
+      "example_inputs": {
+        "rise_mm": 10,
+        "run_mm": 20
+      },
+      "expected": 26.56505118,
+      "assumptions": "Geometric angle of a straight blade reference line relative to the stone. Run and rise refer to two points on that same line. Roller radius, offsets and projection settings require the actual guide geometry.",
+      "context": [
+        "stones0"
+      ]
+    }
+  },
+  "scenarios": {
+    "translation_energy": {
+      "formula": "E = m v² / 2",
+      "result": "energy_J",
+      "assumptions": "Translating head or shank estimate. Mass is inferred from CAD volume and assigned density. Handle rotation and losses are outside the model.",
+      "context": "v2"
+    },
+    "payload_moment": {
+      "formula": "M = m g l",
+      "result": "moment_Nm",
+      "assumptions": "Payload only. Horizontal projection to the load is assumed. Excludes tool weight and accelerations.",
+      "context": "sci3"
+    },
+    "input_torque": {
+      "formula": "T = F r sin(a)",
+      "result": "moment_Nm",
+      "assumptions": "Perpendicular input at an assumed effective grip radius or arm. The example does not prescribe torque.",
+      "context": "sci3"
+    },
+    "force_ratio": {
+      "formula": "R = F a / b",
+      "result": "one_contact_N",
+      "assumptions": "One ideal lever. Arms are perpendicular distances to the pivot. Pivot friction, elasticity and loss of grip are omitted.",
+      "context": "sci0"
+    },
+    "adapter": {
+      "formula": "T_i = T_t L / (L + e cos(a))",
+      "result": "indication_Nm",
+      "assumptions": "Static crowfoot extension at the assumed grip station. Aligned forward is zero radians. Verify calibration instructions for actual use.",
+      "context": "wsafe1"
+    },
+    "thread": {
+      "formula": "x = n p",
+      "result": "advance_m",
+      "assumptions": "Single-start thread turning freely. Rigid substrates and no preload. The input is a turn count.",
+      "context": "mt0"
+    },
+    "wedge": {
+      "formula": "F_s = F / (2 tan(a/2))",
+      "result": "one_side_N",
+      "assumptions": "Comparison wedge with symmetric rigid faces, frictionless. A single-bevel or curved profile is only compared to this idealisation. No cutting force is predicted.",
+      "context": "sci0"
+    },
+    "intervals": {
+      "formula": "N = l / p",
+      "result": "nominal_intervals",
+      "assumptions": "Nominal contact span divided by pitch. Position of the first tooth and side set change contact.",
+      "context": "blade4"
+    },
+    "contact": {
+      "formula": "P = F / A",
+      "result": "mean_Pa",
+      "assumptions": "Uniform pressure over an assumed finite projected area. Actual contact shape, penetration and fracture are outside this model.",
+      "context": "force2"
+    },
+    "expansion": {
+      "formula": "dL = a L dT",
+      "result": "length_change_m",
+      "assumptions": "Uniform free expansion along the long axis of the scale. Assumed linear coefficient. Workpiece expansion excluded.",
+      "context": "temp0"
+    },
+    "slope": {
+      "formula": "h = L tan(a)",
+      "result": "rise_m",
+      "assumptions": "Horizontal comparison span and prescribed small tilt. No vial calibration implied.",
+      "context": "measure2"
+    },
+    "column": {
+      "formula": "dP = rho g h",
+      "result": "pressure_Pa",
+      "assumptions": "Static water, equal open surface pressure and uniform density. Positive gauge pressure at depth h.",
+      "context": "pres0"
+    },
+    "strip": {
+      "formula": "I = b t³ / 12",
+      "result": "second_moment_m4",
+      "assumptions": "Rectangular comparison section using envelope width and plate gauge. Ignores notches, slots, bevels and tension.",
+      "context": "sol0"
+    },
+    "bearing_ring": {
+      "formula": "P = F / [pi (D² - d²) / 4]",
+      "result": "mean_Pa",
+      "assumptions": "Full annular contact with even compression. The mating surfaces and edge fillets change real pressure.",
+      "context": "force2"
+    }
+  }
+}

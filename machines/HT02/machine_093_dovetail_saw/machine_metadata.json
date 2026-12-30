@@ -1,0 +1,26 @@
+{
+  "machine_id": "machine_093_dovetail_saw",
+  "tool_id": "dovetail_saw",
+  "name": "Dovetail saw",
+  "group": "saw",
+  "origin": "Original parametric example",
+  "variant_dimensions": {
+    "toothed_plate_length_from_datum_mm": 218,
+    "heel_height_mm": 76,
+    "tpi": 16,
+    "plate_mm": 0.45,
+    "tooth_count": 131
+  },
+  "frame": "Centred AABB, +Z up, mm. The mesh root converts axes and buffers use metres.",
+  "simplifications": "Constant-pitch teeth shown without side set or alternating bevel. Grip cheek clearance is idealised.",
+  "motions": {},
+  "instances": 5,
+  "assets": {
+    "assembly": "assembly_full.step",
+    "scene": "assembly_full.glb",
+    "annotations": "cameras.json",
+    "parts": "instances.jsonl",
+    "physics": "physics.json",
+    "cases": "scenarios.csv"
+  }
+}

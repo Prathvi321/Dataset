@@ -1,0 +1,2 @@
+{"instance_id":"split_axe__haft_01","mask_id":1,"part_ref":"split_axe__haft","motion_group":"fixed","translation_mm":[-9.44000004999998,-51.750000050000025,5.329070518200751e-15],"exploded_translation_mm":[-140.94080006599998,-51.750000050000025,5.329070518200751e-15]}
+{"instance_id":"split_axe__head_01","mask_id":2,"part_ref":"split_axe__head","motion_group":"fixed","translation_mm":[352.41999995,0.0,0.0],"exploded_translation_mm":[378.7201599532,0.0,0.0]}

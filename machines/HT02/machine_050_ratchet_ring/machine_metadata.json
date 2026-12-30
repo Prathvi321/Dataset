@@ -1,0 +1,49 @@
+{
+  "machine_id": "machine_050_ratchet_ring",
+  "tool_id": "ratchet_ring",
+  "name": "Ratcheting ring spanner",
+  "group": "wrench",
+  "origin": "Original parametric example",
+  "variant_dimensions": {
+    "drive_size_mm": 13,
+    "head_od_mm": 38
+  },
+  "frame": "Centred AABB, +Z up, mm. The mesh root converts axes and buffers use metres.",
+  "simplifications": "Prescribed drive index. Enclosed detent, gear teeth and reversing pawl omitted. This clip shows output travel only.",
+  "motions": {
+    "index": {
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "angle_deg": 30,
+      "translation_mm": [
+        0,
+        0,
+        0
+      ],
+      "pivot_mm": [
+        73.5,
+        0.0,
+        0.0
+      ],
+      "action": "Drive insert indexes by 30 degrees relative to the stationary lever."
+    }
+  },
+  "instances": 3,
+  "assets": {
+    "assembly": "assembly_full.step",
+    "scene": "assembly_full.glb",
+    "annotations": "cameras.json",
+    "parts": "instances.jsonl",
+    "physics": "physics.json",
+    "cases": "scenarios.csv"
+  },
+  "clip": {
+    "duration_s": 3,
+    "key_count": 97,
+    "law": "q(t) = (1 - cos(2 pi t / 3)) / 2. Multiply each specified angle and shift by q at sample times.",
+    "working_s": 1.5
+  }
+}

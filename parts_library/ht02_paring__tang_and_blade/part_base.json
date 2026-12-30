@@ -1,0 +1,52 @@
+{
+  "name": "tang_and_blade",
+  "part_ref": "paring__tang_and_blade",
+  "role": "Transfers force through the shoulder to the shaped working profile.",
+  "material_id": "alloy",
+  "finish": "steel",
+  "extents_mm": [
+    240.0000001,
+    24.0000002,
+    20.0
+  ],
+  "centroid_local_mm": [
+    1.534321959743508,
+    -3.5233625251327856e-16,
+    -0.012890692089846036
+  ],
+  "volume_mm3": 21941.27033458909,
+  "surface_area_mm2": 12798.617410237859,
+  "mass_kg": 0.17223897212652436,
+  "camera": {
+    "image": "iso.png",
+    "width_px": 640,
+    "height_px": 640,
+    "projection": "orthographic",
+    "frame_width_mm": 260.65853011957853,
+    "camera_position_mm": [
+      141.1387825538063,
+      -222.8117945969627,
+      374.65834963128566
+    ],
+    "target_mm": [
+      2.793703290233075,
+      -1.9450891059949362,
+      -1.5431816994836507
+    ],
+    "camera_right": [
+      0.8987386709675123,
+      0.431656730288097,
+      -0.07707962444471851
+    ],
+    "camera_up": [
+      -0.31763067940933726,
+      0.7620798534463425,
+      0.5642207444512863
+    ],
+    "towards_camera": [
+      0.3022905106110884,
+      -0.482604148519457,
+      0.8220180551705036
+    ]
+  }
+}

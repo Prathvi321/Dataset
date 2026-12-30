@@ -1,0 +1,3 @@
+{"instance_id":"ratchet__lever_01","mask_id":1,"part_ref":"ratchet__lever","motion_group":"fixed","translation_mm":[4.25,0.0,-5.5],"exploded_translation_mm":[4.25,0.0,-40.65]}
+{"instance_id":"ratchet__grip_01","mask_id":2,"part_ref":"ratchet__grip","motion_group":"fixed","translation_mm":[-40.5,0.0,-5.5],"exploded_translation_mm":[-40.5,0.0,-5.5]}
+{"instance_id":"ratchet__drive_01","mask_id":3,"part_ref":"ratchet__drive","motion_group":"index","translation_mm":[73.5,0.0,0.0],"exploded_translation_mm":[73.5,0.0,35.15]}

@@ -1,0 +1,22 @@
+{
+  "scenario_equation": "translation_energy",
+  "model_inputs_from_geometry": [
+    "mass_kg"
+  ],
+  "other_inputs": "Illustrative sensitivity inputs. No allowable forces or operating settings are implied.",
+  "catalogue_equation_ids": [
+    "bearing",
+    "energy"
+  ],
+  "mass_model": {
+    "mass_kg": 0.004494515046562046,
+    "centroid_m": [
+      -0.004062614568911368,
+      -8.127981521932064e-19,
+      -6.753666749369866e-20
+    ],
+    "method": "CAD net volume multiplied by the assigned density for each solid."
+  },
+  "independent_internal_dof_shown": 0,
+  "motion_type": "prescribed free-space path"
+}

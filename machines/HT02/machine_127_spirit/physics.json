@@ -1,0 +1,22 @@
+{
+  "scenario_equation": "slope",
+  "model_inputs_from_geometry": [
+    "span_m"
+  ],
+  "other_inputs": "Illustrative sensitivity inputs. No allowable forces or operating settings are implied.",
+  "catalogue_equation_ids": [
+    "slope",
+    "reversal"
+  ],
+  "mass_model": {
+    "mass_kg": 0.8131866419299636,
+    "centroid_m": [
+      0.007627916229489698,
+      7.743358950194829e-19,
+      4.1627773296515526e-06
+    ],
+    "method": "CAD net volume multiplied by the assigned density for each solid."
+  },
+  "independent_internal_dof_shown": 0,
+  "motion_type": "static"
+}

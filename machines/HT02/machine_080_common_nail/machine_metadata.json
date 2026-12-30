@@ -1,0 +1,51 @@
+{
+  "machine_id": "machine_080_common_nail",
+  "tool_id": "common_nail",
+  "name": "Common wire nail",
+  "group": "nail",
+  "origin": "Original parametric example",
+  "variant_dimensions": {
+    "under_head_mm": 63.5,
+    "shank_mm": 3.33,
+    "head_diameter_mm": 7.2,
+    "head_height_mm": 1.5
+  },
+  "frame": "Centred AABB, +Z up, mm. The mesh root converts axes and buffers use metres.",
+  "simplifications": "Conical point and axisymmetric head. Motion illustrates the line of entry only.",
+  "motions": {
+    "entry": {
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "angle_deg": 0,
+      "translation_mm": [
+        22.86,
+        0,
+        0
+      ],
+      "pivot_mm": [
+        -31.0,
+        0.0,
+        0.0
+      ],
+      "action": "Straight approach along the shank then withdrawal. No impact model."
+    }
+  },
+  "instances": 1,
+  "assets": {
+    "assembly": "assembly_full.step",
+    "scene": "assembly_full.glb",
+    "annotations": "cameras.json",
+    "parts": "instances.jsonl",
+    "physics": "physics.json",
+    "cases": "scenarios.csv"
+  },
+  "clip": {
+    "duration_s": 3,
+    "key_count": 97,
+    "law": "q(t) = (1 - cos(2 pi t / 3)) / 2. Multiply each specified angle and shift by q at sample times.",
+    "working_s": 1.5
+  }
+}

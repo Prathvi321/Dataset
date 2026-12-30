@@ -1,0 +1,22 @@
+{
+  "scenario_equation": "thread",
+  "model_inputs_from_geometry": [
+    "pitch_m"
+  ],
+  "other_inputs": "Illustrative sensitivity inputs. No allowable forces or operating settings are implied.",
+  "catalogue_equation_ids": [
+    "lead",
+    "pressure"
+  ],
+  "mass_model": {
+    "mass_kg": 0.001788164357134469,
+    "centroid_m": [
+      -0.004678869646031483,
+      5.4602488595751635e-06,
+      -5.836997692358469e-06
+    ],
+    "method": "CAD net volume multiplied by the assigned density for each solid."
+  },
+  "independent_internal_dof_shown": 0,
+  "motion_type": "prescribed free-space path"
+}

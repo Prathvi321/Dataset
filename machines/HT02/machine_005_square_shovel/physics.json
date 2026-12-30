@@ -1,0 +1,19 @@
+{
+  "scenario_equation": "payload_moment",
+  "model_inputs_from_geometry": [],
+  "other_inputs": "Illustrative sensitivity inputs. No allowable forces or operating settings are implied.",
+  "catalogue_equation_ids": [
+    "payload"
+  ],
+  "mass_model": {
+    "mass_kg": 2.486995655351794,
+    "centroid_m": [
+      0.213893711068671,
+      -1.3343592752314696e-17,
+      -0.006209161687207189
+    ],
+    "method": "CAD net volume multiplied by the assigned density for each solid."
+  },
+  "independent_internal_dof_shown": 0,
+  "motion_type": "static"
+}

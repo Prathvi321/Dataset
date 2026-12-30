@@ -1,0 +1,2 @@
+{"instance_id":"axe__haft_01","mask_id":1,"part_ref":"axe__haft","motion_group":"fixed","translation_mm":[-8.375000049999983,-46.250000050000025,0.0],"exploded_translation_mm":[-128.01500006599997,-46.250000050000025,0.0]}
+{"instance_id":"axe__head_01","mask_id":2,"part_ref":"axe__head","motion_group":"fixed","translation_mm":[321.62499994999996,0.0,0.0],"exploded_translation_mm":[345.55299995319996,0.0,0.0]}

@@ -1,0 +1,62 @@
+{"id":"D001","tool":"claw","designation":"Estwing E3-12C","properties":{"head_oz":12,"overall_mm":279},"source":"ham0"}
+{"id":"D002","tool":"claw","designation":"Estwing E3-16C","properties":{"head_oz":16,"overall_mm":330},"source":"ham0"}
+{"id":"D003","tool":"ball_peen","designation":"Estwing E3-16BP","properties":{"head_oz":16,"overall_mm":336.6},"source":"ham1"}
+{"id":"D004","tool":"club","designation":"Estwing B3-2LB","properties":{"head_lb":2,"overall_mm":267},"source":"ham2"}
+{"id":"D005","tool":"club","designation":"Estwing B3-3LB","properties":{"head_lb":3,"overall_mm":279},"source":"ham2"}
+{"id":"D006","tool":"club","designation":"Estwing B3-4LB","properties":{"head_lb":4,"overall_mm":279},"source":"ham2"}
+{"id":"D007","tool":"sledge","designation":"Fiskars IsoCore L","properties":{"nominal_lb":8,"nominal_length_in":36},"source":"sl0"}
+{"id":"D008","tool":"split_axe","designation":"Fiskars splitting axe, nominal length","properties":{"length_in":28},"source":"axe21"}
+{"id":"D009","tool":"split_axe","designation":"Fiskars splitting axe, nominal length","properties":{"length_in":36},"source":"axe22"}
+{"id":"D010","tool":"phillips","designation":"Wera Chiseldriver Set 1","properties":{"profile":"PH1","shaft_mm":80},"source":"sdriver3"}
+{"id":"D011","tool":"phillips","designation":"Wera Chiseldriver Set 1","properties":{"profile":"PH2","shaft_mm":100},"source":"sdriver3"}
+{"id":"D012","tool":"torx","designation":"Wera Chiseldriver Set 1","properties":{"profile":"TX20","shaft_mm":90},"source":"sdriver3"}
+{"id":"D013","tool":"torx","designation":"Wera Chiseldriver Set 1","properties":{"profile":"TX25","shaft_mm":100},"source":"sdriver3"}
+{"id":"D014","tool":"slotted","designation":"Wera Chiseldriver Set 1","properties":{"tip_thickness_mm":0.8,"tip_width_mm":4.5,"shaft_mm":90},"source":"sdriver3"}
+{"id":"D015","tool":"slotted","designation":"Wera Chiseldriver Set 1","properties":{"tip_thickness_mm":1,"tip_width_mm":5.5,"shaft_mm":100},"source":"sdriver3"}
+{"id":"D016","tool":"combination_pliers","designation":"Knipex 03 05 180","properties":{"overall_mm":180,"width_mm":52,"depth_mm":21},"source":"plier3"}
+{"id":"D017","tool":"ring_twelve","designation":"Stahlwille CORONA 23 41070607","properties":{"first_af_mm":6,"second_af_mm":7,"length_mm":170,"mass_g":41},"source":"wrench5"}
+{"id":"D018","tool":"ring_twelve","designation":"Stahlwille CORONA 23 41070809","properties":{"first_af_mm":8,"second_af_mm":9,"length_mm":179,"mass_g":49},"source":"wrench5"}
+{"id":"D019","tool":"ring_twelve","designation":"Stahlwille CORONA 23 41071011","properties":{"first_af_mm":10,"second_af_mm":11,"length_mm":188,"mass_g":66},"source":"wrench5"}
+{"id":"D020","tool":"combination_spanner","designation":"TEKTON 18279","properties":{"af_mm":10,"points_count":12},"source":"ring20"}
+{"id":"D021","tool":"combination_spanner","designation":"TEKTON 18283","properties":{"af_mm":13,"points_count":12},"source":"ring22"}
+{"id":"D022","tool":"combination_spanner","designation":"TEKTON 18287","properties":{"af_mm":17,"points_count":12},"source":"ring21"}
+{"id":"D023","tool":"crowfoot","designation":"TEKTON WCF14110","properties":{"af_mm":10,"drive_in":0.375,"steel":"4140 Cr-Mo","hardness_low_HRC":50,"hardness_high_HRC":53},"source":"wset0"}
+{"id":"D024","tool":"crowfoot","designation":"TEKTON WCF14117","properties":{"af_mm":17,"drive_in":0.375},"source":"wset1"}
+{"id":"D025","tool":"flare_crowfoot","designation":"TEKTON WCF16211","properties":{"af_mm":11,"drive_in":0.375},"source":"wrench0"}
+{"id":"D026","tool":"pipe_wrench","designation":"RIDGID 31035","properties":{"nominal_length_in":36,"pipe_capacity_in":5},"source":"pipe0"}
+{"id":"D027","tool":"common_nail","designation":"AWC 2015 appendix Table A1, common 6d","properties":{"length_in":2,"shank_in":0.113},"source":"nDims1"}
+{"id":"D028","tool":"common_nail","designation":"AWC 2015 appendix Table A1, common 8d","properties":{"length_in":2.5,"shank_in":0.131},"source":"nDims1"}
+{"id":"D029","tool":"common_nail","designation":"AWC 2015 appendix Table A1, common 10d","properties":{"length_in":3,"shank_in":0.148},"source":"nDims1"}
+{"id":"D030","tool":"common_nail","designation":"AWC 2015 appendix Table A1, common 12d","properties":{"length_in":3.25,"shank_in":0.148},"source":"nDims1"}
+{"id":"D031","tool":"common_nail","designation":"AWC 2015 appendix Table A1, common 16d","properties":{"length_in":3.5,"shank_in":0.162},"source":"nDims1"}
+{"id":"D032","tool":"roof_nail","designation":"Simpson Strong-Tie annular roofing nail, selected lengths","properties":{"length_choices_in":[2.5,3]},"source":"nail22"}
+{"id":"D033","tool":"dovetail_saw","designation":"Veritas CM220","properties":{"tpi":14,"blade_in":9.25,"thickness_in":0.02,"set_per_side_in":0.003},"source":"joiner0"}
+{"id":"D034","tool":"ryoba","designation":"Lee Valley traditional ryoba","properties":{"blade_in":9.5,"crosscut_tpi":17,"rip_tpi_at_haft":10,"rip_tpi_at_tip":7.5,"thickness_at_haft_in":0.03,"thickness_at_tip_in":0.016},"source":"sawJ0"}
+{"id":"D035","tool":"hacksaw_blade","designation":"Bahco Sandflex 3906-300-18-100-KS","properties":{"length_mm":300,"width_mm":13,"thickness_mm":0.65,"tpi":18},"source":"blade4"}
+{"id":"D036","tool":"hacksaw_blade","designation":"Bahco Sandflex 3906-300-24-100-KS","properties":{"length_mm":300,"width_mm":13,"thickness_mm":0.65,"tpi":24},"source":"blade4"}
+{"id":"D037","tool":"hacksaw_blade","designation":"Bahco Sandflex 3906-300-32-100-KS","properties":{"length_mm":300,"width_mm":13,"thickness_mm":0.65,"tpi":32},"source":"blade4"}
+{"id":"D038","tool":"snap","designation":"OLFA intermediate snap-off","properties":{"width_mm":12.5,"thickness_mm":0.45},"source":"blade21"}
+{"id":"D039","tool":"snap","designation":"OLFA HB-20","properties":{"width_mm":25,"thickness_mm":0.7},"source":"blade25"}
+{"id":"D040","tool":"rotary","designation":"OLFA manual rotary blade family","properties":{"diameter_choices_mm":[18,28,45,60]},"source":"ol1"}
+{"id":"D041","tool":"fabric_shears","designation":"Fiskars RazorEdge fabric shears","properties":{"overall_in":9},"source":"scissors3"}
+{"id":"D042","tool":"vernier","designation":"Mitutoyo 532-119","properties":{"lower_mm":0,"upper_mm":130,"graduation_mm":0.02,"stated_accuracy_plus_minus_mm":0.03},"source":"measure20"}
+{"id":"D043","tool":"vernier","designation":"Mitutoyo 532-120","properties":{"lower_mm":0,"upper_mm":180,"graduation_mm":0.02,"stated_accuracy_plus_minus_mm":0.03},"source":"measure20"}
+{"id":"D044","tool":"comb_square","designation":"Starrett 10MH-150","properties":{"blade_mm":150},"source":"measure31"}
+{"id":"D045","tool":"spirit","designation":"STABILA Type 70, normal orientation","properties":{"stated_accuracy_plus_minus_mm_per_m":0.5},"source":"measure2"}
+{"id":"D046","tool":"hose","designation":"Hultafors S","properties":{"compatible_hose_sizes_mm":[10,12],"scale_min_mm":0,"scale_max_mm":165},"source":"measure5"}
+{"id":"D047","tool":"balance","designation":"OHAUS TJ611","properties":{"readability_g":0.1},"source":"mass0"}
+{"id":"D048","tool":"firmer","designation":"Hirsch firmer chisel","properties":{"hardness_HRC":61,"blade_material":"high-carbon steel","handle_material":"hornbeam"},"source":"ch1"}
+{"id":"D049","tool":"mortise","designation":"Lie-Nielsen mortise chisel","properties":{"width_in":0.375,"bevel_deg":30,"steel":"A2","hardness_low_HRC":60,"hardness_high_HRC":62},"source":"ch2"}
+{"id":"D050","tool":"cape","designation":"Mayhew cape chisel","properties":{"edge_in":0.125},"source":"metal0"}
+{"id":"D051","tool":"cold","designation":"Stanley FatMax guarded cold chisel","properties":{"edge_in":1},"source":"other2"}
+{"id":"D052","tool":"diagonal","designation":"Knipex 74 02 180","properties":{"overall_mm":180,"width_mm":53,"depth_mm":21},"source":"sn0"}
+{"id":"D053","tool":"spade","designation":"Fiskars garden spade shovel","properties":{"overall_in":46},"source":"sp2"}
+{"id":"D054","tool":"sharp","designation":"Clover Black Gold applique and sharps No. 9","properties":{"size_code":"9","diameter_mm":0.53,"length_mm":34.9},"source":"ns1"}
+{"id":"D055","tool":"sharp","designation":"Clover Black Gold applique and sharps No. 10","properties":{"size_code":"10","diameter_mm":0.46,"length_mm":33.3},"source":"ns1"}
+{"id":"D056","tool":"sharp","designation":"Clover Black Gold applique and sharps No. 12","properties":{"size_code":"12","diameter_mm":0.46,"length_mm":28.8},"source":"ns1"}
+{"id":"D057","tool":"between","designation":"Clover Black Gold quilting No. 9","properties":{"size_code":"9","diameter_mm":0.56,"length_mm":27.3},"source":"ns0"}
+{"id":"D058","tool":"between","designation":"Clover Black Gold quilting No. 10","properties":{"size_code":"10","diameter_mm":0.56,"length_mm":25.8},"source":"ns0"}
+{"id":"D059","tool":"between","designation":"Clover Black Gold quilting No. 12","properties":{"size_code":"12","diameter_mm":0.51,"length_mm":22.7},"source":"ns0"}
+{"id":"D060","tool":"tapestry","designation":"Clover Gold Eye tapestry No. 18","properties":{"size_code":"18","diameter_mm":1.24,"length_mm":48.5},"source":"ns3"}
+{"id":"D061","tool":"tapestry","designation":"Clover Gold Eye tapestry No. 20","properties":{"size_code":"20","diameter_mm":1.07,"length_mm":45.5},"source":"ns3"}
+{"id":"D062","tool":"tapestry","designation":"Clover Gold Eye tapestry No. 22","properties":{"size_code":"22","diameter_mm":0.89,"length_mm":40},"source":"ns3"}

@@ -1,0 +1,20 @@
+{
+  "scenario_equation": "force_ratio",
+  "model_inputs_from_geometry": [],
+  "other_inputs": "Illustrative sensitivity inputs. No allowable forces or operating settings are implied.",
+  "catalogue_equation_ids": [
+    "lever",
+    "pressure"
+  ],
+  "mass_model": {
+    "mass_kg": 0.02101185460104744,
+    "centroid_m": [
+      0.008890902213681362,
+      6.3515509117253625e-22,
+      -1.774187732877115e-05
+    ],
+    "method": "CAD net volume multiplied by the assigned density for each solid."
+  },
+  "independent_internal_dof_shown": 1,
+  "motion_type": "coupled demonstration"
+}

@@ -1,0 +1,22 @@
+{
+  "scenario_equation": "strip",
+  "model_inputs_from_geometry": [
+    "width_m"
+  ],
+  "other_inputs": "Illustrative sensitivity inputs. No allowable forces or operating settings are implied.",
+  "catalogue_equation_ids": [
+    "bend",
+    "pressure"
+  ],
+  "mass_model": {
+    "mass_kg": 0.007060047410547382,
+    "centroid_m": [
+      -0.0022241076195316377,
+      -0.00016511574670992249,
+      -9.145611105038434e-07
+    ],
+    "method": "CAD net volume multiplied by the assigned density for each solid."
+  },
+  "independent_internal_dof_shown": 0,
+  "motion_type": "static"
+}

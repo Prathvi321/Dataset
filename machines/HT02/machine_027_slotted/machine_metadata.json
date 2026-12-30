@@ -1,0 +1,24 @@
+{
+  "machine_id": "machine_027_slotted",
+  "tool_id": "slotted",
+  "name": "Slotted screwdriver",
+  "group": "drivers",
+  "origin": "Original parametric example",
+  "variant_dimensions": {
+    "shaft_mm": 100,
+    "shaft_diameter_mm": 6,
+    "tip_family": "slot"
+  },
+  "frame": "Centred AABB, +Z up, mm. The mesh root converts axes and buffers use metres.",
+  "simplifications": "Simplified drive geometry for visual identification. Not a gauged standard bit. Retention inside the grip is idealised.",
+  "motions": {},
+  "instances": 3,
+  "assets": {
+    "assembly": "assembly_full.step",
+    "scene": "assembly_full.glb",
+    "annotations": "cameras.json",
+    "parts": "instances.jsonl",
+    "physics": "physics.json",
+    "cases": "scenarios.csv"
+  }
+}

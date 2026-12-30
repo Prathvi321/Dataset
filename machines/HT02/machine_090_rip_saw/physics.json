@@ -1,0 +1,22 @@
+{
+  "scenario_equation": "intervals",
+  "model_inputs_from_geometry": [
+    "pitch_m"
+  ],
+  "other_inputs": "Illustrative sensitivity inputs. No allowable forces or operating settings are implied.",
+  "catalogue_equation_ids": [
+    "pitch",
+    "kerf"
+  ],
+  "mass_model": {
+    "mass_kg": 0.5367296756525792,
+    "centroid_m": [
+      -0.06022517937620924,
+      -0.009484939400651276,
+      -0.00043753027664281385
+    ],
+    "method": "CAD net volume multiplied by the assigned density for each solid."
+  },
+  "independent_internal_dof_shown": 0,
+  "motion_type": "static"
+}

@@ -1,0 +1,25 @@
+{
+  "machine_id": "machine_051_crowfoot",
+  "tool_id": "crowfoot",
+  "name": "Open crowfoot wrench",
+  "group": "wrench",
+  "origin": "Original parametric example",
+  "variant_dimensions": {
+    "across_flats_mm": 17,
+    "drive_mm": 9.525,
+    "offset_mm": 27,
+    "thickness_mm": 9
+  },
+  "frame": "Centred AABB, +Z up, mm. The mesh root converts axes and buffers use metres.",
+  "simplifications": "Nominal flat-to-flat openings. No allowance for coatings or running clearance.",
+  "motions": {},
+  "instances": 1,
+  "assets": {
+    "assembly": "assembly_full.step",
+    "scene": "assembly_full.glb",
+    "annotations": "cameras.json",
+    "parts": "instances.jsonl",
+    "physics": "physics.json",
+    "cases": "scenarios.csv"
+  }
+}

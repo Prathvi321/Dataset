@@ -1,0 +1,70 @@
+{
+  "machine_id": "machine_153_g_clamp",
+  "tool_id": "g_clamp",
+  "name": "G-clamp",
+  "group": "bench",
+  "origin": "Original parametric example",
+  "variant_dimensions": {
+    "major_diameter_mm": 12,
+    "pitch_mm": 2,
+    "starts": 1,
+    "nominal_initial_gap_mm": 12
+  },
+  "frame": "Centred AABB, +Z up, mm. The mesh root converts axes and buffers use metres.",
+  "simplifications": "Kinematic study. Short threaded section of the spindle passes through an ideal guide bore. Internal female threads and pad retention omitted.",
+  "motions": {
+    "spindle": {
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "angle_deg": 1080,
+      "translation_mm": [
+        6,
+        0,
+        0
+      ],
+      "pivot_mm": [
+        63.00000005,
+        28.0,
+        0.0
+      ],
+      "action": "Three screw turns produce 6 mm free closure in this ideal guide."
+    },
+    "pad": {
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "angle_deg": 0,
+      "translation_mm": [
+        6,
+        0,
+        0
+      ],
+      "pivot_mm": [
+        63.00000005,
+        28.0,
+        0.0
+      ],
+      "action": "The swivel pad follows the moving spindle without rotating."
+    }
+  },
+  "instances": 4,
+  "assets": {
+    "assembly": "assembly_full.step",
+    "scene": "assembly_full.glb",
+    "annotations": "cameras.json",
+    "parts": "instances.jsonl",
+    "physics": "physics.json",
+    "cases": "scenarios.csv"
+  },
+  "clip": {
+    "duration_s": 3,
+    "key_count": 97,
+    "law": "q(t) = (1 - cos(2 pi t / 3)) / 2. Multiply each specified angle and shift by q at sample times.",
+    "working_s": 1.5
+  }
+}

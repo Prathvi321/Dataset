@@ -1,0 +1,24 @@
+{
+  "machine_id": "machine_107_plane_iron",
+  "tool_id": "plane_iron",
+  "name": "Hand-plane iron",
+  "group": "blade",
+  "origin": "Original parametric example",
+  "variant_dimensions": {
+    "iron_mm": 150,
+    "width_mm": 50,
+    "thickness_mm": 3
+  },
+  "frame": "Centred AABB, +Z up, mm. The mesh root converts axes and buffers use metres.",
+  "simplifications": "Slotted iron. Final honing and cap iron excluded.",
+  "motions": {},
+  "instances": 1,
+  "assets": {
+    "assembly": "assembly_full.step",
+    "scene": "assembly_full.glb",
+    "annotations": "cameras.json",
+    "parts": "instances.jsonl",
+    "physics": "physics.json",
+    "cases": "scenarios.csv"
+  }
+}

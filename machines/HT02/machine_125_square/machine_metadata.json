@@ -1,0 +1,25 @@
+{
+  "machine_id": "machine_125_square",
+  "tool_id": "square",
+  "name": "Try square",
+  "group": "measure",
+  "origin": "Original parametric example",
+  "variant_dimensions": {
+    "length_mm": 200,
+    "scale_width_mm": 20,
+    "thickness_mm": 1.35,
+    "division_mm": 1
+  },
+  "frame": "Centred AABB, +Z up, mm. The mesh root converts axes and buffers use metres.",
+  "simplifications": "Engraved one-millimetre divisions. Numeric printing and traceable calibration excluded.",
+  "motions": {},
+  "instances": 2,
+  "assets": {
+    "assembly": "assembly_full.step",
+    "scene": "assembly_full.glb",
+    "annotations": "cameras.json",
+    "parts": "instances.jsonl",
+    "physics": "physics.json",
+    "cases": "scenarios.csv"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "scenario_equation": "wedge",
+  "model_inputs_from_geometry": [],
+  "other_inputs": "Illustrative sensitivity inputs. No allowable forces or operating settings are implied.",
+  "catalogue_equation_ids": [
+    "wedge"
+  ],
+  "mass_model": {
+    "mass_kg": 0.15803131662777406,
+    "centroid_m": [
+      0.002141557057961638,
+      4.0895589662694044e-20,
+      -0.00010468381118276923
+    ],
+    "method": "CAD net volume multiplied by the assigned density for each solid."
+  },
+  "independent_internal_dof_shown": 0,
+  "motion_type": "static"
+}

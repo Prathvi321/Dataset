@@ -1,0 +1,25 @@
+{
+  "machine_id": "machine_105_hacksaw_blade",
+  "tool_id": "hacksaw_blade",
+  "name": "Bi-metal hacksaw blade",
+  "group": "blade",
+  "origin": "Original parametric example",
+  "variant_dimensions": {
+    "pin_spacing_mm": 250,
+    "tpi": 18,
+    "plate_mm": 0.6,
+    "blade_body_width_mm": 13
+  },
+  "frame": "Centred AABB, +Z up, mm. The mesh root converts axes and buffers use metres.",
+  "simplifications": "Nominal pin spacing. Straight tooth line. Tooth set, blade tension and adjuster omitted.",
+  "motions": {},
+  "instances": 1,
+  "assets": {
+    "assembly": "assembly_full.step",
+    "scene": "assembly_full.glb",
+    "annotations": "cameras.json",
+    "parts": "instances.jsonl",
+    "physics": "physics.json",
+    "cases": "scenarios.csv"
+  }
+}

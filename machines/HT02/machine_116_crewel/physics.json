@@ -1,0 +1,19 @@
+{
+  "scenario_equation": "contact",
+  "model_inputs_from_geometry": [],
+  "other_inputs": "Illustrative sensitivity inputs. No allowable forces or operating settings are implied.",
+  "catalogue_equation_ids": [
+    "pressure"
+  ],
+  "mass_model": {
+    "mass_kg": 0.00015064739647116496,
+    "centroid_m": [
+      -0.0029252427349260196,
+      1.1066150358865716e-12,
+      -1.8021190623465006e-20
+    ],
+    "method": "CAD net volume multiplied by the assigned density for each solid."
+  },
+  "independent_internal_dof_shown": 0,
+  "motion_type": "static"
+}

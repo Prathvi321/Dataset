@@ -1,0 +1,52 @@
+{
+  "name": "saw_plate",
+  "part_ref": "tenon_saw__saw_plate",
+  "role": "A thin plate carries the repeated working teeth along its lower edge.",
+  "material_id": "alloy",
+  "finish": "steel",
+  "extents_mm": [
+    325.0,
+    93.016,
+    0.7200000000000136
+  ],
+  "centroid_local_mm": [
+    0.38034611220888337,
+    0.26963130140227065,
+    5.898388396947113e-15
+  ],
+  "volume_mm3": 21592.554209853566,
+  "surface_area_mm2": 60689.962827824034,
+  "mass_kg": 0.1695015505473505,
+  "camera": {
+    "image": "iso.png",
+    "width_px": 640,
+    "height_px": 640,
+    "projection": "orthographic",
+    "frame_width_mm": 388.2738419592395,
+    "camera_position_mm": [
+      209.44381591813524,
+      -333.8672148868476,
+      569.5402011808942
+    ],
+    "target_mm": [
+      -1.4941573470103183e-14,
+      0.508000000000009,
+      1.7068996493747436e-15
+    ],
+    "camera_right": [
+      0.8987386709675123,
+      0.431656730288097,
+      -0.07707962444471851
+    ],
+    "camera_up": [
+      -0.31763067940933726,
+      0.7620798534463425,
+      0.5642207444512863
+    ],
+    "towards_camera": [
+      0.3022905106110884,
+      -0.482604148519457,
+      0.8220180551705036
+    ]
+  }
+}

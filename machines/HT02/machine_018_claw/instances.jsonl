@@ -1,0 +1,2 @@
+{"instance_id":"claw__haft_01","mask_id":1,"part_ref":"claw__haft","motion_group":"fixed","translation_mm":[0.0,-3.8700000500000087,0.0],"exploded_translation_mm":[-51.76,-3.8700000500000087,0.0]}
+{"instance_id":"claw__head_01","mask_id":2,"part_ref":"claw__head","motion_group":"fixed","translation_mm":[137.30499999999998,0.0,0.0],"exploded_translation_mm":[147.65699999999998,0.0,0.0]}

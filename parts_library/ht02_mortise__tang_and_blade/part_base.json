@@ -1,0 +1,52 @@
+{
+  "name": "tang_and_blade",
+  "part_ref": "mortise__tang_and_blade",
+  "role": "Transfers force through the shoulder to the shaped working profile.",
+  "material_id": "alloy",
+  "finish": "steel",
+  "extents_mm": [
+    162.0000001,
+    20.0,
+    20.0
+  ],
+  "centroid_local_mm": [
+    0.5330688951973741,
+    1.6660861507098357e-16,
+    -0.20779453061250514
+  ],
+  "volume_mm3": 19233.985811074384,
+  "surface_area_mm2": 7293.505284427054,
+  "mass_kg": 0.15098678861693393,
+  "camera": {
+    "image": "iso.png",
+    "width_px": 640,
+    "height_px": 640,
+    "projection": "orthographic",
+    "frame_width_mm": 175.55528618902542,
+    "camera_position_mm": [
+      93.6189875016853,
+      -149.08662472953864,
+      250.55535537177127
+    ],
+    "target_mm": [
+      0.6045283748695383,
+      -0.5898566498853985,
+      -2.3787001485172157
+    ],
+    "camera_right": [
+      0.8987386709675123,
+      0.431656730288097,
+      -0.07707962444471851
+    ],
+    "camera_up": [
+      -0.31763067940933726,
+      0.7620798534463425,
+      0.5642207444512863
+    ],
+    "towards_camera": [
+      0.3022905106110884,
+      -0.482604148519457,
+      0.8220180551705036
+    ]
+  }
+}

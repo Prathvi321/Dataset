@@ -1,0 +1,2 @@
+{"instance_id":"hatchet__haft_01","mask_id":1,"part_ref":"hatchet__haft","motion_group":"fixed","translation_mm":[-6.245000049999987,-35.00000005000002,0.0],"exploded_translation_mm":[-66.48340006599999,-35.00000005000002,0.0]}
+{"instance_id":"hatchet__head_01","mask_id":2,"part_ref":"hatchet__head","motion_group":"fixed","translation_mm":[148.53499994999999,0.0,0.0],"exploded_translation_mm":[160.5826799532,0.0,0.0]}

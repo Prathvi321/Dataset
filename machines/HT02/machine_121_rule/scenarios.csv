@@ -1,0 +1,4 @@
+case_id,length_m,alpha_per_K,change_K,length_change_m
+C01,0.15,1.2e-05,-10,-1.8e-05
+C02,0.15,1.2e-05,10,1.8e-05
+C03,0.15,1.2e-05,25,4.4999999999999996e-05

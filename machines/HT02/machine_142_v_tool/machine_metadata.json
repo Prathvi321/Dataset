@@ -1,0 +1,25 @@
+{
+  "machine_id": "machine_142_v_tool",
+  "tool_id": "v_tool",
+  "name": "V parting tool",
+  "group": "chisel",
+  "origin": "Original parametric example",
+  "variant_dimensions": {
+    "working_width_mm": 14,
+    "stock_mm": 2.6,
+    "projection_nominal_mm": 102,
+    "tang_diameter_mm": 8
+  },
+  "frame": "Centred AABB, +Z up, mm. The mesh root converts axes and buffers use metres.",
+  "simplifications": "Representative profile. Cutting land and ferrule fit simplified. No sharpening tolerance.",
+  "motions": {},
+  "instances": 3,
+  "assets": {
+    "assembly": "assembly_full.step",
+    "scene": "assembly_full.glb",
+    "annotations": "cameras.json",
+    "parts": "instances.jsonl",
+    "physics": "physics.json",
+    "cases": "scenarios.csv"
+  }
+}

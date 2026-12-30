@@ -1,0 +1,70 @@
+{
+  "machine_id": "machine_036_combination_pliers",
+  "tool_id": "combination_pliers",
+  "name": "Combination pliers",
+  "group": "grip",
+  "origin": "Original parametric example",
+  "variant_dimensions": {
+    "pivot_diameter_mm": 7.0,
+    "plate_mm": 6.5,
+    "tip_station_mm": 44,
+    "angular_change_per_arm_deg": 10
+  },
+  "frame": "Centred AABB, +Z up, mm. The mesh root converts axes and buffers use metres.",
+  "simplifications": "Two rigid offset layers with an integral pin head. Jaw meeting, cutting bevels, serrations and elastic blade set are idealised. The animation is an opening cycle.",
+  "motions": {
+    "leaf_1": {
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "angle_deg": 10,
+      "translation_mm": [
+        0,
+        0,
+        0
+      ],
+      "pivot_mm": [
+        41.23057908098865,
+        0.0,
+        1.7763568394002505e-15
+      ],
+      "action": "Open this arm about the common pin and return."
+    },
+    "leaf_2": {
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "angle_deg": -10,
+      "translation_mm": [
+        0,
+        0,
+        0
+      ],
+      "pivot_mm": [
+        41.23057908098865,
+        0.0,
+        1.7763568394002505e-15
+      ],
+      "action": "Open this arm about the common pin and return."
+    }
+  },
+  "instances": 5,
+  "assets": {
+    "assembly": "assembly_full.step",
+    "scene": "assembly_full.glb",
+    "annotations": "cameras.json",
+    "parts": "instances.jsonl",
+    "physics": "physics.json",
+    "cases": "scenarios.csv"
+  },
+  "clip": {
+    "duration_s": 3,
+    "key_count": 97,
+    "law": "q(t) = (1 - cos(2 pi t / 3)) / 2. Multiply each specified angle and shift by q at sample times.",
+    "working_s": 1.5
+  }
+}

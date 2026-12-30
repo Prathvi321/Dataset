@@ -1,0 +1,3 @@
+{"instance_id":"v_tool__handle_01","mask_id":1,"part_ref":"bench__handle","motion_group":"fixed","translation_mm":[-50.75000000000001,0.0,0.0],"exploded_translation_mm":[-78.59,0.0,0.0]}
+{"instance_id":"v_tool__ferrule_01","mask_id":2,"part_ref":"bench__ferrule","motion_group":"fixed","translation_mm":[0.7499999999999929,0.0,0.0],"exploded_translation_mm":[0.7499999999999929,22.272000000000002,0.0]}
+{"instance_id":"v_tool__tang_and_blade_01","mask_id":3,"part_ref":"v_tool__tang_and_blade","motion_group":"fixed","translation_mm":[43.0,0.0,0.0],"exploded_translation_mm":[63.879999999999995,0.0,0.0]}

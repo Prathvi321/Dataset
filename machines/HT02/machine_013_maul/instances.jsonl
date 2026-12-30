@@ -1,0 +1,2 @@
+{"instance_id":"maul__haft_01","mask_id":1,"part_ref":"maul__haft","motion_group":"fixed","translation_mm":[-10.682500049999987,-59.500000050000025,7.105427357601002e-15],"exploded_translation_mm":[-155.94090006599998,-59.500000050000025,7.105427357601002e-15]}
+{"instance_id":"maul__head_01","mask_id":2,"part_ref":"maul__head","motion_group":"fixed","translation_mm":[388.09749995,0.0,0.0],"exploded_translation_mm":[417.14917995319996,0.0,0.0]}

@@ -1,0 +1,23 @@
+{
+  "machine_id": "machine_101_hook_blade",
+  "tool_id": "hook_blade",
+  "name": "Hook cutting blade",
+  "group": "blade",
+  "origin": "Original parametric example",
+  "variant_dimensions": {
+    "width_mm": 17,
+    "thickness_mm": 0.6
+  },
+  "frame": "Centred AABB, +Z up, mm. The mesh root converts axes and buffers use metres.",
+  "simplifications": "Hook and retention features shown in plan. Cutting grind omitted.",
+  "motions": {},
+  "instances": 1,
+  "assets": {
+    "assembly": "assembly_full.step",
+    "scene": "assembly_full.glb",
+    "annotations": "cameras.json",
+    "parts": "instances.jsonl",
+    "physics": "physics.json",
+    "cases": "scenarios.csv"
+  }
+}

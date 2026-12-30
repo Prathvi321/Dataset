@@ -1,0 +1,162 @@
+[
+  {
+    "tool_id": "combination_pliers",
+    "channels": 4,
+    "samples_checked": 388
+  },
+  {
+    "tool_id": "long_nose",
+    "channels": 4,
+    "samples_checked": 388
+  },
+  {
+    "tool_id": "diagonal",
+    "channels": 4,
+    "samples_checked": 388
+  },
+  {
+    "tool_id": "ratchet_ring",
+    "channels": 1,
+    "samples_checked": 97
+  },
+  {
+    "tool_id": "ratchet",
+    "channels": 1,
+    "samples_checked": 97
+  },
+  {
+    "tool_id": "wood_screw",
+    "channels": 2,
+    "samples_checked": 194
+  },
+  {
+    "tool_id": "chipboard",
+    "channels": 2,
+    "samples_checked": 194
+  },
+  {
+    "tool_id": "machine",
+    "channels": 2,
+    "samples_checked": 194
+  },
+  {
+    "tool_id": "socket_cap",
+    "channels": 2,
+    "samples_checked": 194
+  },
+  {
+    "tool_id": "flat_head",
+    "channels": 2,
+    "samples_checked": 194
+  },
+  {
+    "tool_id": "self_tapping",
+    "channels": 2,
+    "samples_checked": 194
+  },
+  {
+    "tool_id": "lag",
+    "channels": 2,
+    "samples_checked": 194
+  },
+  {
+    "tool_id": "set_screw",
+    "channels": 2,
+    "samples_checked": 194
+  },
+  {
+    "tool_id": "drywall",
+    "channels": 2,
+    "samples_checked": 194
+  },
+  {
+    "tool_id": "hex_bolt",
+    "channels": 2,
+    "samples_checked": 194
+  },
+  {
+    "tool_id": "hex_full",
+    "channels": 2,
+    "samples_checked": 194
+  },
+  {
+    "tool_id": "carriage",
+    "channels": 2,
+    "samples_checked": 194
+  },
+  {
+    "tool_id": "flange_bolt",
+    "channels": 2,
+    "samples_checked": 194
+  },
+  {
+    "tool_id": "stud",
+    "channels": 2,
+    "samples_checked": 194
+  },
+  {
+    "tool_id": "common_nail",
+    "channels": 1,
+    "samples_checked": 97
+  },
+  {
+    "tool_id": "box_nail",
+    "channels": 1,
+    "samples_checked": 97
+  },
+  {
+    "tool_id": "finish_nail",
+    "channels": 1,
+    "samples_checked": 97
+  },
+  {
+    "tool_id": "brad",
+    "channels": 1,
+    "samples_checked": 97
+  },
+  {
+    "tool_id": "ring_nail",
+    "channels": 1,
+    "samples_checked": 97
+  },
+  {
+    "tool_id": "roof_nail",
+    "channels": 1,
+    "samples_checked": 97
+  },
+  {
+    "tool_id": "duplex_nail",
+    "channels": 1,
+    "samples_checked": 97
+  },
+  {
+    "tool_id": "tack",
+    "channels": 1,
+    "samples_checked": 97
+  },
+  {
+    "tool_id": "scissors",
+    "channels": 4,
+    "samples_checked": 388
+  },
+  {
+    "tool_id": "fabric_shears",
+    "channels": 4,
+    "samples_checked": 388
+  },
+  {
+    "tool_id": "embroidery_snips",
+    "channels": 4,
+    "samples_checked": 388
+  },
+  {
+    "tool_id": "tin_snips",
+    "channels": 4,
+    "samples_checked": 388
+  },
+  {
+    "tool_id": "g_clamp",
+    "channels": 5,
+    "samples_checked": 485
+  }
+]

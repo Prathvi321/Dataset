@@ -1,0 +1,22 @@
+{
+  "scenario_equation": "translation_energy",
+  "model_inputs_from_geometry": [
+    "mass_kg"
+  ],
+  "other_inputs": "Illustrative sensitivity inputs. No allowable forces or operating settings are implied.",
+  "catalogue_equation_ids": [
+    "wedge",
+    "energy"
+  ],
+  "mass_model": {
+    "mass_kg": 4.612036368661224,
+    "centroid_m": [
+      0.304615081435025,
+      -0.00807637204130928,
+      8.492570241044105e-19
+    ],
+    "method": "CAD net volume multiplied by the assigned density for each solid."
+  },
+  "independent_internal_dof_shown": 0,
+  "motion_type": "static"
+}

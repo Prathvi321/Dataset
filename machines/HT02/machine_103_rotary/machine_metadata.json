@@ -1,0 +1,24 @@
+{
+  "machine_id": "machine_103_rotary",
+  "tool_id": "rotary",
+  "name": "Hand rotary fabric blade",
+  "group": "blade",
+  "origin": "Original parametric example",
+  "variant_dimensions": {
+    "outside_diameter_mm": 45,
+    "hub_bore_mm": 8,
+    "thickness_mm": 0.35
+  },
+  "frame": "Centred AABB, +Z up, mm. The mesh root converts axes and buffers use metres.",
+  "simplifications": "Nominal disc with keyed hub. No guard or handle.",
+  "motions": {},
+  "instances": 1,
+  "assets": {
+    "assembly": "assembly_full.step",
+    "scene": "assembly_full.glb",
+    "annotations": "cameras.json",
+    "parts": "instances.jsonl",
+    "physics": "physics.json",
+    "cases": "scenarios.csv"
+  }
+}

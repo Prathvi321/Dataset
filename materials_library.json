@@ -233,5 +233,333 @@
       "S09",
       "S10"
     ]
+  },
+  "carbon": {
+    "name": "Carbon steel",
+    "mechanism": "Carbon content and cooling history influence attainable hardness. A quenched, tempered edge can resist local deformation while a softer body tolerates forming.",
+    "tradeoff": "A thin hard edge can chip. Mild sheet can dent or roll. Bare steel rusts in moisture.",
+    "care": "Choose heat treatment for the function. Dry after use and protect exposed metal as permitted.",
+    "context": [
+      "met21"
+    ],
+    "visual_materials": {
+      "blue": {
+        "display_srgb_hex": "225776",
+        "assumed_density_kg_m3": 7850
+      },
+      "satin": {
+        "display_srgb_hex": "838fa2",
+        "assumed_density_kg_m3": 7850
+      },
+      "dark": {
+        "display_srgb_hex": "1c2934",
+        "assumed_density_kg_m3": 7850
+      }
+    }
+  },
+  "forged": {
+    "name": "Forged and heat-treated steel",
+    "mechanism": "Hot working shapes the load path. Local hardening and tempering can give a hard working face and a tougher eye or web.",
+    "tradeoff": "Forging alone implies no hardness or impact rating. Sharp section changes concentrate stress.",
+    "care": "Reject cracked or spalled heads. Inspect the eye and neck as well as the face.",
+    "context": [
+      "cc2",
+      "met20"
+    ],
+    "visual_materials": {
+      "black": {
+        "display_srgb_hex": "46596c",
+        "assumed_density_kg_m3": 7850
+      }
+    }
+  },
+  "tool": {
+    "name": "Tool steel",
+    "mechanism": "Carbides can resist abrasive wear. Tempered martensite supports an edge. Fine microstructures help support small bevels.",
+    "tradeoff": "A high wear grade may take longer to hone. Reducing included angle leaves less metal supporting the edge.",
+    "care": "Match steel, edge geometry and sharpening medium. The cited A2 chisel is one treatment example.",
+    "context": [
+      "ch2",
+      "met21"
+    ],
+    "visual_materials": {
+      "edge": {
+        "display_srgb_hex": "869cac",
+        "assumed_density_kg_m3": 7800
+      }
+    }
+  },
+  "alloy": {
+    "name": "Heat-treated low-alloy steel",
+    "mechanism": "Chromium, vanadium or molybdenum additions can alter hardenability, grain size or temper response. A tough core is valuable under cyclic torque.",
+    "tradeoff": "An alloy label alone cannot predict allowable torque. Thin sections, wear and heat treatment also matter.",
+    "care": "Inspect sockets and bits for twist or cracks. Select by tested application and fit.",
+    "context": [
+      "wset0",
+      "plier3",
+      "met20"
+    ],
+    "visual_materials": {
+      "steel": {
+        "display_srgb_hex": "9eb3c5",
+        "assumed_density_kg_m3": 7850
+      }
+    }
+  },
+  "spring": {
+    "name": "Spring-tempered steel",
+    "mechanism": "A high elastic limit permits repeated bending and return. Geometry sets most of the compliance for a given steel modulus.",
+    "tradeoff": "A scratch creates local stress and can start fatigue cracking. Overtravel can leave permanent set.",
+    "care": "Keep edges smooth and replace kinked tapes, bent tines or distorted springs.",
+    "context": [
+      "force2",
+      "met20"
+    ]
+  },
+  "stainless": {
+    "name": "Stainless steel family",
+    "mechanism": "A chromium-rich passive surface limits corrosion. Hardenable martensitic cutting grades and many austenitic fastener grades respond differently to heat treatment.",
+    "tradeoff": "Chloride exposure can cause pitting. Some similar stainless thread pairs gall in sliding contact.",
+    "care": "Choose the grade for environment and hardness. Follow the specified lubricant and tightening procedure together.",
+    "context": [
+      "steel0",
+      "steel3",
+      "bolt0"
+    ],
+    "visual_materials": {
+      "bright": {
+        "display_srgb_hex": "d3dee6",
+        "assumed_density_kg_m3": 7900
+      }
+    }
+  },
+  "case": {
+    "name": "Steel with a hardened surface",
+    "mechanism": "A controlled hardness gradient can increase surface wear resistance while preserving a tougher interior. The case depth matters on thin threads.",
+    "tradeoff": "A shallow or brittle layer can crack under bending. A hard point is no assurance of body toughness.",
+    "care": "Check the specified fastener process. Hardened masonry fasteners may instead be through-hardened.",
+    "context": [
+      "met20",
+      "screw0"
+    ]
+  },
+  "ht02_wire": {
+    "name": "Plain drawn steel wire stock",
+    "mechanism": "Drawing reduces section and can work-harden stock. Heading and point forming set local geometry on a wire nail.",
+    "tradeoff": "Long slender shanks can bend. Smooth surfaces depend heavily on wood contact for withdrawal resistance.",
+    "care": "Specify actual shank and coating. Avoid bent or badly corroded fasteners.",
+    "context": [
+      "nail20",
+      "nail0"
+    ],
+    "visual_materials": {
+      "wire": {
+        "display_srgb_hex": "a8b4bd",
+        "assumed_density_kg_m3": 7850
+      }
+    }
+  },
+  "shot": {
+    "name": "Loose metallic shot",
+    "mechanism": "Many small moving particles exchange momentum after initial impact. Sliding, collisions and casing deformation dissipate energy.",
+    "tradeoff": "Fill amount and shell compliance affect rebound. This is a moving fill material, not a solid striking face.",
+    "care": "Discard a leaking or cracked head. Do not assume zero rebound.",
+    "context": [
+      "cls0",
+      "v0"
+    ]
+  },
+  "bimetal": {
+    "name": "Bi-metal saw strip",
+    "mechanism": "A hard high-speed steel tooth line can be bonded to a flexible steel back, separating edge wear resistance from bending endurance.",
+    "tradeoff": "Tooth overload can strip the cutting line even if the back survives bending.",
+    "care": "Match pitch and tension to the job. Replace strips with missing teeth or cracked joints.",
+    "context": [
+      "blade4"
+    ]
+  },
+  "ductile": {
+    "name": "Ductile cast iron",
+    "mechanism": "Graphite nodules are less severe stress raisers than long graphite flakes. Casting permits deep ribs and complex frames.",
+    "tradeoff": "A casting can still crack under shock or side load. Steel, aluminium and other iron grades are separate frame options.",
+    "care": "Inspect corners and threads. Never extend a clamp handle to force a frame closed.",
+    "context": [
+      "clamp0"
+    ]
+  },
+  "al": {
+    "name": "Aluminium alloy",
+    "mechanism": "Low density makes deep extrusions feasible at manageable mass. A native oxide film protects many surfaces.",
+    "tradeoff": "At equal geometry aluminium is generally more flexible than steel. Contact with dissimilar wet metals can accelerate corrosion.",
+    "care": "Use section depth to gain stiffness. Check dented datum faces and tube locks.",
+    "context": [
+      "metalal0",
+      "composite0"
+    ],
+    "visual_materials": {
+      "silver": {
+        "display_srgb_hex": "c5cfdb",
+        "assumed_density_kg_m3": 2700
+      }
+    }
+  },
+  "ht02_brass": {
+    "name": "Copper-zinc alloy",
+    "mechanism": "Composition and processing control formability and machinability. Dense brass is useful for small weights, rollers and ferrules.",
+    "tradeoff": "Soft grades mark easily. Some environments promote selective zinc loss or stress corrosion.",
+    "care": "Choose grade for exposure. Keep sliding faces free of grit and check ferrules for splits.",
+    "context": [
+      "metalb0"
+    ],
+    "visual_materials": {
+      "brass": {
+        "display_srgb_hex": "dca550",
+        "assumed_density_kg_m3": 8450
+      },
+      "copper": {
+        "display_srgb_hex": "b97044",
+        "assumed_density_kg_m3": 8500
+      }
+    }
+  },
+  "zinc": {
+    "name": "Zinc coating on steel",
+    "mechanism": "A barrier limits moisture access. Zinc can also corrode preferentially to protect electrically connected small exposed steel areas.",
+    "tradeoff": "Protection is consumed. Coating thickness and chemistry affect thread fit, friction and compatibility with treated wood.",
+    "care": "Select a specified coating system for the environment. Electroplated and hot-dip finishes differ.",
+    "context": [
+      "grades1",
+      "bolt0"
+    ]
+  },
+  "nickel": {
+    "name": "Nickel surface finish",
+    "mechanism": "A smooth deposited surface can reduce roughness and isolate the substrate while the coating stays intact.",
+    "tradeoff": "Wear or pores expose underlying steel. Nickel contact may be unsuitable for a sensitive user.",
+    "care": "Replace rough needles and check maker declarations for nickel-free alternatives where needed.",
+    "context": [
+      "needle1"
+    ]
+  },
+  "ht02_wood": {
+    "name": "Straight-grained hardwood",
+    "mechanism": "Long fibres carry axial tension and compression efficiently. Grain direction affects stiffness and splitting. Moisture movement is anisotropic.",
+    "tradeoff": "Runout across an axe eye weakens the load path. Shrinkage can loosen a wedged handle.",
+    "care": "Inspect grain, splits and fit. Store away from moisture extremes. Species and grain both matter.",
+    "context": [
+      "wood0",
+      "earth2"
+    ],
+    "visual_materials": {
+      "wood": {
+        "display_srgb_hex": "ce8848",
+        "assumed_density_kg_m3": 720
+      },
+      "ash": {
+        "display_srgb_hex": "e5b876",
+        "assumed_density_kg_m3": 690
+      }
+    }
+  },
+  "glass": {
+    "name": "Glass-fibre reinforced polymer",
+    "mechanism": "Fibres carry much of the axial load and the resin transfers shear between them. Orientation and wall layup determine bending behaviour.",
+    "tradeoff": "Impact can cause hidden delamination or exposed fibres. A glass composite tool is not automatically electrically insulated.",
+    "care": "Check for whitening, cracks and splinters. Reject damage and keep pole tools away from lines.",
+    "context": [
+      "composite1",
+      "levelmore0"
+    ]
+  },
+  "poly": {
+    "name": "Moulded polymer",
+    "mechanism": "A rigid polymer can locate parts and a softer overmould can improve grip and distribute contact pressure.",
+    "tradeoff": "Creep under sustained load changes fits. Heat, UV and solvents affect grades differently.",
+    "care": "Inspect for looseness, cracks or tackiness. Treat handle coverings as ordinary grips.",
+    "context": [
+      "cc0",
+      "polymer0"
+    ],
+    "visual_materials": {
+      "red": {
+        "display_srgb_hex": "eb532d",
+        "assumed_density_kg_m3": 1140
+      },
+      "teal": {
+        "display_srgb_hex": "008d92",
+        "assumed_density_kg_m3": 1100
+      },
+      "yellow": {
+        "display_srgb_hex": "ffb926",
+        "assumed_density_kg_m3": 1090
+      }
+    }
+  },
+  "rubber": {
+    "name": "Elastomer",
+    "mechanism": "Large recoverable strains enlarge contact area. Viscoelastic hysteresis can dissipate part of an impact.",
+    "tradeoff": "Hardness and rebound vary with formulation and temperature. Some compounds transfer colour or swell in oil.",
+    "care": "Test on scrap and replace cracked or detached faces.",
+    "context": [
+      "v0",
+      "force2"
+    ],
+    "visual_materials": {
+      "grip": {
+        "display_srgb_hex": "23303b",
+        "assumed_density_kg_m3": 1130
+      }
+    }
+  },
+  "nylon": {
+    "name": "Polyamide",
+    "mechanism": "Toughness and elastic recovery support flexible cords and interference inserts. Absorbed water affects dimensions and stiffness.",
+    "tradeoff": "Humidity, temperature and sustained stress affect fit and creep. Reuse can reduce insert drag.",
+    "care": "Inspect loaded cord and use the specified nut replacement rule.",
+    "context": [
+      "polymer0",
+      "bolt0"
+    ]
+  },
+  "acrylic": {
+    "name": "Clear acrylic",
+    "mechanism": "A transparent rigid wall makes a liquid boundary visible. Curvature and optical refraction affect apparent position.",
+    "tradeoff": "Crazing, scratches and incompatible solvents can obscure a vial. Some vials are made from glass instead.",
+    "care": "Check for leakage and read normally to the reference. Confirm zero after a drop.",
+    "context": [
+      "measure1"
+    ],
+    "visual_materials": {
+      "green": {
+        "display_srgb_hex": "c5e23b",
+        "assumed_density_kg_m3": 1180
+      }
+    }
+  },
+  "vinyl": {
+    "name": "Flexible transparent tube polymer",
+    "mechanism": "A flexible plasticised tube can route a continuous liquid column around obstacles. Transparency makes gaps visible.",
+    "tradeoff": "Kinks block communication between ends. Ageing can cloud the wall or harden it.",
+    "care": "Inspect continuity and wait for settling. Verify tube compatibility and size separately.",
+    "context": [
+      "measure5",
+      "pres0"
+    ]
+  },
+  "abrasive": {
+    "name": "Bonded abrasive",
+    "mechanism": "Hard grains cut microscopic chips. Bond strength and grain fracture control how quickly fresh cutting points appear.",
+    "tradeoff": "A loaded surface rubs and a dished surface transfers curvature. Equal grit numbers in two systems may differ.",
+    "care": "Identify the grading standard, flatten where appropriate and follow the stone maker's fluid instructions.",
+    "context": [
+      "stones0",
+      "stones2"
+    ],
+    "visual_materials": {
+      "stone": {
+        "display_srgb_hex": "87979a",
+        "assumed_density_kg_m3": 2500
+      }
+    }
   }
 }

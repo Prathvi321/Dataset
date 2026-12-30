@@ -1,0 +1,2 @@
+{"instance_id":"square__graduated_strip_01","mask_id":1,"part_ref":"square__graduated_strip","motion_group":"fixed","translation_mm":[3.5,46.5,0.0],"exploded_translation_mm":[3.5,46.5,-19.665]}
+{"instance_id":"square__stock_01","mask_id":2,"part_ref":"square__stock","motion_group":"fixed","translation_mm":[-90.0,-10.0,0.0],"exploded_translation_mm":[-90.0,-10.0,19.665]}
