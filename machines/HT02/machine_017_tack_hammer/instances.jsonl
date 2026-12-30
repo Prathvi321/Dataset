@@ -1,2 +1,0 @@
-{"instance_id":"tack_hammer__haft_01","mask_id":1,"part_ref":"tack_hammer__haft","motion_group":"fixed","translation_mm":[0.0,-5.000000768973223e-08,8.881784197001252e-16],"exploded_translation_mm":[-41.28,-5.000000768973223e-08,8.881784197001252e-16]}
-{"instance_id":"tack_hammer__head_01","mask_id":2,"part_ref":"tack_hammer__head","motion_group":"fixed","translation_mm":[118.0,0.0,0.0],"exploded_translation_mm":[126.256,0.0,0.0]}

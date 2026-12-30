@@ -1,2 +1,0 @@
-{"instance_id":"rip_hammer__haft_01","mask_id":1,"part_ref":"rip_hammer__haft","motion_group":"fixed","translation_mm":[0.0,-4.110000050000004,0.0],"exploded_translation_mm":[-56.72,-4.110000050000004,0.0]}
-{"instance_id":"rip_hammer__head_01","mask_id":2,"part_ref":"rip_hammer__head","motion_group":"fixed","translation_mm":[159.75,0.0,0.0],"exploded_translation_mm":[171.094,0.0,0.0]}

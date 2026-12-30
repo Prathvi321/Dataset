@@ -1,7 +1,0 @@
-{"instance_id":"spirit__box_section_01","mask_id":1,"part_ref":"spirit__box_section","motion_group":"fixed","translation_mm":[0.0,0.0,0.0],"exploded_translation_mm":[0.0,0.0,-239.40000000000003]}
-{"instance_id":"spirit__end_left_01","mask_id":2,"part_ref":"spirit__end_left","motion_group":"fixed","translation_mm":[-206.0,0.0,0.0],"exploded_translation_mm":[-250.352,0.0,0.0]}
-{"instance_id":"spirit__end_right_01","mask_id":3,"part_ref":"spirit__end_left","motion_group":"fixed","translation_mm":[206.0,0.0,0.0],"exploded_translation_mm":[250.352,0.0,0.0]}
-{"instance_id":"spirit__vial_1_01","mask_id":4,"part_ref":"spirit__vial_1","motion_group":"fixed","translation_mm":[0.0,0.0,0.0],"exploded_translation_mm":[0.0,0.0,31.584]}
-{"instance_id":"spirit__indicator_1_01","mask_id":5,"part_ref":"spirit__indicator_1","motion_group":"fixed","translation_mm":[0.0,0.0,7.5],"exploded_translation_mm":[0.0,0.0,66.636]}
-{"instance_id":"spirit__vial_2_01","mask_id":6,"part_ref":"spirit__vial_2","motion_group":"fixed","translation_mm":[-158.0,0.0,0.0],"exploded_translation_mm":[-158.0,0.0,31.584]}
-{"instance_id":"spirit__indicator_2_01","mask_id":7,"part_ref":"spirit__indicator_2","motion_group":"fixed","translation_mm":[-158.0,0.0,7.5],"exploded_translation_mm":[-158.0,0.0,66.636]}

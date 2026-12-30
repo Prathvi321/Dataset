@@ -1,3 +1,0 @@
-{"instance_id":"mortise__handle_01","mask_id":1,"part_ref":"bench__handle","motion_group":"fixed","translation_mm":[-66.00000005,0.0,0.0],"exploded_translation_mm":[-97.7440000628,0.0,0.0]}
-{"instance_id":"mortise__ferrule_01","mask_id":2,"part_ref":"bench__ferrule","motion_group":"fixed","translation_mm":[-14.500000049999997,0.0,0.0],"exploded_translation_mm":[-14.500000049999997,25.39520001024,0.0]}
-{"instance_id":"mortise__tang_and_blade_01","mask_id":3,"part_ref":"mortise__tang_and_blade","motion_group":"fixed","translation_mm":[43.0,0.0,0.0],"exploded_translation_mm":[66.8080000096,0.0,0.0]}

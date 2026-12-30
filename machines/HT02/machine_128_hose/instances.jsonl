@@ -1,5 +1,0 @@
-{"instance_id":"hose__tube_01","mask_id":1,"part_ref":"hose__tube","motion_group":"fixed","translation_mm":[1.4210854715202004e-14,0.0,1.0],"exploded_translation_mm":[1.4210854715202004e-14,0.0,-115.66000003799999]}
-{"instance_id":"hose__left_backing_01","mask_id":2,"part_ref":"hose__left_backing","motion_group":"fixed","translation_mm":[-120.0,114.00000005,-7.5],"exploded_translation_mm":[-120.0,114.00000005,-65.830000019]}
-{"instance_id":"hose__left_datum_01","mask_id":3,"part_ref":"hose__left_datum","motion_group":"fixed","translation_mm":[-120.0,123.00000005,8.5],"exploded_translation_mm":[-120.0,123.00000005,8.5]}
-{"instance_id":"hose__right_backing_01","mask_id":4,"part_ref":"hose__left_backing","motion_group":"fixed","translation_mm":[120.0,114.00000005,-7.5],"exploded_translation_mm":[120.0,114.00000005,50.830000018999996]}
-{"instance_id":"hose__right_datum_01","mask_id":5,"part_ref":"hose__left_datum","motion_group":"fixed","translation_mm":[120.0,123.00000005,8.5],"exploded_translation_mm":[120.0,123.00000005,125.16000003799999]}

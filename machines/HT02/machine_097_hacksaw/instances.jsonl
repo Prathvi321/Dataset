@@ -1,7 +1,0 @@
-{"instance_id":"hacksaw__blade_01","mask_id":1,"part_ref":"hacksaw__blade","motion_group":"fixed","translation_mm":[21.0,-45.25,0.0],"exploded_translation_mm":[21.0,-77.28200000000001,0.0]}
-{"instance_id":"hacksaw__bow_01","mask_id":2,"part_ref":"hacksaw__bow","motion_group":"fixed","translation_mm":[17.0,7.451083333333337,0.0],"exploded_translation_mm":[17.0,7.451083333333337,-138.32]}
-{"instance_id":"hacksaw__clevis_1_01","mask_id":3,"part_ref":"hacksaw__clevis_1","motion_group":"fixed","translation_mm":[-129.5,-42.73134604708822,0.0],"exploded_translation_mm":[-129.5,-42.73134604708822,32.6144]}
-{"instance_id":"hacksaw__pin_1_01","mask_id":4,"part_ref":"hacksaw__pin_1","motion_group":"fixed","translation_mm":[-129.0,-45.04891666666666,0.0],"exploded_translation_mm":[-129.0,-45.04891666666666,-34.944]}
-{"instance_id":"hacksaw__clevis_2_01","mask_id":5,"part_ref":"hacksaw__clevis_2","motion_group":"fixed","translation_mm":[170.5,-42.54891666666617,0.0],"exploded_translation_mm":[170.5,-42.54891666666617,32.6144]}
-{"instance_id":"hacksaw__pin_2_01","mask_id":6,"part_ref":"hacksaw__pin_1","motion_group":"fixed","translation_mm":[171.0,-45.04891666666666,0.0],"exploded_translation_mm":[171.0,-45.04891666666666,-34.944]}
-{"instance_id":"hacksaw__grip_01","mask_id":7,"part_ref":"hacksaw__grip","motion_group":"fixed","translation_mm":[-158.0,4.451083333333337,0.0],"exploded_translation_mm":[-190.032,4.451083333333337,0.0]}

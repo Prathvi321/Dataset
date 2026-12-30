@@ -1,4 +1,0 @@
-{"instance_id":"g_clamp__frame_01","mask_id":1,"part_ref":"g_clamp__frame","motion_group":"fixed","translation_mm":[39.00000005,0.0,0.0],"exploded_translation_mm":[39.00000005,0.0,-57.570000028500004]}
-{"instance_id":"g_clamp__spindle_01","mask_id":2,"part_ref":"g_clamp__spindle","motion_group":"spindle","translation_mm":[-18.999999950000003,28.0,-7.480998043263298e-09],"exploded_translation_mm":[-45.50239996312,28.0,-7.480998043263298e-09]}
-{"instance_id":"g_clamp__pad_01","mask_id":3,"part_ref":"g_clamp__pad","motion_group":"pad","translation_mm":[66.50000005,28.0,0.0],"exploded_translation_mm":[66.50000005,45.7760000088,0.0]}
-{"instance_id":"g_clamp__tommy_bar_01","mask_id":4,"part_ref":"g_clamp__tommy_bar","motion_group":"spindle","translation_mm":[-92.99999995,28.0,0.0],"exploded_translation_mm":[-92.99999995,28.0,46.54080002304]}

@@ -1,3 +1,0 @@
-{"instance_id":"precision_driver__grip_01","mask_id":1,"part_ref":"precision_driver__grip","motion_group":"fixed","translation_mm":[-28.840000050000004,0.0,0.0],"exploded_translation_mm":[-49.53920006600001,0.0,0.0]}
-{"instance_id":"precision_driver__ferrule_01","mask_id":2,"part_ref":"precision_driver__ferrule","motion_group":"fixed","translation_mm":[8.344999950000002,0.0,0.0],"exploded_translation_mm":[8.344999950000002,0.0,0.0]}
-{"instance_id":"precision_driver__shaft_and_tip_01","mask_id":3,"part_ref":"precision_driver__shaft_and_tip","motion_group":"fixed","translation_mm":[37.185,0.0,0.0],"exploded_translation_mm":[57.884200016,0.0,0.0]}

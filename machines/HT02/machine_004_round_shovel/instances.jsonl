@@ -1,4 +1,0 @@
-{"instance_id":"round_shovel__blade_01","mask_id":1,"part_ref":"round_shovel__blade","motion_group":"fixed","translation_mm":[421.74999994999996,0.0,-1.4999999499999994],"exploded_translation_mm":[421.74999994999996,0.0,-334.5224999785001]}
-{"instance_id":"round_shovel__socket_01","mask_id":2,"part_ref":"round_shovel__socket","motion_group":"fixed","translation_mm":[243.24999994999996,0.0,5.000000058430487e-08],"exploded_translation_mm":[243.24999994999996,0.0,-111.00749995950001]}
-{"instance_id":"round_shovel__shaft_01","mask_id":3,"part_ref":"round_shovel__shaft","motion_group":"fixed","translation_mm":[-115.75000005000004,0.0,5.000000058430487e-08],"exploded_translation_mm":[-171.83800005480003,0.0,5.000000058430487e-08]}
-{"instance_id":"round_shovel__d_grip_01","mask_id":4,"part_ref":"round_shovel__d_grip","motion_group":"fixed","translation_mm":[-535.00000005,0.0,5.000000058430487e-08],"exploded_translation_mm":[-693.9160000636,0.0,5.000000058430487e-08]}

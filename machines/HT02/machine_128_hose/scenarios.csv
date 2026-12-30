@@ -1,4 +1,0 @@
-case_id,density_kg_m3,gravity_m_s2,depth_m,pressure_Pa
-C01,1000,9.81,0.05,490.5
-C02,1000,9.81,0.1,981.0
-C03,1000,9.81,0.2,1962.0

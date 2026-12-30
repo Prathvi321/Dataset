@@ -1,3 +1,0 @@
-{"instance_id":"paring__handle_01","mask_id":1,"part_ref":"bench__handle","motion_group":"fixed","translation_mm":[-105.00000005,0.0,0.0],"exploded_translation_mm":[-146.7280000628,0.0,0.0]}
-{"instance_id":"paring__ferrule_01","mask_id":2,"part_ref":"bench__ferrule","motion_group":"fixed","translation_mm":[-53.50000005,0.0,0.0],"exploded_translation_mm":[-53.50000005,33.38240001024,0.0]}
-{"instance_id":"paring__tang_and_blade_01","mask_id":3,"part_ref":"paring__tang_and_blade","motion_group":"fixed","translation_mm":[43.0,0.0,0.0],"exploded_translation_mm":[74.2960000096,0.0,0.0]}
