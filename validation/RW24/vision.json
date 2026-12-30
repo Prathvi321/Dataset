@@ -1,0 +1,50 @@
+{
+  "assembly.png": {
+    "silhouette_iou": 0.99967729895336,
+    "visible_instances": 13
+  },
+  "top.png": {
+    "silhouette_iou": 0.9990495425923726,
+    "visible_instances": 14
+  },
+  "side.png": {
+    "silhouette_iou": 0.9994228593854607,
+    "visible_instances": 12
+  },
+  "drive_end.png": {
+    "silhouette_iou": 0.999856540718526,
+    "visible_instances": 5
+  },
+  "underside.png": {
+    "silhouette_iou": 0.9996210714873518,
+    "visible_instances": 6
+  },
+  "exploded_view.png": {
+    "silhouette_iou": 0.9982337356491021,
+    "visible_instances": 23
+  },
+  "open_head.png": {
+    "silhouette_iou": 0.999848933338004,
+    "visible_instances": 6
+  },
+  "working.png": {
+    "silhouette_iou": 0.9998767799855905,
+    "visible_instances": 6
+  },
+  "climb.png": {
+    "silhouette_iou": 0.9998983537666464,
+    "visible_instances": 6
+  },
+  "clear.png": {
+    "silhouette_iou": 0.9998963266033237,
+    "visible_instances": 6
+  },
+  "seating.png": {
+    "silhouette_iou": 0.999908012813961,
+    "visible_instances": 6
+  },
+  "detents.png": {
+    "silhouette_iou": 0.9982143189300794,
+    "visible_instances": 6
+  }
+}

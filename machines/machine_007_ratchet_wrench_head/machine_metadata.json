@@ -1,0 +1,61 @@
+{
+  "machine_id": "machine_007_ratchet_wrench_head",
+  "design_id": "RW24",
+  "name": "Ratchet wrench head",
+  "variant": "External teeth, radial slide, removable square insert. Working direction specified from the flange side.",
+  "frame": {
+    "origin": "Centre of ratchet wheel at tooth midplane",
+    "units": "mm",
+    "up": "+Z",
+    "positive": "counterclockwise from +Z",
+    "reference": "Arm toward +X. Wheel engaged at time zero. Part STEP files centred locally. Add translation_mm in the reference pose.",
+    "gltf": "Root maps (x,y,z) to (x,z,-y)/1000 m. Two pivot nodes rotate children about Z."
+  },
+  "motion_groups": {
+    "head": "Housing-fixed set",
+    "rotor": "Wheel and insert with extended detents",
+    "pawl": "Head rotation plus radial slide",
+    "spring": "Head rotation, translation and local X scaling at fixed rear end"
+  },
+  "clip": {
+    "seconds": 8,
+    "cycles": 4,
+    "keys_per_channel": 1921,
+    "interpolation": "LINEAR",
+    "input_excursion_deg": 15.8,
+    "step_deg": 15,
+    "phase_intervals_s": {
+      "drive": [
+        0,
+        0.8
+      ],
+      "return": [
+        0.8,
+        1.6
+      ],
+      "reseat": [
+        1.6,
+        1.8
+      ],
+      "takeup": [
+        1.8,
+        2
+      ]
+    },
+    "boundary": "Start included, end excluded. Repeat every 2 s."
+  },
+  "assumptions": [
+    "External load holds the wheel during return. No second holding pawl.",
+    "Drive clearances in the square, guides and journals do not delay the ideal joint.",
+    "Illustrative lift lead 0.04 degrees and up to 0.01 mm clearance with prescribed crest hold and reset.",
+    "Axial spring scaling is a visual approximation. Derive mass from the reference solids.",
+    "No physical release, impact, friction, elastic contact or strength test. No external socket or fastener workpiece."
+  ],
+  "assets": {
+    "assembly": "RW24-Motion.glb",
+    "instances": "instances.jsonl",
+    "calibration": "cameras.json",
+    "physics": "physics.json",
+    "scenarios": "scenarios.csv"
+  }
+}

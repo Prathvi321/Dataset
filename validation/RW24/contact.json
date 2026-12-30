@@ -1,0 +1,124 @@
+{
+  "reference_samples": [
+    {
+      "time_s": 0.0,
+      "relative_deg": 0.0,
+      "lift_mm": 0.0,
+      "wheel_pawl_overlap_mm3": 0.0,
+      "wheel_pawl_distance_mm": 0.0,
+      "guide_overlap_mm3": 0.0
+    },
+    {
+      "time_s": 0.8,
+      "relative_deg": 0.0,
+      "lift_mm": 0.0,
+      "wheel_pawl_overlap_mm3": 0.0,
+      "wheel_pawl_distance_mm": 0.0,
+      "guide_overlap_mm3": 0.0
+    },
+    {
+      "time_s": 1.05,
+      "relative_deg": 3.5109951591451427,
+      "lift_mm": 0.17520240803748366,
+      "wheel_pawl_overlap_mm3": 0.0,
+      "wheel_pawl_distance_mm": 0.015954465823687754,
+      "guide_overlap_mm3": 0.0
+    },
+    {
+      "time_s": 1.1,
+      "relative_deg": 4.8768008843157915,
+      "lift_mm": 0.5404034031358071,
+      "wheel_pawl_overlap_mm3": 0.0,
+      "wheel_pawl_distance_mm": 0.016193295643510564,
+      "guide_overlap_mm3": 0.0
+    },
+    {
+      "time_s": 1.2,
+      "relative_deg": 7.899999999999996,
+      "lift_mm": 1.44100432262111,
+      "wheel_pawl_overlap_mm3": 0.0,
+      "wheel_pawl_distance_mm": 0.016765700055632122,
+      "guide_overlap_mm3": 0.0
+    },
+    {
+      "time_s": 1.3,
+      "relative_deg": 10.92319911568421,
+      "lift_mm": 2.4887884441495256,
+      "wheel_pawl_overlap_mm3": 0.0,
+      "wheel_pawl_distance_mm": 0.017413760241831725,
+      "guide_overlap_mm3": 0.0
+    },
+    {
+      "time_s": 1.4,
+      "relative_deg": 13.48614357137372,
+      "lift_mm": 2.71,
+      "wheel_pawl_overlap_mm3": 0.0,
+      "wheel_pawl_distance_mm": 0.01072701429619518,
+      "guide_overlap_mm3": 0.0
+    },
+    {
+      "time_s": 1.51,
+      "relative_deg": 15.311711553787624,
+      "lift_mm": 2.71,
+      "wheel_pawl_overlap_mm3": 0.0,
+      "wheel_pawl_distance_mm": 0.26294670823911476,
+      "guide_overlap_mm3": 0.0
+    },
+    {
+      "time_s": 1.6,
+      "relative_deg": 15.8,
+      "lift_mm": 2.71,
+      "wheel_pawl_overlap_mm3": 0.0,
+      "wheel_pawl_distance_mm": 0.38544638933490116,
+      "guide_overlap_mm3": 0.0
+    },
+    {
+      "time_s": 1.7,
+      "relative_deg": 15.8,
+      "lift_mm": 1.355000000000003,
+      "wheel_pawl_overlap_mm3": 0.0,
+      "wheel_pawl_distance_mm": 0.26744556439603734,
+      "guide_overlap_mm3": 0.0
+    },
+    {
+      "time_s": 1.8,
+      "relative_deg": 15.8,
+      "lift_mm": 0.0,
+      "wheel_pawl_overlap_mm3": 0.0,
+      "wheel_pawl_distance_mm": 0.20681761031586732,
+      "guide_overlap_mm3": 0.0
+    },
+    {
+      "time_s": 1.9,
+      "relative_deg": 15.4,
+      "lift_mm": 0.0,
+      "wheel_pawl_overlap_mm3": 0.0,
+      "wheel_pawl_distance_mm": 0.12426643330407619,
+      "guide_overlap_mm3": 0.0
+    },
+    {
+      "time_s": 2.0,
+      "relative_deg": 15.0,
+      "lift_mm": 0.0,
+      "wheel_pawl_overlap_mm3": 0.0,
+      "wheel_pawl_distance_mm": 1.376676550535194e-13,
+      "guide_overlap_mm3": 0.0
+    }
+  ],
+  "deliberate_errors": [
+    {
+      "relative_deg": -1,
+      "lift_mm": 0.0,
+      "wheel_pawl_overlap_mm3": 6.878739610238731,
+      "wheel_pawl_distance_mm": 0.0,
+      "guide_overlap_mm3": 0.0
+    },
+    {
+      "relative_deg": 12,
+      "lift_mm": 0.0,
+      "wheel_pawl_overlap_mm3": 19.569131832702933,
+      "wheel_pawl_distance_mm": 0.0,
+      "guide_overlap_mm3": 0.0
+    }
+  ]
+}

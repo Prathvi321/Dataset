@@ -1,0 +1,78 @@
+{
+  "role": "Carries the lower bearing and the two-width pawl guide. The 100 mm arm is integral.",
+  "dimensions_mm_unless_labelled": {
+    "head_OD": 55.2,
+    "right_end_x": 100,
+    "arm_width": 26,
+    "z_min": -8.2,
+    "z_max": 4.6,
+    "journal_seat_d": 22,
+    "well_d": 42.3,
+    "well_floor_z": -4.6,
+    "front_channel_width": 6.4,
+    "rear_channel_width": 8.16,
+    "step_x": 26,
+    "seat_end_x": 50,
+    "tail_hole_d": 10,
+    "tail_hole_x": 88,
+    "bolt_xy": [
+      [
+        -17.0,
+        -17.0
+      ],
+      [
+        -17.0,
+        17.0
+      ],
+      [
+        17.0,
+        -17.0
+      ],
+      [
+        17.0,
+        17.0
+      ],
+      [
+        47.0,
+        -8.5
+      ],
+      [
+        47.0,
+        8.5
+      ]
+    ]
+  },
+  "inspection": "Check bore alignment, guide shoulders and the machined floor.",
+  "camera": {
+    "image": "iso.png",
+    "width_px": 768,
+    "height_px": 768,
+    "projection": "orthographic",
+    "frame_width_mm": 138.58439028263092,
+    "camera_position_mm": [
+      -158.7561492919922,
+      -338.61285400390625,
+      469.12939453125
+    ],
+    "target_mm": [
+      -2.3797061443328857,
+      -3.520446300506592,
+      8.22573667846882e-07
+    ],
+    "camera_right": [
+      0.9061831831932068,
+      -0.4228854775428772,
+      0.0
+    ],
+    "camera_up": [
+      0.33211544156074524,
+      0.7116759419441223,
+      0.619045078754425
+    ],
+    "towards_camera": [
+      -0.2617851793766022,
+      -0.5609682202339172,
+      0.7853555083274841
+    ]
+  }
+}

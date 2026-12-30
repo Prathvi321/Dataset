@@ -1,0 +1,11 @@
+{
+  "cases": 45,
+  "max_absolute_work_error_J": 2.220446049250313e-16,
+  "sampled_times": 1921,
+  "tests": [
+    "Output monotonicity",
+    "Bounded pawl travel",
+    "Integrated work per step",
+    "Power from mean speed"
+  ]
+}

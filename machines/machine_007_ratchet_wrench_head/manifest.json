@@ -1,0 +1,36 @@
+{
+  "dataset_id": "RW24",
+  "version": "1.0",
+  "release_date": "2026-12-28",
+  "title": "Ratchet wrench head",
+  "origin": "Original 24-tooth model. Synthetic geometry, derived labels and ideal operating examples.",
+  "split_group": "RW24",
+  "entrypoints": {
+    "machine": "machines/machine_007_ratchet_wrench_head/machine_metadata.json",
+    "parts": "bom.csv",
+    "guide": "research/RW24-Research.pdf",
+    "sources": "research/sources.json",
+    "training": {
+      "assembly_sequence": "training/assembly_sequence.jsonl",
+      "failure_hypotheses": "training/failure_hypotheses.jsonl",
+      "questions": "training/questions.jsonl",
+      "relationships": "training/relationships.jsonl"
+    },
+    "integrity": "SHA256SUMS"
+  },
+  "counts": {
+    "designs": 13,
+    "instances": 23,
+    "animated_assemblies": 1,
+    "calibrated_views": 12,
+    "visible_instance_observations": 109,
+    "drive_cases": 45,
+    "assembly_steps": 8,
+    "relationships": 39,
+    "questions": 71,
+    "hypotheses": 8,
+    "references": 14,
+    "equations": 22,
+    "wheel_pawl_section_samples": 1921
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "role": "Pushes the pawl toward its inner stop after the tooth clears.",
+  "dimensions_mm_unless_labelled": {
+    "mean_d": 4.7,
+    "wire_d": 0.7,
+    "turns": 8,
+    "installed_length": 17,
+    "assumed_free_length": 18.5,
+    "peak_model_lift": 2.71
+  },
+  "inspection": "Inspect the coil seats, set and sliding drag. Free length is an assumption for load examples.",
+  "camera": {
+    "image": "iso.png",
+    "width_px": 768,
+    "height_px": 768,
+    "projection": "orthographic",
+    "frame_width_mm": 17.81797967851162,
+    "camera_position_mm": [
+      29.95216941833496,
+      -63.72802734375,
+      30.516572952270508
+    ],
+    "target_mm": [
+      -0.011134160682559013,
+      0.0236893892288208,
+      -0.0842522382736206
+    ],
+    "camera_right": [
+      0.9050236940383911,
+      0.42536112666130066,
+      -0.0
+    ],
+    "camera_up": [
+      -0.16948077082633972,
+      0.3605974018573761,
+      0.9171945452690125
+    ],
+    "towards_camera": [
+      0.3901388943195343,
+      -0.8300827741622925,
+      0.3984397351741791
+    ]
+  }
+}

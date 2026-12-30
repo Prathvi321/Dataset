@@ -1,0 +1,84 @@
+{
+  "method": "Multiply first dimension minus remaining dimensions by multiplier. Vary all dimensions to adverse extremes. Hypothetical independent bounds only. Excludes eccentricity and deformation.",
+  "rows": [
+    {
+      "quantity": "journal radial",
+      "dimensions_mm": [
+        18.1,
+        18
+      ],
+      "assumed_plus_minus_mm": [
+        0.015,
+        0.01
+      ],
+      "multiplier": 0.5,
+      "nominal_mm": 0.05,
+      "lower_mm": 0.0375,
+      "upper_mm": 0.0625
+    },
+    {
+      "quantity": "pawl rear side",
+      "dimensions_mm": [
+        8.16,
+        8
+      ],
+      "assumed_plus_minus_mm": [
+        0.03,
+        0.02
+      ],
+      "multiplier": 0.5,
+      "nominal_mm": 0.08,
+      "lower_mm": 0.055,
+      "upper_mm": 0.105
+    },
+    {
+      "quantity": "square per flat",
+      "dimensions_mm": [
+        9.62,
+        9.5
+      ],
+      "assumed_plus_minus_mm": [
+        0.02,
+        0.02
+      ],
+      "multiplier": 0.5,
+      "nominal_mm": 0.06,
+      "lower_mm": 0.04,
+      "upper_mm": 0.08
+    },
+    {
+      "quantity": "total end float",
+      "dimensions_mm": [
+        9.2,
+        8,
+        0.5,
+        0.5
+      ],
+      "assumed_plus_minus_mm": [
+        0.04,
+        0.025,
+        0.015,
+        0.015
+      ],
+      "multiplier": 1,
+      "nominal_mm": 0.2,
+      "lower_mm": 0.105,
+      "upper_mm": 0.295
+    },
+    {
+      "quantity": "radial tip to housing",
+      "dimensions_mm": [
+        21.15,
+        20.5
+      ],
+      "assumed_plus_minus_mm": [
+        0.03,
+        0.04
+      ],
+      "multiplier": 1,
+      "nominal_mm": 0.65,
+      "lower_mm": 0.58,
+      "upper_mm": 0.72
+    }
+  ]
+}

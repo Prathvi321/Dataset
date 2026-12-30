@@ -1,0 +1,39 @@
+{"edge_id": "E01", "part_a": "p01_housing_01", "part_b": "p02_inspection_cover_01", "relation": "closure", "description": "Cover seats on the housing at Z = 4.6 mm."}
+{"edge_id": "E02", "part_a": "p03_journal_bush_01", "part_b": "p01_housing_01", "relation": "seat", "description": "Nominal Ø22 surfaces. Fit and retention unspecified."}
+{"edge_id": "E03", "part_a": "p05_ratchet_wheel_01", "part_b": "p03_journal_bush_01", "relation": "journal", "description": "Wheel boss rotates in bush. Centred diametral gap 0.10 mm."}
+{"edge_id": "E04", "part_a": "p04_thrust_washer_01", "part_b": "p01_housing_01", "relation": "thrust_support", "description": "Washer seats on a flat land."}
+{"edge_id": "E05", "part_a": "p05_ratchet_wheel_01", "part_b": "p04_thrust_washer_01", "relation": "axial_clearance", "description": "0.10 mm axial gap at the centred reference."}
+{"edge_id": "E06", "part_a": "p10_detent_ball_01", "part_b": "p09_drive_insert_01", "relation": "captive_ball", "description": "Extended ball at nominal lip. Sliding travel omitted."}
+{"edge_id": "E07", "part_a": "p11_detent_pad_01", "part_b": "p10_detent_ball_01", "relation": "point_contact", "description": "Pad presses radially on the detent ball."}
+{"edge_id": "E08", "part_a": "p12_detent_spring_01", "part_b": "p11_detent_pad_01", "relation": "spring_force", "description": "Small coil pushes the pad."}
+{"edge_id": "E09", "part_a": "p12_detent_spring_01", "part_b": "p09_drive_insert_01", "relation": "spring_support", "description": "Blind end of the transverse pocket."}
+{"edge_id": "E10", "part_a": "p11_detent_pad_01", "part_b": "p09_drive_insert_01", "relation": "guide", "description": "Pad guided in the 3.16 mm bore."}
+{"edge_id": "E11", "part_a": "p03_journal_bush_02", "part_b": "p02_inspection_cover_01", "relation": "seat", "description": "Nominal Ø22 surfaces. Fit and retention unspecified."}
+{"edge_id": "E12", "part_a": "p05_ratchet_wheel_01", "part_b": "p03_journal_bush_02", "relation": "journal", "description": "Wheel boss rotates in bush. Centred diametral gap 0.10 mm."}
+{"edge_id": "E13", "part_a": "p04_thrust_washer_02", "part_b": "p02_inspection_cover_01", "relation": "thrust_support", "description": "Washer seats on a flat land."}
+{"edge_id": "E14", "part_a": "p05_ratchet_wheel_01", "part_b": "p04_thrust_washer_02", "relation": "axial_clearance", "description": "0.10 mm axial gap at the centred reference."}
+{"edge_id": "E15", "part_a": "p10_detent_ball_02", "part_b": "p09_drive_insert_01", "relation": "captive_ball", "description": "Extended ball at nominal lip. Sliding travel omitted."}
+{"edge_id": "E16", "part_a": "p11_detent_pad_02", "part_b": "p10_detent_ball_02", "relation": "point_contact", "description": "Pad presses radially on the detent ball."}
+{"edge_id": "E17", "part_a": "p12_detent_spring_02", "part_b": "p11_detent_pad_02", "relation": "spring_force", "description": "Small coil pushes the pad."}
+{"edge_id": "E18", "part_a": "p12_detent_spring_02", "part_b": "p09_drive_insert_01", "relation": "spring_support", "description": "Blind end of the transverse pocket."}
+{"edge_id": "E19", "part_a": "p11_detent_pad_02", "part_b": "p09_drive_insert_01", "relation": "guide", "description": "Pad guided in the 3.16 mm bore."}
+{"edge_id": "E20", "part_a": "p10_detent_ball_01", "part_b": "p05_ratchet_wheel_01", "relation": "detent", "description": "Upper ball lies in the internal groove."}
+{"edge_id": "E21", "part_a": "p05_ratchet_wheel_01", "part_b": "p09_drive_insert_01", "relation": "square_coupling", "description": "Nominal running gap. Locked rotationally for this exercise."}
+{"edge_id": "E22", "part_a": "p05_ratchet_wheel_01", "part_b": "p06_sliding_pawl_01", "relation": "one_way_contact", "description": "Seated face transmits torque. Back flank retracts pawl."}
+{"edge_id": "E23", "part_a": "p06_sliding_pawl_01", "part_b": "p01_housing_01", "relation": "prismatic", "description": "Stepped slide with inner stop at X = 26."}
+{"edge_id": "E24", "part_a": "p06_sliding_pawl_01", "part_b": "p02_inspection_cover_01", "relation": "capture", "description": "Cover bridges retain the slide."}
+{"edge_id": "E25", "part_a": "p07_return_spring_01", "part_b": "p06_sliding_pawl_01", "relation": "spring_force", "description": "Return spring acts towards negative X in head coordinates."}
+{"edge_id": "E26", "part_a": "p07_return_spring_01", "part_b": "p08_spring_seat_01", "relation": "support", "description": "Back seat stays at X = 49."}
+{"edge_id": "E27", "part_a": "p08_spring_seat_01", "part_b": "p01_housing_01", "relation": "abutment", "description": "Rear wall at X = 50 receives spring load."}
+{"edge_id": "E28", "part_a": "p13_cover_screw_01", "part_b": "p02_inspection_cover_01", "relation": "clamp", "description": "Recessed head bears on a shoulder at Z = 6.15."}
+{"edge_id": "E29", "part_a": "p13_cover_screw_01", "part_b": "p01_housing_01", "relation": "thread_envelope", "description": "Nominal M3 shank extends into body. Thread geometry omitted."}
+{"edge_id": "E30", "part_a": "p13_cover_screw_02", "part_b": "p02_inspection_cover_01", "relation": "clamp", "description": "Recessed head bears on a shoulder at Z = 6.15."}
+{"edge_id": "E31", "part_a": "p13_cover_screw_02", "part_b": "p01_housing_01", "relation": "thread_envelope", "description": "Nominal M3 shank extends into body. Thread geometry omitted."}
+{"edge_id": "E32", "part_a": "p13_cover_screw_03", "part_b": "p02_inspection_cover_01", "relation": "clamp", "description": "Recessed head bears on a shoulder at Z = 6.15."}
+{"edge_id": "E33", "part_a": "p13_cover_screw_03", "part_b": "p01_housing_01", "relation": "thread_envelope", "description": "Nominal M3 shank extends into body. Thread geometry omitted."}
+{"edge_id": "E34", "part_a": "p13_cover_screw_04", "part_b": "p02_inspection_cover_01", "relation": "clamp", "description": "Recessed head bears on a shoulder at Z = 6.15."}
+{"edge_id": "E35", "part_a": "p13_cover_screw_04", "part_b": "p01_housing_01", "relation": "thread_envelope", "description": "Nominal M3 shank extends into body. Thread geometry omitted."}
+{"edge_id": "E36", "part_a": "p13_cover_screw_05", "part_b": "p02_inspection_cover_01", "relation": "clamp", "description": "Recessed head bears on a shoulder at Z = 6.15."}
+{"edge_id": "E37", "part_a": "p13_cover_screw_05", "part_b": "p01_housing_01", "relation": "thread_envelope", "description": "Nominal M3 shank extends into body. Thread geometry omitted."}
+{"edge_id": "E38", "part_a": "p13_cover_screw_06", "part_b": "p02_inspection_cover_01", "relation": "clamp", "description": "Recessed head bears on a shoulder at Z = 6.15."}
+{"edge_id": "E39", "part_a": "p13_cover_screw_06", "part_b": "p01_housing_01", "relation": "thread_envelope", "description": "Nominal M3 shank extends into body. Thread geometry omitted."}

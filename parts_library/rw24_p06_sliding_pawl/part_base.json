@@ -1,0 +1,48 @@
+{
+  "role": "Translates along the guide. The flat ledge bears on one radial tooth face as the head turns counterclockwise.",
+  "dimensions_mm_unless_labelled": {
+    "front_x": 17.8,
+    "tip_land_width": 0.6,
+    "drive_face_end_x": 21.6,
+    "shoulder_x": 26,
+    "rear_x": 32,
+    "front_width": 6.2,
+    "rear_width": 8,
+    "thickness": 7.9,
+    "witness_d": 2.1,
+    "witness_depth": 0.6
+  },
+  "inspection": "Inspect burrs and free travel. The transverse load is reacted by the guide, not by the spring.",
+  "camera": {
+    "image": "iso.png",
+    "width_px": 768,
+    "height_px": 768,
+    "projection": "orthographic",
+    "frame_width_mm": 16.56612753868103,
+    "camera_position_mm": [
+      -19.687463760375977,
+      -35.74994659423828,
+      57.64103698730469
+    ],
+    "target_mm": [
+      1.5487045049667358,
+      0.654922366142273,
+      -1.0384714244082716e-07
+    ],
+    "camera_right": [
+      0.8637788891792297,
+      -0.503870964050293,
+      0.0
+    ],
+    "camera_up": [
+      0.40674108266830444,
+      0.6972705125808716,
+      0.5902333855628967
+    ],
+    "towards_camera": [
+      -0.297401487827301,
+      -0.5098311901092529,
+      0.8072326183319092
+    ]
+  }
+}

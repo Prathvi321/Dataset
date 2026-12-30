@@ -108,3 +108,16 @@ HD48,p16_chuck_body,16,Chuck body,,1,,,,,,,,steel
 HD48,p17_split_collet,17,Split collet,,1,,,,,,,,steel
 HD48,p18_chuck_sleeve,18,Chuck sleeve,,1,,,,,,,,steel
 HD48,p19_twist_bit,19,Twist bit,,1,,,,,,,,hss
+RW24,p01_housing,1,Housing and lever,frame,1,,,,,,,steel,
+RW24,p02_inspection_cover,2,Inspection cover,frame,1,,,,,,,steel,
+RW24,p03_journal_bush,3,Journal bush,bearing,2,,,,,,,bronze,
+RW24,p04_thrust_washer,4,Thrust washer,bearing,2,,,,,,,bronze,
+RW24,p05_ratchet_wheel,5,Ratchet wheel,transmission,1,,,,,,,steel,
+RW24,p06_sliding_pawl,6,Sliding pawl,transmission,1,,,,,,,steel,
+RW24,p07_return_spring,7,Return spring,bias,1,,,,,,,wire,
+RW24,p08_spring_seat,8,Spring seat,bias,1,,,,,,,steel,
+RW24,p09_drive_insert,9,Square drive insert,output,1,,,,,,,steel,
+RW24,p10_detent_ball,10,Detent ball,retention,2,,,,,,,steel,
+RW24,p11_detent_pad,11,Detent pad,retention,2,,,,,,,steel,
+RW24,p12_detent_spring,12,Detent spring,retention,2,,,,,,,wire,
+RW24,p13_cover_screw,13,Cover screw,fastener,6,,,,,,,steel,

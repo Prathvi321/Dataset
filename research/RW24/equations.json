@@ -1,0 +1,189 @@
+{
+  "equations": [
+    {
+      "name": "Pitch",
+      "expression": "p = 2π/N",
+      "definition": "N teeth. A stroke advances one tooth.",
+      "units": "rad",
+      "sources": [
+        "S01"
+      ]
+    },
+    {
+      "name": "Easing",
+      "expression": "e(u) = (1 − cos(πu))/2",
+      "definition": "Local phase fraction u from 0 to 1.",
+      "units": "1",
+      "sources": []
+    },
+    {
+      "name": "Driven travel",
+      "expression": "θ = kp + p e(u)",
+      "definition": "k complete cycles. Hold (k+1)p through return, reseating and take-up.",
+      "units": "rad",
+      "sources": []
+    },
+    {
+      "name": "Head on return",
+      "expression": "h = p − (p + b)e(u)",
+      "definition": "b is 0.8° of modelled overtravel. Reseat at −b, then take up to zero.",
+      "units": "rad",
+      "sources": []
+    },
+    {
+      "name": "Relative angle",
+      "expression": "δ = θ − h",
+      "definition": "Evaluate tooth geometry modulo one pitch.",
+      "units": "rad",
+      "sources": []
+    },
+    {
+      "name": "Required slide",
+      "expression": "s = max(0, max_y[x_w(y,δ) − x_p(y)])",
+      "definition": "Wheel boundary against the left pawl envelope for −3.1 ≤ y < 0 mm in the body frame. The animation adds a lead and short hold.",
+      "units": "mm",
+      "sources": []
+    },
+    {
+      "name": "Peak output speed",
+      "expression": "ω_max = pπ/(2t_d)",
+      "definition": "t_d = 0.4/f. f is complete cycles per second.",
+      "units": "rad/s",
+      "sources": []
+    },
+    {
+      "name": "Mean output speed",
+      "expression": "n = 60f/N",
+      "definition": "One step per cycle.",
+      "units": "rpm",
+      "sources": []
+    },
+    {
+      "name": "Input torque",
+      "expression": "T = r F",
+      "definition": "Perpendicular hand effort F at radius r in metres.",
+      "units": "N·m",
+      "sources": [
+        "S12"
+      ]
+    },
+    {
+      "name": "Tooth force",
+      "expression": "F_t = T / r_c",
+      "definition": "Uniform single-face load. r_c = 0.019025 m.",
+      "units": "N",
+      "sources": [
+        "S01",
+        "S12"
+      ]
+    },
+    {
+      "name": "Face average",
+      "expression": "σ_avg = F_t / A",
+      "definition": "Nominal rectangular footprint A in mm². Excludes corner and root stresses.",
+      "units": "MPa",
+      "sources": [
+        "S13"
+      ]
+    },
+    {
+      "name": "Step work",
+      "expression": "W = T p",
+      "definition": "Ideal constant transmitted torque over the drive.",
+      "units": "J",
+      "sources": [
+        "S12"
+      ]
+    },
+    {
+      "name": "Mean power",
+      "expression": "P = W f",
+      "definition": "Useful output without losses.",
+      "units": "W",
+      "sources": [
+        "S12"
+      ]
+    },
+    {
+      "name": "Spring index",
+      "expression": "C = D/d",
+      "definition": "Mean coil diameter divided by wire diameter.",
+      "units": "1",
+      "sources": [
+        "S07",
+        "S08"
+      ]
+    },
+    {
+      "name": "Spring rate",
+      "expression": "K = G d⁴ / (8 D³ n_a)",
+      "definition": "G in N/mm². Dimensions in mm. All turns counted active.",
+      "units": "N/mm",
+      "sources": [
+        "S07",
+        "S08",
+        "S09"
+      ]
+    },
+    {
+      "name": "Spring force",
+      "expression": "F_s = K (u_0 + s)",
+      "definition": "u_0 is initial compression. s is additional compression.",
+      "units": "N",
+      "sources": [
+        "S08"
+      ]
+    },
+    {
+      "name": "Spring energy increment",
+      "expression": "ΔU = K [(u_0 + s)² − u_0²] / 2000",
+      "definition": "Uses mm, N and a linear rate.",
+      "units": "J",
+      "sources": [
+        "S08"
+      ]
+    },
+    {
+      "name": "Wahl factor",
+      "expression": "K_w = (4C − 1)/(4C − 4) + 0.615/C",
+      "definition": "Curvature correction for round wire.",
+      "units": "1",
+      "sources": [
+        "S08"
+      ]
+    },
+    {
+      "name": "Wire shear estimate",
+      "expression": "τ = K_w 8F_s D / (π d³)",
+      "definition": "Linear helical approximation without ends or impact.",
+      "units": "MPa",
+      "sources": [
+        "S08"
+      ]
+    },
+    {
+      "name": "Square play",
+      "expression": "4.75 cos β + 4.20 sin β = 4.81",
+      "definition": "Smallest positive angle from centred alignment until a chamfer end meets the flat. All dimensions in mm.",
+      "units": "rad",
+      "sources": []
+    },
+    {
+      "name": "Mass",
+      "expression": "m = ρ V × 10⁻⁹",
+      "definition": "V in mm³ and ρ in kg/m³. Reference solids.",
+      "units": "kg",
+      "sources": [
+        "S10",
+        "S11"
+      ]
+    },
+    {
+      "name": "Polar inertia",
+      "expression": "J_z = Σ(ρ I_zz × 10⁻¹⁵ + m r²)",
+      "definition": "Volume moment I_zz in mm⁵ at the centroid. r in m is the offset from the axis.",
+      "units": "kg·m²",
+      "sources": []
+    }
+  ]
+}

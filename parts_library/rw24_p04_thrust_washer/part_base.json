@@ -1,0 +1,41 @@
+{
+  "role": "Separates a rotor face from the adjacent housing land.",
+  "dimensions_mm_unless_labelled": {
+    "OD": 26,
+    "ID": 18.12,
+    "thickness": 0.5
+  },
+  "inspection": "Check flatness and available end float. Washer rotation is prescribed with the housing.",
+  "camera": {
+    "image": "iso.png",
+    "width_px": 768,
+    "height_px": 768,
+    "projection": "orthographic",
+    "frame_width_mm": 30.15925921499729,
+    "camera_position_mm": [
+      55.152610778808594,
+      -91.9212875366211,
+      73.53731536865234
+    ],
+    "target_mm": [
+      -0.00035992119228467345,
+      0.0003442804445512593,
+      5.627935006913276e-09
+    ],
+    "camera_right": [
+      0.8574929237365723,
+      0.5144957304000854,
+      -0.0
+    ],
+    "camera_up": [
+      -0.2910427749156952,
+      0.4850713312625885,
+      0.8246211409568787
+    ],
+    "towards_camera": [
+      0.4242640733718872,
+      -0.7071068286895752,
+      0.565685510635376
+    ]
+  }
+}

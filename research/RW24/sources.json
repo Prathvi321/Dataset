@@ -1,0 +1,100 @@
+[
+  {
+    "source_id": "S01",
+    "publisher": "Carnegie Mellon University",
+    "title": "Introduction to Mechanisms · Chapter 8",
+    "scope": "Driving and holding roles in a ratchet. RW24 assumes an external load holds the output.",
+    "url": "https://www.scs.cmu.edu/~rapidproto/mechanisms/chpt8.html"
+  },
+  {
+    "source_id": "S02",
+    "publisher": "US 2005/0247167 A1",
+    "title": "Sliding pawl ratcheting wrench",
+    "scope": "Background on spring-biased sliding pawls. The present geometry is original.",
+    "url": "https://patents.google.com/patent/US20050247167A1/en"
+  },
+  {
+    "source_id": "S03",
+    "publisher": "ELORA Werkzeugfabrik",
+    "title": "870-1ZI push-through ratchet",
+    "scope": "Commercial example with a removable coupler and a 15° swing. No product dimensions adopted.",
+    "url": "https://products.elora.de/en/Products/Sockets-and-accessories/Socket-Assortments-3-8/Ratchets-3-8/Push-Through-Ratchet-3-8-870-1ZI.html"
+  },
+  {
+    "source_id": "S04",
+    "publisher": "ISO 1174-1:2011",
+    "title": "Driving squares for hand socket tools",
+    "scope": "Interface context. The study uses explicit dimensions without claiming conformity.",
+    "url": "https://www.iso.org/standard/53384.html"
+  },
+  {
+    "source_id": "S05",
+    "publisher": "ISO 3315:2018",
+    "title": "Driving parts for hand-operated square drive sockets",
+    "scope": "Dimensional and test scope only. No proof torque or certification was inferred.",
+    "url": "https://www.iso.org/standard/74195.html"
+  },
+  {
+    "source_id": "S06",
+    "publisher": "US 4,258,597",
+    "title": "Socket wrench ejector",
+    "scope": "Context for conventional spring and ball retention at a square drive.",
+    "url": "https://patents.google.com/patent/US4258597A/en"
+  },
+  {
+    "source_id": "S07",
+    "publisher": "Bureau of Indian Standards",
+    "title": "IS 7906-1 · Round wire compression springs",
+    "scope": "Spring design context and terminology. No qualification against this standard.",
+    "url": "https://law.resource.org/pub/in/bis/S13/is.7906.1.1997.pdf#page=12"
+  },
+  {
+    "source_id": "S08",
+    "publisher": "University of Technology, Iraq",
+    "title": "Mechanical engineering design · Springs",
+    "scope": "Spring index, helical rate and Wahl correction for round wire.",
+    "url": "https://me.uotechnology.edu.iq/wp-content/uploads/2024/12/Mechanical-Engineering-Design_compressed.pdf#page=127"
+  },
+  {
+    "source_id": "S09",
+    "publisher": "Suhm Spring Works",
+    "title": "Music wire · ASTM A228 properties",
+    "scope": "The elastic model uses a shear modulus of 79.3 GPa.",
+    "url": "https://suhm.net/wp-content/uploads/2015/09/Music_Wire-EN-SI_v2a.html"
+  },
+  {
+    "source_id": "S10",
+    "publisher": "True Precision Machining",
+    "title": "4140 steel properties",
+    "scope": "Steel density for mass estimates. Applies as a proxy across steel parts.",
+    "url": "https://www.trueprecisionmachining.com/engineering/materials/steel-4140/"
+  },
+  {
+    "source_id": "S11",
+    "publisher": "Bronze Bearings Inc.",
+    "title": "C95400 aluminium bronze",
+    "scope": "Density for the washers and journal bushes.",
+    "url": "https://www.bronzebearingsinc.com/alloy-c95400/"
+  },
+  {
+    "source_id": "S12",
+    "publisher": "Dourmashkin · Physics LibreTexts",
+    "title": "Torque and rotational work",
+    "scope": "Torque, angular displacement and mechanical work.",
+    "url": "https://phys.libretexts.org/Bookshelves/Classical_Mechanics/Classical_Mechanics_%28Dourmashkin%29/17%3A_Two-Dimensional_Rotational_Dynamics/17.05%3A_Torque_and_Rotational_Work"
+  },
+  {
+    "source_id": "S13",
+    "publisher": "Mechanical Sciences · 2021",
+    "title": "Ratchet tooth root bending stress",
+    "scope": "Why a nominal face average cannot establish root strength.",
+    "url": "https://ms.copernicus.org/articles/12/1105/2021/index.html"
+  },
+  {
+    "source_id": "S14",
+    "publisher": "Khronos Group",
+    "title": "glTF 2.0 specification",
+    "scope": "Scene transforms, units and animation interpolation.",
+    "url": "https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.pdf#page=198"
+  }
+]

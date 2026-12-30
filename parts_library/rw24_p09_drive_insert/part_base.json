@@ -1,0 +1,51 @@
+{
+  "role": "A removable flanged stud carries the socket. Reversing the insert to the opposite face changes the working direction as seen from the socket.",
+  "dimensions_mm_unless_labelled": {
+    "square_AF": 9.5,
+    "corner_cut": 0.55,
+    "square_length": 28,
+    "head_OD": 16,
+    "flange_thickness": 1.6,
+    "tip_z": -20,
+    "ball_axes_z": [
+      0,
+      -14.5
+    ],
+    "pocket_d": 3.16,
+    "lip_opening_d": 2.6532998,
+    "arrow_depth": 0.45
+  },
+  "inspection": "Inspect flank play and both retainers. Forming the ball-retaining lips is outside the model. The arrow identifies rotor angle.",
+  "camera": {
+    "image": "iso.png",
+    "width_px": 768,
+    "height_px": 768,
+    "projection": "orthographic",
+    "frame_width_mm": 38.1431058049202,
+    "camera_position_mm": [
+      107.3519058227539,
+      -100.19483184814453,
+      75.5714111328125
+    ],
+    "target_mm": [
+      0.35532376170158386,
+      -0.33136337995529175,
+      0.6738094091415405
+    ],
+    "camera_right": [
+      0.6823182702064514,
+      0.7310553193092346,
+      -0.0
+    ],
+    "camera_up": [
+      -0.3330351412296295,
+      0.31083276867866516,
+      0.8902082443237305
+    ],
+    "towards_camera": [
+      0.6507914066314697,
+      -0.6074053049087524,
+      0.45555394887924194
+    ]
+  }
+}

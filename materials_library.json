@@ -210,5 +210,28 @@
     "density_kg_m3": 8070,
     "description": "S600 high-speed steel density proxy",
     "source_id": "S15"
+  },
+  "rw24_steel": {
+    "candidate": "4140 steel density proxy, including fasteners and balls",
+    "density_kg_m3": 7850,
+    "sources": [
+      "S10"
+    ]
+  },
+  "rw24_bronze": {
+    "candidate": "C95400 bronze",
+    "density_kg_m3": 7450,
+    "sources": [
+      "S11"
+    ]
+  },
+  "wire": {
+    "candidate": "Music wire proxy. Carbon steel density assumed.",
+    "density_kg_m3": 7850,
+    "shear_modulus_N_mm2": 79300,
+    "sources": [
+      "S09",
+      "S10"
+    ]
   }
 }

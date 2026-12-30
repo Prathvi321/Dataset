@@ -1,0 +1,37 @@
+{
+  "samples": 1921,
+  "section_z_mm": 1.37,
+  "scope": "First two seconds. Four intervals per key interval, interpolated GLB pawl and wheel poses in the head frame. Full 2D section at one height. Numerical residuals at coincident faces allowed.",
+  "max_overlap_mm2": 1.3525099907010187e-06,
+  "limit_mm2": 1e-05,
+  "phase_gap_range_mm": {
+    "drive": [
+      0.0,
+      0.0
+    ],
+    "return": [
+      0.0,
+      0.38537745633223
+    ],
+    "reseat": [
+      0.20754306578676926,
+      0.3854468681150218
+    ],
+    "takeup": [
+      6.580992117690131e-05,
+      0.20681795552744756
+    ]
+  },
+  "negative_controls": [
+    {
+      "relative_deg": -1,
+      "imposed_lift_mm": 0,
+      "overlap_mm2": 0.870726564439873
+    },
+    {
+      "relative_deg": 12,
+      "imposed_lift_mm": 0,
+      "overlap_mm2": 2.4771058815903317
+    }
+  ]
+}

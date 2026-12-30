@@ -1,0 +1,40 @@
+{
+  "role": "A small thrust pad sits between each ball and its coil.",
+  "dimensions_mm_unless_labelled": {
+    "diameter": 2.9,
+    "length": 0.45
+  },
+  "inspection": "Check for sticking and local indentation.",
+  "camera": {
+    "image": "iso.png",
+    "width_px": 768,
+    "height_px": 768,
+    "projection": "orthographic",
+    "frame_width_mm": 3.370201215147972,
+    "camera_position_mm": [
+      6.1631693840026855,
+      -10.271949768066406,
+      8.217519760131836
+    ],
+    "target_mm": [
+      2.064946471591611e-07,
+      -3.4282183491995966e-07,
+      -4.0725648432271555e-05
+    ],
+    "camera_right": [
+      0.8574929237365723,
+      0.5144957304000854,
+      -0.0
+    ],
+    "camera_up": [
+      -0.2910427749156952,
+      0.4850713312625885,
+      0.8246211409568787
+    ],
+    "towards_camera": [
+      0.4242640733718872,
+      -0.7071068286895752,
+      0.565685510635376
+    ]
+  }
+}

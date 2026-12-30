@@ -1,0 +1,54 @@
+{
+  "role": "Receives tangential force on a radial face. The asymmetric back flank lifts the pawl on return.",
+  "dimensions_mm_unless_labelled": {
+    "teeth": 24,
+    "pitch_deg": 15,
+    "face_width": 8,
+    "outer_radius": 20.5,
+    "root_radius": 17.6,
+    "boss_d": 18,
+    "overall_length": 16,
+    "square_AF": 9.62,
+    "square_corner_cut": 0.15,
+    "detent_groove_radius": 5.65,
+    "groove_width": 3,
+    "holes": 8,
+    "hole_d": 2.7,
+    "hole_PCD": 29.7,
+    "first_hole_deg": 22.5,
+    "profile_file": "tools/tooth_form.py"
+  },
+  "inspection": "Inspect the driving face, tooth roots, bore corners and detent groove. Sharp model corners need manufacturing review.",
+  "camera": {
+    "image": "iso.png",
+    "width_px": 768,
+    "height_px": 768,
+    "projection": "orthographic",
+    "frame_width_mm": 47.551169991493225,
+    "camera_position_mm": [
+      31.171855926513672,
+      -96.48432159423828,
+      178.12490844726562
+    ],
+    "target_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "camera_right": [
+      0.9515705704689026,
+      0.3074305057525635,
+      -0.0
+    ],
+    "camera_up": [
+      -0.2671765983104706,
+      0.8269751071929932,
+      0.49470072984695435
+    ],
+    "towards_camera": [
+      0.152086079120636,
+      -0.4707426130771637,
+      0.8690633773803711
+    ]
+  }
+}

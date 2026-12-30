@@ -1,0 +1,30 @@
+{
+  "blender": "4.3.2",
+  "frames": 241,
+  "instances_per_frame": 23,
+  "max_position_component_error_mm": 7.234363614827544e-06,
+  "max_scaled_basis_component_error": 3.762543201446533e-07,
+  "output_deg_at_cycle_boundaries": [
+    0.0,
+    15.000001562983613,
+    30.00000842078593,
+    45.00001414943052,
+    60.000001911461986
+  ],
+  "max_output_drift_during_return_deg": 0.0,
+  "nonadjacent_self_intersections": {
+    "p01_housing": 0,
+    "p02_inspection_cover": 0,
+    "p03_journal_bush": 0,
+    "p04_thrust_washer": 0,
+    "p05_ratchet_wheel": 0,
+    "p06_sliding_pawl": 0,
+    "p07_return_spring": 0,
+    "p08_spring_seat": 0,
+    "p09_drive_insert": 0,
+    "p10_detent_ball": 0,
+    "p11_detent_pad": 0,
+    "p12_detent_spring": 0,
+    "p13_cover_screw": 0
+  }
+}

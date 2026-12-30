@@ -1,0 +1,43 @@
+{
+  "role": "Loads a pad and ball radially outwards inside the square insert.",
+  "dimensions_mm_unless_labelled": {
+    "mean_d": 1.9,
+    "wire_d": 0.29,
+    "turns": 6,
+    "installed_length": 4.85,
+    "assumed_free_length": 5.3
+  },
+  "inspection": "The model shows both balls extended. Detent travel is outside the animation.",
+  "camera": {
+    "image": "iso.png",
+    "width_px": 768,
+    "height_px": 768,
+    "projection": "orthographic",
+    "frame_width_mm": 5.213822703808546,
+    "camera_position_mm": [
+      7.567406177520752,
+      -18.918516159057617,
+      9.434388160705566
+    ],
+    "target_mm": [
+      -0.002992402296513319,
+      0.0074808779172599316,
+      -0.028610127046704292
+    ],
+    "camera_right": [
+      0.9284766912460327,
+      0.3713906705379486,
+      -0.0
+    ],
+    "camera_up": [
+      -0.1563836932182312,
+      0.390959233045578,
+      0.9070253968238831
+    ],
+    "towards_camera": [
+      0.3368607759475708,
+      -0.842151939868927,
+      0.4210759699344635
+    ]
+  }
+}

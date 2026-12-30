@@ -1,0 +1,50 @@
+{
+  "role": "Closes the guide and supports the upper journal. Four windows and an axial slot expose the moving parts.",
+  "dimensions_mm_unless_labelled": {
+    "thickness": 3.6,
+    "head_OD": 55.2,
+    "bearing_seat_d": 22,
+    "window_radii": [
+      14,
+      21.15
+    ],
+    "window_sweep_deg": 68,
+    "viewing_slot_width": 4.8,
+    "screw_clearance": 3.3,
+    "counterbore_d": 5.7,
+    "counterbore_depth": 2.05
+  },
+  "inspection": "Check bridge flatness and concentricity. The open windows admit contamination.",
+  "camera": {
+    "image": "iso.png",
+    "width_px": 768,
+    "height_px": 768,
+    "projection": "orthographic",
+    "frame_width_mm": 93.69301050901413,
+    "camera_position_mm": [
+      -101.57036590576172,
+      -211.4250030517578,
+      330.8377380371094
+    ],
+    "target_mm": [
+      -0.880610466003418,
+      -2.8533577919006348,
+      7.744551453470194e-07
+    ],
+    "camera_right": [
+      0.9005516767501831,
+      -0.4347490668296814,
+      0.0
+    ],
+    "camera_up": [
+      0.356151282787323,
+      0.7377419471740723,
+      0.5734921097755432
+    ],
+    "towards_camera": [
+      -0.24932512640953064,
+      -0.5164592266082764,
+      0.8192111253738403
+    ]
+  }
+}

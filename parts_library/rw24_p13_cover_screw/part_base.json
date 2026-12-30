@@ -1,0 +1,44 @@
+{
+  "role": "Clamps the inspection cover to the housing through a stepped hole.",
+  "dimensions_mm_unless_labelled": {
+    "nominal_stem_d": 3,
+    "under_head_length": 10,
+    "head_d": 5.3,
+    "head_height": 1.95,
+    "socket_AF": 2,
+    "socket_depth": 1.15
+  },
+  "inspection": "M3 envelope only. Thread flanks, tightening moment and preload are unspecified.",
+  "camera": {
+    "image": "iso.png",
+    "width_px": 768,
+    "height_px": 768,
+    "projection": "orthographic",
+    "frame_width_mm": 14.154033735394478,
+    "camera_position_mm": [
+      25.990262985229492,
+      -43.31715774536133,
+      35.04820251464844
+    ],
+    "target_mm": [
+      0.1064344197511673,
+      -0.17744214832782745,
+      0.5364272594451904
+    ],
+    "camera_right": [
+      0.8574929237365723,
+      0.5144957304000854,
+      -0.0
+    ],
+    "camera_up": [
+      -0.2910427749156952,
+      0.4850713312625885,
+      0.8246211409568787
+    ],
+    "towards_camera": [
+      0.4242640733718872,
+      -0.7071068286895752,
+      0.565685510635376
+    ]
+  }
+}
